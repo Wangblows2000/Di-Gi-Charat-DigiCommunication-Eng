@@ -1,0 +1,481 @@
+DSCBase $3E98D8
+
+
+
+### Prefill data: $07,$85
+Subscript 0
+ShowChara 4 4 30
+# ぴょ～
+# おなか空いたぴょ
+# ～
+ShowTextBox "Pyo~ I'm hungry, pyo~"
+WaitTextBox
+# $1しすぎで、おなかペコペコぴょ！
+# もう動けないぴょ！
+ShowTextBox "I did the $1 job too much, and I'm starving, pyo! I can't move any more, pyo!"
+WaitTextBox
+ShowChara 4 0 34
+# 店長さん、何かおごるぴょ！
+ShowTextBox "Manager, give me some food, pyo!"
+WaitTextBox
+# たべもの
+ShowTextPrompt 1 "Food"
+JumpOnSelection 2 0 1 0
+Label 0
+ShowChara 4 0 29
+# わ～～～い！
+# 店長さんが$9おごってくれるぴょ～
+ShowTextBox "Yaaaaaay! The manager gave me some $9, pyo~"
+WaitTextBox
+# さっそく$2に出かけるぴょ
+ShowTextBox "I'm gonna go to $2 right now, pyo."
+WaitTextBox
+ShowChara 5 4 35
+# $2は危険な場所…
+# 私もご一緒いたします
+ShowTextBox "$2 is a dangerous place... I will accompany you."
+WaitTextBox
+ShowChara 7 4 48
+# じゃあ、当然俺も
+# 行かなきゃな
+ShowTextBox "Well, I guess I have to go too."
+WaitTextBox
+ShowChara 6 4 43
+# ふ、ふたりとも行
+# ってしまうと、誰
+# が店番するのです
+# か？
+# じ、自分ですか？
+ShowTextBox "B-but if you two go, who's gonna tend to the store? M-me?"
+WaitTextBox
+ShowChara 4 4 29
+# カイだけ置いて行
+# けないぴょ！
+ShowTextBox "We can't leave Ky behind, pyo!"
+WaitTextBox
+# 店長さん
+# $2行きは、また今度にするぴょ！
+ShowTextBox "Manager, we'll go to $2 another time, pyo!"
+WaitTextBox
+EndScript
+Label 1
+ShowChara 4 0 34
+# ダメぴょ？
+ShowTextBox "I can't have anything, pyo?"
+WaitTextBox
+ShowChara 4 0 30
+# わかったぴょ…
+# ぴよこ、ガリガリ
+# になるまで働くぴ
+# ょ
+ShowTextBox "I get it, pyo... I'll just work until I'm nothing but skin and bones, pyo."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $87
+Subscript 1
+ShowChara 4 4 29
+# 店長さん、ぴよこ
+# $1がんばったぴょ！
+ShowTextBox "Manager, I did the $1 job really hard, pyo!"
+WaitTextBox
+ShowChara 4 0 34
+# ぴよこノド渇いた
+# ぴょ！
+ShowTextBox "I'm thirsty, pyo!"
+WaitTextBox
+# のみもの
+ShowTextPrompt 2 "Drink"
+JumpOnSelection 2 2 3 0
+Label 2
+ShowChara 4 0 29
+# え…$9くれるぴょ？
+ShowTextBox "Um...you'll give me some $9, pyo?"
+WaitTextBox
+ShowChara 4 0 28
+# おねだりしたみた
+# いで悪いぴょ
+# 店長さん、ありがとぴょ♪
+ShowTextBox "Sorry if it seemed like I was begging, pyo. Manager, thank you, pyo♪"
+WaitTextBox
+EndScript
+Label 3
+ShowChara 4 0 31
+# 店長さん、ぴよこの話聞いてるぴょ？
+ShowTextBox "Manager, are you listening to me, pyo?"
+WaitTextBox
+# ぴよこ、ノド渇いたんだぴょ！！
+ShowTextBox "I'm THIRSTY, pyo!!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $00,$81
+Subscript 2
+ShowChara 4 4 28
+# ぴよこ、$1からプレゼントもらったぴょ
+ShowTextBox "I got a present from $1, pyo."
+WaitTextBox
+ShowChara 4 0 29
+# ぴょ？
+# 何の香水ぴょ！？
+ShowTextBox "Pyo? What perfume is this, pyo?!"
+WaitTextBox
+# 花の名前
+ShowTextPrompt 4 "Flower name"
+JumpOnSelection 2 4 5 0
+Label 4
+# そうぴょ、$9の香水ぴょ！
+ShowTextBox "Yes, pyo, it's $9 perfume, pyo!"
+WaitTextBox
+ShowChara 4 0 34
+# これでぴよこも一人前のレディだぴょ！
+ShowTextBox "With this, I'll become a full-fledged lady, pyo!"
+WaitTextBox
+EndScript
+Label 5
+ShowChara 4 0 28
+# え…と、$2の香水ぴょ？
+ShowTextBox "Ummm... is it $2 perfume, pyo?"
+WaitTextBox
+ShowChara 4 0 31
+# なんで$2の香水つけなきゃいけないぴょ！
+# 失礼ぴょ！！
+ShowTextBox "Why do I have to use $2 perfume, pyo?! I'm leaving, pyo!!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $81,$41
+Subscript 3
+ShowChara 4 4 29
+# ぴよこ、昔$1を食べたぴょ
+# すごくおいしかったぴょ
+ShowTextBox "I ate $1 a long time ago, pyo. It was really good, pyo."
+WaitTextBox
+ShowChara 4 0 28
+# ぴよこもおいしい
+# $1が作れるようになりたいぴょ
+ShowTextBox "I want to be able to make delicious $1 too, pyo."
+WaitTextBox
+# たべもの
+ShowTextPrompt 1 "Food"
+JumpOnSelection 2 6 7 0
+Label 6
+ShowChara 4 0 29
+# 店長さんは$9が食べたいぴょ？
+# 今度作ってみるぴょ
+ShowTextBox "You want some $9, pyo? I'll try making that next time, pyo."
+WaitTextBox
+ShowChara 4 0 34
+# おいしくないかも
+# しれないけど、が
+# んばるぴょ！
+ShowTextBox "It might not be that good, but I'll try my best, pyo!"
+WaitTextBox
+EndScript
+Label 7
+ShowChara 4 0 34
+# ぴよこにはムリぴょ？
+ShowTextBox "You don't think I can do it, pyo?"
+WaitTextBox
+ShowChara 4 0 31
+# でもがんばれば、
+# ぴよこでも$2くらいは作れるぴょ！
+ShowTextBox "But if I try hard, even I could make $2, pyo!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80
+Subscript 4
+ShowChara 4 4 28
+# $1は意外なペットを飼ってるんだぴょ
+# 知ってるぴょ？
+ShowTextBox "$1 has a weird pet, pyo. Do you know, pyo?"
+WaitTextBox
+# $1のペット
+ShowTextPrompt 3 "$1's pet"
+JumpOnSelection 2 8 9 0
+Label 8
+ShowChara 4 0 33
+# 店長さん物知りだ
+# ぴょ！よく知って
+# るぴょ！！
+ShowTextBox "Wow, Manager, you really know a lot, pyo!!"
+WaitTextBox
+ShowChara 4 0 29
+# でも$9をペットにするなんて、変なシュミだぴょ
+ShowTextBox "However, it's weird to choose a $9 as a pet, pyo."
+WaitTextBox
+EndScript
+Label 9
+ShowChara 4 0 28
+# 知らないぴょ？
+ShowTextBox "You don't know, pyo?"
+WaitTextBox
+ShowChara 4 0 29
+# ま、$1のペットなんて何でもいいぴょ
+ShowTextBox "Meh, who cares what $1's pet is, pyo."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $81
+Subscript 5
+ShowChara 4 4 29
+# 一度でいいから$1を作ってるところを見てみたいぴょ
+ShowTextBox "I want to see $1 being made, just once, pyo."
+WaitTextBox
+ShowChara 4 0 28
+# どこに行けばいいぴょ？
+ShowTextBox "Where can I go, pyo?"
+WaitTextBox
+# $1の本場
+ShowTextPrompt 5 "$1 place"
+JumpOnSelection 2 10 11 0
+Label 10
+# $9ぴょ？
+ShowTextBox "$9, pyo?"
+WaitTextBox
+ShowChara 4 0 31
+# ちょっとここから
+# 遠いぴょ
+# でも見たいぴょ～
+ShowTextBox "It's kind of far from here, pyo. But I still wanna see, pyo~"
+WaitTextBox
+ShowChara 4 0 34
+# そうすれば、ぴよこもおいしい$1作れるようになるぴょ！
+ShowTextBox "When I see it, I'll also be able to make delicious $1, pyo!"
+WaitTextBox
+EndScript
+Label 11
+ShowChara 4 0 28
+# ぴよこ、夢を言っ
+# てみただけぴょ！
+# 店長さん気にしな
+# くていいぴょ！
+ShowTextBox "I was just talking about a dream, pyo! Don't worry about it, pyo!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $07,$83
+Subscript 6
+ShowChara 4 4 34
+# 店長さん、毎日$1すると疲れるぴょ
+ShowTextBox "Manager, doing the $1 job every day makes me tired, pyo."
+WaitTextBox
+ShowChara 4 0 30
+# たまにはお休みでどこか行きたいぴょ！
+ShowTextBox "Once in a while, I'd like to go somewhere on vacation, pyo!"
+WaitTextBox
+# テーマパーク
+ShowTextPrompt 6 "Theme park"
+JumpOnSelection 2 12 13 0
+Label 12
+ShowChara 4 0 33
+# 本当ぴょ？
+# $9に連れて行ってくれるぴょ？
+ShowTextBox "Really, pyo? You'll bring me to $9, pyo?"
+WaitTextBox
+ShowChara 4 0 29
+# うれしいぴょ～♪
+# ぴよこ、しあわせぴょ！
+## don't know how to phrase this without saying "happy" twice in a row
+ShowTextBox "I'm so happy, pyo~♪ Thank you so much, pyo!"
+WaitTextBox
+EndScript
+Label 13
+ShowChara 4 0 31
+# こんなに疲れてるのに、なにもしてくれないぴょ…
+ShowTextBox "I'm this tired, but you won't do anything for me, pyo..."
+WaitTextBox
+ShowChara 4 0 30
+# オニぴょ…店長さんはオニぴょ…
+# $2以下の人間ぴょ
+ShowTextBox "Horrible, pyo... You're horrible, pyo... You're a lesser being than a $2, pyo."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80,$87
+Subscript 7
+ShowChara 4 4 28
+# $1は本当は$2の仕事がしたかったらしいぴょ
+ShowTextBox "I heard that $1 really wants to do the $2 job, pyo."
+WaitTextBox
+# 店長さんはどんな仕事をしたかったぴょ？
+ShowTextBox "Manager, what kind of job do you want to do?"
+WaitTextBox
+# しごと
+ShowTextPrompt 7 "Job"
+JumpOnSelection 2 14 15 0
+Label 14
+# ふーん、$9ぴょ～
+ShowTextBox "Hmmm, $9, pyo~"
+WaitTextBox
+ShowChara 4 0 29
+# でも、店長さんは
+# やっぱり店長さんだぴょ
+ShowTextBox "That sounds like our Manager, pyo."
+WaitTextBox
+EndScript
+Label 15
+ShowChara 4 0 34
+# 夢…なかったぴょ？
+ShowTextBox "You... don't have any dreams, pyo?"
+WaitTextBox
+ShowChara 4 0 28
+# それじゃ、これからぴよこ達とこのお店を大きくするぴょ！
+ShowTextBox "Well then, from now on, we'll make this store huge, pyo!"
+WaitTextBox
+ShowChara 4 0 29
+# それが店長さんとぴよこの夢ぴょ！
+ShowTextBox "That will be our dream, pyo!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $0A,$80
+Subscript 8
+ShowChara 4 4 28
+# $1より早い乗り物があるんだぴょ
+ShowTextBox "There's something even faster than a $1, pyo."
+WaitTextBox
+# のりもの
+ShowTextPrompt 10 "Vehicle"
+JumpOnSelection 2 16 17 0
+Label 16
+ShowChara 4 0 29
+# そのとおり$9だぴょ～！
+# 今度見かけたら…
+ShowTextBox "Exactly, it's a $9, pyo~! If I ever see one..."
+WaitTextBox
+ShowChara 4 0 32
+# 口からバズーカ！
+ShowTextBox "Mouth Bazooka!"
+WaitTextBox
+ShowChara 4 0 34
+# ぴよこのバズーカと速さくらべぴょ！
+ShowTextBox "We'll see if it's faster than my bazooka, pyo!"
+WaitTextBox
+EndScript
+Label 17
+# まあ知らないものは、しかたないぴょ！
+# …でも！
+ShowTextBox "Well, if you don't know, then whatever, pyo!\nBUT!"
+WaitTextBox
+ShowChara 4 0 31
+# $2でも知ってる事だぴょ！
+# 店長さんはもっと勉強すべきにょ！
+## yes, it says "nyo"
+ShowTextBox "Even $2 knows that, pyo! Manager, you need to study more, nyo!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $09,$80
+Subscript 9
+ShowChara 4 4 30
+# ふわ～…
+# 昨日おそくまで『$1』を読んでたから、眠いぴょ～
+ShowTextBox "Yaawn~...\nYesterday I read \"$1\" so late, I'm tired, pyo~"
+WaitTextBox
+# 店長さんも徹夜で
+# 何かしたことある
+# ぴょ？
+ShowTextBox "Manager, have you ever done anything all night, pyo?"
+WaitTextBox
+# てつやでしたこと
+ShowTextPrompt 11 "All-night activity"
+JumpOnSelection 2 18 19 0
+Label 18
+ShowChara 4 0 33
+# $9ぴょ！？
+# すごいぴょ！！
+ShowTextBox "$9, pyo? Wow, pyo!"
+WaitTextBox
+ShowChara 4 0 34
+# ぴよこ、$2よりソンケーしちゃうぴょ
+ShowTextBox "I respect you a lot more than I respect $2, pyo."
+WaitTextBox
+EndScript
+Label 19
+ShowChara 4 0 28
+# 夜ふかしはダメぴょ？
+ShowTextBox "It's bad to stay up late, pyo?"
+WaitTextBox
+ShowChara 4 0 34
+# 今度から気をつけるぴょ
+ShowTextBox "I'll be careful next time, pyo."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $00,$87,$40
+Subscript 10
+ShowChara 4 4 29
+# $1の新作コミック『$2マン』が発売されたぴょ！
+ShowTextBox "$1 released a new comic called \"$2 Man\", pyo!"
+WaitTextBox
+# 売って売って売りまくるぴょ！
+ShowTextBox "They're selling like hotcakes, pyo!"
+WaitTextBox
+ShowChara 4 0 28
+# 店長さんのお気に入りのコミックも宣伝するぴょ！
+ShowTextBox "I'll promote YOUR favorite comic too, pyo!"
+WaitTextBox
+# マンガ
+ShowTextPrompt 9 "Manga"
+JumpOnSelection 2 20 21 0
+Label 20
+ShowChara 4 0 29
+# 『$9』も発売中ぴょ！
+ShowTextBox "\"$9\" is also currently being sold, pyo!"
+WaitTextBox
+# $3の一生を描いた大傑作だぴょ～！
+ShowTextBox "It's a masterpiece depicting $3's entire life, pyo~!"
+WaitTextBox
+EndScript
+Label 21
+# オススメないぴょ？
+ShowTextBox "You don't have any ideas, pyo?"
+WaitTextBox
+ShowChara 4 0 29
+# それじゃ『$2マン』をジャンジャン売りさばくぴょ！
+ShowTextBox "Well then, we'll keep selling out \"$2 Man\", pyo!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $00,$88
+Subscript 11
+ShowChara 4 4 29
+# $1の熱い要望で、今度からお店でビデオソフトを売ることにしたぴょ！
+ShowTextBox "Because of the demand from $1, we've decided to start selling videos, pyo!"
+WaitTextBox
+ShowChara 4 0 28
+# 店長さん、どんな作品を仕入れるぴょ？
+ShowTextBox "Manager, what'd you like us to get, pyo?"
+WaitTextBox
+# テレビばんぐみ
+ShowTextPrompt 8 "TV show"
+JumpOnSelection 2 22 23 0
+Label 22
+ShowChara 4 0 29
+# なるほど『$9』ぴょ
+# 売れそうぴょ！
+ShowTextBox "I see, \"$9\", pyo. I'm sure it'll sell well, pyo!"
+WaitTextBox
+EndScript
+Label 23
+# 思いつかないぴょ？
+ShowTextBox "Can't think of anything, pyo?"
+WaitTextBox
+ShowChara 4 0 34
+# それじゃぴよこのオススメ『$2』を仕入れるぴょ！
+ShowTextBox "Well then, I say we'll get some copies of \"$2\", pyo!"
+WaitTextBox
+EndScript

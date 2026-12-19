@@ -1,0 +1,684 @@
+% s store manager
+My niece
+God store manager
+Genius store manager
+Very great store manager
+Great store manager
+Store manager
+Not good store manager
+No good store manager
+No good store manager
+No good no good store manager
+Bingbo God store manager
+name
+Favorite food
+Favorite animal
+Respect
+, Respect
+, Favorite animal
+,Favorite food
+name
+Favorite food / animals, people who are respectful
+Kuromame
+% d Shine \ n
+% d Tataki Uri, Yaruki-20 \ n
+% s Special fashion \ n
+% s and% s
+% s% s
+Special fashion
+Normal
+Similar
+Business start \ n
+At the cash register
+Customer service
+Inventory control
+cleaning
+Dejiko
+Usada
+Puchiko
+something
+% 6s% 8s Savage% 3d% 3d \ n
+Number of visitors% 4d \ n
+Cleanliness% 4d \ n
+Visitor% 4d% 4d% 4d \ n
+% 5d% 5d \ n
+Dejiko
+Usada
+Puchiko
+Piyoko
+Riku
+Kai
+Ku
+Ballpoint pen
+pencil case
+eraser
+Poster
+calendar
+Comic
+Hat
+CD
+band
+Trading cards
+Plush Doll
+Mug
+T-shirt
+watch
+Pins
+A
+B
+AB
+O
+Dejiko ballpoint pen
+Dejiko Pen Case
+Dejiko Eraser
+Dejiko poster
+Dejiko calendar
+Dejiko Comic
+Dejikoboushi
+Dejiko CD
+Dejiko band
+Dejiko Trading Card
+Dejiko plush toy
+Dejiko mug
+Dejiko T-shirt
+Dejiko watch
+Dejiko Pins
+Usada ballpoint pen
+Usada Pen Case
+Usada Eraser
+Usada poster
+Usada calendar
+Usada comics
+Usadaboshi
+Usada CD
+Usada band
+Usada Trading Card
+Usada plush toy
+Usada mug
+Usada T-shirt
+Usada watch
+Usada Pins
+Puchiko ballpoint pen
+Puchiko Pen Case
+Puchiko eraser
+Puchiko poster
+Puchiko calendar
+Puchiko comic
+Puchikoboushi
+Puchiko CD
+Puchiko band
+Puchiko Trading Card
+Puchiko plush toy
+Puchiko mug
+Puchiko T-shirt
+Puchiko watch
+Puchiko Pins
+Delicious broccoli
+Cat tebukuro
+Gema cushion
+Di Gi Charat
+Di Gi Charat DVD
+Dejiko fantasy
+Party night
+Dejiko Kobeya
+Dejiko no Uta
+Piyoko ballpoint pen
+Piyoko Pen Case
+Piyoko Eraser
+Piyoko poster
+Piyoko calendar
+Piyoko comic
+Piyokoboushi
+Piyoko CD
+Piyoko band
+Piyoko Trading Card
+Piyoko plush toy
+Piyoko mug
+Piyoko T-shirt
+Piyoko watch
+Piyoko Pins
+Riku ballpoint pen
+Rikupen case
+Riku eraser
+Riku poster
+Riku calendar
+Riku comic
+Rikuboushi
+Riku CD
+Riku band
+Rikutreka
+Riku plush toy
+Riku mug
+Riku T-shirt
+Riku watch
+Rikupins
+Kai ballpoint pen
+Kaipen case
+Kai eraser
+Kai poster
+Kai calendar
+Kai comic
+Kaiboushi
+Kai CD
+Kai band
+Kaitreka
+Kai plush toy
+Kai mug
+Kai T-shirt
+Kai watch
+Kaipins
+Ku ballpoint pen
+Kupen case
+Ku eraser
+Ku poster
+Ku calendar
+Ku comic
+Kuboushi
+Ku CD
+Kuband
+Kutreka
+Ku plush toy
+Ku mug
+Ku T-shirt
+Ku watch
+Kupins
+Delicious broccoli
+Bragema armband
+Bragema corps flag
+Mystery Gema Cushion
+Aquarius video
+Aquarius DVD
+Aquarian Age
+Aquarius Saga 2
+G. Angel
+Reji 1
+Reji 2
+Customer service 1
+Customer service 2
+Product 1
+Product 2
+Cleaning 1
+Cleaning 2
+Abacus
+calculator
+megaphone
+Loudspeaker
+cart
+Bogie
+broom
+Vacuum cleaner
+Abacus
+calculator
+megaphone
+Loudspeaker
+cart
+Bogie
+broom
+Vacuum cleaner
+Abacus
+calculator
+megaphone
+Loudspeaker
+cart
+Bogie
+broom
+Vacuum cleaner
+Cherry-blossom viewing 1
+Cherry-blossom viewing 2
+Golden week 1
+Golden week 2
+Caries day
+Caries day
+Tanabata 1
+Tanabata 2_2
+Tanabata 2_1
+Sea bathing
+Summer festival 1
+Summer festival 2
+Mid-Autumn Festival 1
+Mid-Autumn Festival 2
+Animal protection week 1
+Animal protection week 2
+Physical education day 1
+Physical education day 2
+Halloween 1
+Halloween 2
+hot spring
+hot spring
+First snow
+Santa Claus
+Santa Claus_2
+Christmas 1
+Party night
+Christmas 2
+Christmas
+New Year
+Dejiko birthday 1
+Setsubun
+Dejiko Birthday 2
+valentine's day
+valentine's day
+Hinamatsuri
+settlement
+Cherry-blossom viewing 1
+Cherry-blossom viewing 2
+Golden week 1
+Golden week 2
+Caries day
+Caries day
+Tanabata 1
+Tanabata 2_2
+Tanabata 2_1
+Sea bathing
+Summer festival 1
+Summer festival 2
+Usada birthday 1
+Usada birthday 2
+Mid-Autumn Festival 1
+Mid-Autumn Festival 2
+Animal protection week 1
+Animal protection week 2
+Physical education day 1
+Physical education day 2
+Halloween 1
+Halloween 2
+Halloween MG
+hot spring
+First snow
+Santa Claus
+Santa Claus_2
+Christmas 1
+Party night
+Christmas 2
+Christmas
+New Year
+Setsubun
+valentine's day
+valentine's day
+Hinamatsuri
+settlement
+Cherry-blossom viewing 1
+Cherry-blossom viewing 2
+Golden week 1
+Golden week 2
+Children's Day
+Children's Day
+Caries day
+Caries day
+Tanabata 1
+Tanabata 2_2
+Tanabata 2_1
+Sea bathing
+Summer festival 1
+Summer festival 2
+Mid-Autumn Festival 1
+Mid-Autumn Festival 2
+Animal protection week 1
+Animal protection week 2
+Physical education day 1
+Physical education day 2
+Halloween 1
+Halloween 2
+hot spring
+First snow
+Santa Claus
+Santa Claus_2
+Christmas 1
+Party night
+Christmas 2
+Christmas
+New Year
+Puchiko birthday 1
+Puchiko birthday 2
+Setsubun
+valentine's day
+valentine's day
+Hinamatsuri
+settlement
+Picnic 1
+Picnic 2
+Golden week 1
+Golden week 2
+Amusement park 1
+Amusement park 2
+Caries day 1
+Caries day 2
+Sea bathing
+firework
+Mid-Autumn Festival
+Animal protection week
+Sports day
+Piyoko birthday 1
+Piyoko Birthday 2
+Cold pyo
+First snow
+Santa Claus
+Christmas eve
+Party night
+New Year's Eve
+Setsubun 1
+Setsubun 2
+Valentine's day 1
+Valentine's day 2
+Valentine's day 2_1
+Valentine's day 2_2
+Hinamatsuri
+settlement
+PARTY Åô NIGHT
+DUP!
+Welcome! (Full version)
+1 million $ smile
+Vitamin "D"
+Never give up
+Welcome!
+We are the ONE!
+Departure
+I did it!
+It was no good ~
+Working things ÅÙ
+Wow sky
+Yu, u, u, tsu
+hopeful afternoon
+liquid pension
+Like autumn leaves
+our little step
+Is this a showcase?
+positive mind
+Scramble Egg
+the dawn of eternity
+Sound effect 1
+Sound effect 2
+Sound effect 3
+Sound effect 4
+Sound effect 5
+Sound effect 6
+Sound effect 7
+Sound effect 8
+Sound effect 9
+Sound effect 10
+Sound effect 11
+Sound effect 12
+Sound effect 13
+Sound effect 14
+Sound effect 15
+Sound effect 16
+Sound effect 17
+Sound effect 18
+Sound effect 19
+Sound effect 20
+Sound effect 21
+Sound effect 22
+Sound effect 23
+Sound effect 24
+Sound effect 25
+Sound effect 26
+Sound effect 27
+Dejiko Communication
+Nyonyo Nyo Nyo ...
+Dejiko / Voice 1
+Dejiko / Voice 2
+Dejiko / Voice 3
+Dejiko / Voice 4
+Dejiko / Voice 5
+Dejiko / Voice 6
+Dejiko / Voice 7
+Dejiko / Voice 8
+Usada / Voice 1
+Usada / Voice 2
+Usada / Voice 3
+Usada / Voice 4
+Usada / Voice 5
+Usada / Voice 6
+Puchiko / Voice 1
+Puchiko / Voice 2
+Puchiko / Voice 3
+Puchiko / Voice 4
+Puchiko / Voice 5
+Puchiko / Voice 6
+Puchiko / Voice 7
+Piyoko / Voice 1
+Piyoko / Voice 2
+Piyoko / Voice 3
+Piyoko / Voice 4
+Piyoko / Voice 5
+Riku / Voice 1
+Riku / Voice 2
+Kai Voice 1
+Kai Voice 2
+Ku / Voice 1
+Ku / Voice 2
+Gema / Voice 1
+Gema / Voice 2
+Gema / Voice 3
+Gema / Voice 4
+Gema / Voice 5
+Goo
+Choki
+Par
+none
+Level% d
+Master level
+nothing
+As usual
+yet
+% 2d place% s store manager
+% s store manager
+% 10d points
+% d pieces% d yen
+Earnings% d%
+% d Yen
+a little
+\ x02 Very \ x1a
+% s store
+"Dejiko Communication"
+Planning and production
+Broccoli Co., Ltd.
+Character design / original picture
+Koge-Donbo
+Original picture
+Akio Watanabe
+Supervision
+Hitomi zebra
+Original picture progress management
+Yuji Matsukura
+Kiyoaki Terashima
+plan
+Planning summary
+Takehiro Kawachi
+Planning assistant
+Jun Okada
+Minoru Kubota
+program
+Main program
+Masami Imamura
+Library/
+User interface
+simulation/
+Mini game program
+Tetsuya Abe
+Mini game program
+Takashi Toyoshima
+Sound driver program
+Akiyoshi Saito
+design
+System graphics
+Makoto Shiina
+Dot character / map graphic
+Fujita extension
+Takuya Watanabe
+Tomoya Onda
+Naoki Horii
+Dot character cooperation
+Yasuhiro Kano
+Kazuya Matsuzawa
+Koji Aota
+Bust up / event CG
+Progress
+Fuminori Kageyama
+Coloring
+Yutaka Yamazaki
+Yoshimi Okada
+Tajima Yoshikazu
+Mizoguchi Hitoshi
+Asakura Sakura
+CG finish
+scenario
+Main scenario
+Kenichiro Kikuchi
+Multi-conversation scenario
+Naoyuki Watanabe
+Directing
+sound
+Composition / sound effects
+Manabu Namiki
+Arrangement of existing songs
+Arrangement cooperation
+Tomoyuki Hamada
+Insert song
+"Welcome!"
+Lyrics: Koge-Donbo
+Composer: Yusuke Sakamoto
+"PARTY Åô NIGHT"
+"Vitamin" D ""
+"1 million $ smile"
+"DUP!"
+"Never give up"
+Lyrics: Yuki Mori
+"We are the ONE!"
+Lyrics: Ginshiro Akiya
+Composer: Takehiro Kawabe
+CAST
+Di Gi Charat
+Asami Sanada
+La Bi Ann Rose
+Kyoko Hikami
+Petit Carat
+Sawashiro Miyuki
+Gema
+Yoshiko Kamei
+Piyoko-Analog III
+Megumi Hayashibara
+Riku-Heisenberg
+Kosuke Toriumi
+Kai-Schweizer
+Chihiro Suzuki
+Ku-Ehrhardt
+Saeki Tomo
+manual
+Yuya Tanaka
+Manual design
+Hayato Takebayashi
+Special thanks
+Yutaka Arima
+Takuro Matsuda
+Tadokoro
+Iwao Yanagisawa
+Takahiro Kondo
+Makoto Harashino
+Shinzo Yamamoto
+Nobuhisa Shinoda
+Media Works Co., Ltd.
+Product management
+development
+M2 Co., Ltd.
+SYSTEM ENGINE
+Hephaestus (C) M2
+SOUND DRIVER
+SCM3LT (C) M2 / Akiyoshi Saito
+director
+producer
+Hiroyuki Otaka
+executive producer
+Takaaki Kidani
+Production
+Kale Juice
+rose
+Akihabara
+Dreamland
+Villa
+sure thing
+Pita Ten
+Bicycle
+GOMOKUNARAB
+broccoli
+cauliflower
+tomato
+Carrot
+celery
+Akihabara store
+A
+B
+AB
+O
+broccoli
+cauliflower
+tomato
+Carrot
+celery
+green pepper
+shallot
+pumpkin
+onion
+cabbage
+radish
+potato
+garlic
+olive
+Truffle
+lettuce
+asparagus
+parsley
+basil
+paprika
+Dejiko
+Usada
+Puchiko
+Piyoko
+Riku
+Kai
+Ku
+Gema
+Gappa
+Atka mackerel mirin
+Mysterious gema
+Bragema member
+I
+Older sister
+Piyoko
+Me
+Lieutenant General
+Major
+Marshal
+myself
+me
+cash register
+Customer service
+Goods organization
+cleaning
+reconnaissance
+Abacus
+calculator
+bare hands
+Rollerblade
+transceiver
+cart
+forklift
+mop
+vacuum cleaner
+Amazing vacuum cleaner
+Clean with a beam
+Popular gathering
+Low price purchase
+none
+person
+food
+drink
+animal
+plant
+place
+playground
+work
+tv set
+manga
+vehicle
+play

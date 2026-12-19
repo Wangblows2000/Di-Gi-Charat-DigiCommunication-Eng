@@ -1,0 +1,54 @@
+DSCBase $40B76C
+
+
+
+
+Subscript 0
+# ともだちとめいしのこうかんするにゅ
+ShowTextBox "Exchange business cards with a friend, nyu."
+EndScript
+
+
+
+Subscript 1
+Fade 1 15
+HideChara
+EndScript
+
+
+
+Subscript 2
+# いままでもらったともだちのめいしを見るにゅ
+ShowTextBox "See business cards you already have, nyu."
+EndScript
+
+
+
+Subscript 3
+Fade 1 15
+HideChara
+EndScript
+
+
+
+Subscript 4
+# みんなのめいしのランキングを見るにゅ
+ShowTextBox "Take a look at the Business Card Rankings, nyu."
+EndScript
+
+
+
+Subscript 5
+HideChara
+EndScript
+
+
+
+Subscript 6
+ShowChara 3 2 17
+EndScript
+
+
+
+Subscript 7
+EndScript

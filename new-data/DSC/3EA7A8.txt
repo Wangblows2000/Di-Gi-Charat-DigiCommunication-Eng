@@ -1,0 +1,539 @@
+DSCBase $3EA7A8
+
+
+
+### Prefill data: $83
+Subscript 0
+ShowChara 2 4 23
+# アタシ、昔$1を飼っていたことあるのよ
+ShowTextBox "A long time ago, I used to have a pet $1."
+WaitTextBox
+# 店長さんは何か動物飼ってたりしました？
+ShowTextBox "Manager, have you ever had a pet?"
+WaitTextBox
+# 飼ってたどうぶつ
+ShowTextPrompt 3 "Pet"
+JumpOnSelection 2 0 1 0
+Label 0
+ShowChara 2 0 23
+# $9ね、$9もかわいいわよね
+ShowTextBox "A $9, they're cute."
+WaitTextBox
+EndScript
+Label 1
+ShowChara 2 0 22
+# ふーん、そうなの
+# 残念…
+ShowTextBox "Hmm, is that so? Too bad..."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $83
+Subscript 1
+ShowChara 2 4 22
+# ところで$1って何を食べるのかしら？
+ShowTextBox "By the way, what does a $1 eat?"
+WaitTextBox
+# $1のエサ
+ShowTextPrompt 1 "$1 bait"
+JumpOnSelection 2 2 3 0
+Label 2
+ShowChara 2 0 23
+# さすが店長さん、物知りね
+ShowTextBox "Good work, manager. You know a lot."
+WaitTextBox
+EndScript
+Label 3
+ShowChara 2 0 22
+# 知らない？
+# …うーん、なんだったかしら？
+ShowTextBox "You don't know? Mmmmm... what was it?"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80
+Subscript 2
+ShowChara 2 4 23
+# アタシ、$1さんをとても尊敬してるの
+ShowTextBox "I really respect $1."
+WaitTextBox
+ShowChara 2 0 22
+# 店長さんも、尊敬している人っています？
+ShowTextBox "Manager, is there anyone you respect?"
+WaitTextBox
+# そんけいしている人
+ShowTextPrompt 0 "Person you respect"
+JumpOnSelection 2 4 5 0
+Label 4
+ShowChara 2 0 23
+# へー、あの人もとても素敵よね
+ShowTextBox "Wow, they're really nice."
+WaitTextBox
+EndScript
+Label 5
+ShowChara 2 0 22
+# もしかして、店長さんも$1さんが好きなの？
+ShowTextBox "Then, does that mean you like $1?"
+WaitTextBox
+ShowChara 2 0 23
+# アタシといっしょね
+ShowTextBox "Me too."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $01,$85
+Subscript 3
+ShowChara 2 4 22
+# $1ってどこで作られてるのかしら？
+ShowTextBox "Where do they make $1?"
+WaitTextBox
+# 誰か知ってる？
+ShowTextBox "Does anyone know?"
+WaitTextBox
+# $1の原産地
+ShowTextPrompt 5 "$1 place"
+JumpOnSelection 2 6 7 0
+Label 6
+ShowChara 2 0 23
+# へえ、そうなんだ
+ShowTextBox "Wow, is that true?"
+WaitTextBox
+# またひとつ賢くなっちゃったわ
+ShowTextBox "I've gotten a little smarter."
+WaitTextBox
+EndScript
+Label 7
+ShowChara 3 4 17
+# $1の原産地は$2にゅ…
+ShowTextBox "They make $1 at $2, nyu..."
+WaitTextBox
+ShowChara 2 4 22
+# へぇ…
+# よく知ってるわね
+ShowTextBox "Wow...\nYou know a lot."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $07,$81
+Subscript 4
+ShowChara 2 4 22
+# ふう、やっと$1が終ったわ
+ShowTextBox "Phew, I'm finally done the $1 job."
+WaitTextBox
+# 店長さん、まだ他にお仕事あります？
+ShowTextBox "Manager, are there any other jobs to do?"
+WaitTextBox
+# うさだのしごと
+ShowTextPrompt 7 "Job for Usada"
+JumpOnSelection 2 8 9 0
+Label 8
+ShowChara 2 0 23
+# わかりました、すぐに始めますね
+ShowTextBox "OK, I'll get on it right away."
+WaitTextBox
+EndScript
+Label 9
+ShowChara 2 0 23
+# それじゃあ、ひとやすみして、$2でも食べましょうか
+ShowTextBox "Well then, I think I'll take a break and eat some $2."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $06,$84
+Subscript 5
+ShowChara 2 4 22
+# そういえばもうすぐ、$1の$2が見ごろの季節ね
+ShowTextBox "Speaking of, soon it'll be the best time to see the $2 flowers at $1."
+WaitTextBox
+# 店長さんは好きな花とかある？
+ShowTextBox "Manager, do you have a favorite flower?"
+WaitTextBox
+# 好きな花
+ShowTextPrompt 4 "Favorite flower"
+JumpOnSelection 2 10 11 0
+Label 10
+ShowChara 2 0 23
+# そうね、$9の花も咲くころね
+ShowTextBox "I see. It's also time for the $9 flowers to bloom."
+WaitTextBox
+# 今度よかったら見に行かない？
+ShowTextBox "If it's OK, won't you come to see them?"
+WaitTextBox
+EndScript
+Label 11
+ShowChara 2 0 22
+# あんまりお花とか興味ないんだ？
+ShowTextBox "So you don't have much interest in flowers?"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $87
+Subscript 6
+ShowChara 2 4 22
+# ふう～
+# 今日は$1が忙しくて、ノドが渇くわね
+ShowTextBox "Phew~\nToday I've been so busy with the $1 job, I'm thirsty."
+WaitTextBox
+# なにか飲み物買って来ましょうか？
+ShowTextBox "Won't you go and buy something to drink?"
+WaitTextBox
+# のみもの
+ShowTextPrompt 2 "Drink"
+JumpOnSelection 2 12 13 0
+Label 12
+ShowChara 2 0 22
+# $9ね
+# いいわね、アタシもそれにしようかしら？
+ShowTextBox "$9? Alright, I think I'll go with that too."
+WaitTextBox
+EndScript
+Label 13
+ShowChara 2 0 25
+# …そう
+# じゃあ、アタシも遠慮しとくわ
+ShowTextBox "...sure.\nWell then, I'll hold off too."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $86,$80
+Subscript 7
+ShowChara 2 4 22
+# そういえば、今日$1で$2のコンサートがあるんですってね
+ShowTextBox "That reminds me, today $2 is going to have a concert at $1."
+WaitTextBox
+ShowChara 2 0 25
+# アタシも行ってみたいんだけど…
+ShowTextBox "I'd like to go..."
+WaitTextBox
+ShowChara 2 0 22
+# 店長さんは、誰のコンサートなら行ってみたい？
+ShowTextBox "Manager, whose concerts would you like to go to?"
+WaitTextBox
+# 好きなアーティスト
+ShowTextPrompt 0 "Favorite artist"
+JumpOnSelection 2 14 15 0
+Label 14
+ShowChara 2 0 26
+# え～～～！
+# 店長さんて$9のファンだったの？
+ShowTextBox "Whaaaaat! You're a fan of $9?"
+WaitTextBox
+ShowChara 2 0 22
+# 意外ね…
+ShowTextBox "I wasn't expecting that..."
+WaitTextBox
+EndScript
+Label 15
+ShowChara 2 0 22
+# 好きな歌手とかいないの…？
+# 仕事ひとすじなのね
+ShowTextBox "You don't have a favorite singer...? You must be really devoted to your work."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $85
+Subscript 8
+ShowChara 2 4 22
+# 今$1では、花がいっぱい咲いてるんですって
+ShowTextBox "I heard that lots of flowers are blooming right now at $1."
+WaitTextBox
+# 何の花か知ってる？
+ShowTextBox "Do you know what flowers?"
+WaitTextBox
+# しょくぶつ
+ShowTextPrompt 4 "Plant"
+JumpOnSelection 2 16 17 0
+Label 16
+ShowChara 2 0 23
+# へ～そうなんだ
+# 店長さんって物知りね
+ShowTextBox "Wow, really? You know a lot, huh?"
+WaitTextBox
+EndScript
+Label 17
+ShowChara 2 0 25
+# …そう、知らないんだ
+ShowTextBox "...I see, you don't know."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $89
+Subscript 9
+ShowChara 2 4 22
+# アタシ『$1』って知ってるわよ
+ShowTextBox "I know \"$1\"."
+WaitTextBox
+# たしか動物が活躍するマンガよね
+ShowTextBox "If I remember correctly, animals play a big part in that manga."
+WaitTextBox
+ShowChara 2 0 56
+# どんな動物だったっけ？
+ShowTextBox "What animal was it?"
+WaitTextBox
+# どうぶつ
+ShowTextPrompt 3 "Animal"
+JumpOnSelection 2 18 19 0
+Label 18
+ShowChara 2 0 23
+# そう、そうよ
+# $9だったわ！
+ShowTextBox "Yes, yes! It was the $9!"
+WaitTextBox
+# いろんな$9がいっぱい出てくるのよね
+ShowTextBox "A lot of various kinds of $9 appear in it."
+WaitTextBox
+EndScript
+Label 19
+ShowChara 2 0 22
+# 店長さんも知らないんなら、しょうがないか
+ShowTextBox "Well, if even you don't know..."
+WaitTextBox
+ShowChara 2 0 55
+# もっとアタシも勉強しないとね
+ShowTextBox "I guess I have to study more."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80
+Subscript 10
+ShowChara 2 4 22
+# $1の出身はすごいところなの
+ShowTextBox "$1 was born in an amazing place."
+WaitTextBox
+# $1の出身地
+ShowTextPrompt 5 "$1's birthplace"
+JumpOnSelection 2 20 21 0
+Label 20
+ShowChara 2 0 23
+# そう、$9よ
+ShowTextBox "I see, it was $9."
+WaitTextBox
+ShowChara 2 0 55
+# 意外すぎて、ちょ
+# っと驚いちゃうわ
+# よね
+ShowTextBox "That's really unexpected! I'm a little surprised."
+WaitTextBox
+EndScript
+Label 21
+ShowChara 2 0 27
+# う～ん、どこだっ
+# たかしら？
+ShowTextBox "Hmmm, where was it?"
+WaitTextBox
+# 思い出せないと悔
+# しいのよね～！
+ShowTextBox "It's annoying when I can't remember~!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80
+Subscript 11
+ShowChara 2 4 22
+# ねえ店長さん
+ShowTextBox "Hey, Manager."
+WaitTextBox
+# 店長さんはひまな
+# 時何してるの？
+ShowTextBox "What do you do in your free time?"
+WaitTextBox
+# ひまな時すること
+ShowTextPrompt 11 "Free time activity"
+JumpOnSelection 2 22 23 0
+Label 22
+ShowChara 2 0 23
+# へぇ～
+# $9なんて意外ね～
+ShowTextBox "Wow~ I wasn't expecting you to do $9~"
+WaitTextBox
+ShowChara 2 0 56
+# そんな風には見えないけど…
+ShowTextBox "You don't really look like you'd be into that..."
+WaitTextBox
+EndScript
+Label 23
+ShowChara 2 0 55
+# …そうよね～
+ShowTextBox "...I see~"
+WaitTextBox
+# 何をするにもお金
+# がかかるもんね
+ShowTextBox "Doing anything costs money, right?"
+WaitTextBox
+ShowChara 2 0 22
+# 家で勉強とか読書
+# してた方がマシよ
+# ね
+ShowTextBox "Studying or reading in your house is better, right?"
+WaitTextBox
+ShowChara 2 0 25
+# でも時々、息抜き
+# は必要かしら…
+ShowTextBox "However, I think that you need to relax sometimes..."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80
+Subscript 12
+ShowChara 2 4 55
+# 今日その$1がマンガを買って行ったわ
+ShowTextBox "Today, $1 came and bought a manga."
+WaitTextBox
+# 何てタイトルか知ってる？
+ShowTextBox "Do you know its title?"
+WaitTextBox
+# マンガ
+ShowTextPrompt 9 "Manga"
+JumpOnSelection 2 24 25 0
+Label 24
+ShowChara 2 0 55
+# そう、よりにもよって『$9』なのよ
+ShowTextBox "Yes, of all things, it was \"$9\"."
+WaitTextBox
+ShowChara 2 0 25
+# アタシの抱いてた
+# 理想が…ああ…
+ShowTextBox "My dearly-held image of them...aaaah..."
+WaitTextBox
+EndScript
+Label 25
+ShowChara 2 0 55
+# …そうよね～
+# 知ってるはずない
+# わよね
+ShowTextBox "...I see~\nI shouldn't expect you to know."
+WaitTextBox
+# 知らない方が幸せ
+# だったのかも…
+ShowTextBox "Perhaps I'd be happier if I didn't know..."
+WaitTextBox
+EndScript
+
+
+### Prefill data: $81
+Subscript 13
+ShowChara 2 4 22
+# いろんな$1を紹介してるテレビ番組があるんですってね
+ShowTextBox "There's a TV show that showcases a lot of various kinds of $1."
+WaitTextBox
+# なんて番組か知ってる？
+ShowTextBox "Do you know what show?"
+WaitTextBox
+# テレビばんぐみ
+ShowTextPrompt 8 "TV show"
+JumpOnSelection 2 26 27 0
+Label 26
+ShowChara 2 0 23
+# そうそう！
+# 『$9』！
+ShowTextBox "Yes, yes! \"$9\"!"
+WaitTextBox
+# おかげであの番組視聴率いいらしいわよ
+ShowTextBox "It seems to be getting really good ratings!"
+WaitTextBox
+# アタシも見なくっ
+# ちゃ！
+ShowTextBox "I have to watch it too!"
+WaitTextBox
+EndScript
+Label 27
+ShowChara 2 0 26
+# えッ！？
+# 店長さん知らない
+# の～！？
+ShowTextBox "What?! You don't know~?!"
+WaitTextBox
+ShowChara 2 0 55
+# ハァ…
+# たまには世間って
+# ものにも注目して
+# ください
+ShowTextBox "*sigh*... Please be more attentive to the world around you every once in a while!"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $80,$81
+Subscript 14
+ShowChara 2 4 22
+# 最近$1は$2の食べすぎで太ったのよね
+ShowTextBox "Recently, $1 has been getting fat because they've been eating too much $2."
+WaitTextBox
+# しかも変な乗り物
+# にも乗ってるから
+# さらに運動不足…
+ShowTextBox "They've been riding a strange vehicle and not getting enough exercise..."
+WaitTextBox
+# のりもの
+ShowTextPrompt 10 "Vehicle"
+JumpOnSelection 2 28 29 0
+Label 28
+ShowChara 2 0 23
+# そうそう…真っ赤な$9に乗ってるのよ
+ShowTextBox "Yes, yes... They've been riding a red $9."
+WaitTextBox
+ShowChara 2 0 55
+# ここだけの話…
+# あれって似合ってないわよね
+ShowTextBox "Don't tell anyone else, but... it doesn't really suit them."
+WaitTextBox
+EndScript
+Label 29
+ShowChara 2 0 24
+# ちょっと店長さん
+# アタシの話ちゃん
+# と聞いてる？
+ShowTextBox "Hold on, are you even listening to what I'm saying?"
+WaitTextBox
+EndScript
+
+
+### Prefill data: $85
+Subscript 15
+ShowChara 2 4 22
+# $1かあ…
+# たしか人気テーマパークがあるのよね～
+ShowTextBox "$1... I remember there's a popular theme park there~"
+WaitTextBox
+ShowChara 2 0 56
+# なんてとこだったかしら？
+ShowTextBox "What was it called?"
+WaitTextBox
+# テーマパーク
+ShowTextPrompt 6 "Theme park"
+JumpOnSelection 2 30 31 0
+Label 30
+ShowChara 2 0 23
+# そうそう、$9！
+ShowTextBox "Yes, yes, $9!"
+WaitTextBox
+# あそこってとって
+# も楽しいアトラク
+# ションがいっぱい
+# あるんだってね♪
+ShowTextBox "I heard that there're a lot of very fun attractions there♪"
+WaitTextBox
+EndScript
+Label 31
+ShowChara 2 0 25
+# 知らないんですか
+# ？
+ShowTextBox "So you don't know?"
+WaitTextBox
+# 意外に遅れてるん
+# だ…
+ShowTextBox "I wasn't expecting you to be so behind the times..."
+WaitTextBox
+EndScript
