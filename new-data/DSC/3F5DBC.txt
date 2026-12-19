@@ -78,7 +78,7 @@ ShowTextBox "Okay..."
 WaitTextBox
 # 勇気を出して、が
 # んばってみる…
-ShowTextBox "I''m a little\nnervous, but\nI'll give it\neverything I've\ngot...!"
+ShowTextBox "I'm a little\nnervous, but\nI'll give it\neverything I've\ngot...!"
 WaitTextBox
 # じゃ、結果は来週
 # 報告するわね…

@@ -15,7 +15,7 @@ ShowTextBox "Ma..ger, ... up"
 WaitTextBox
 ShowChara 3 0 0
 # 目を覚…すにゅ…
-ShowTextBox "Wake .., nyu..."
+ShowTextBox "Wa...ke up,\nnyu..."
 WaitTextBox
 ShowChara 1 0 0
 # 店長しゃん、起きるに

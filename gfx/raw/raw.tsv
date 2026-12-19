@@ -57,3 +57,12 @@
 160B92	hex	96	shop HUD date font: "/" (code 30, was unused "0")
 0E6984	hex	128	shop HUD date layout template: month / day (weekday)
 160588	hex	40	HUD money font (g8x10) glyph 円 -> yen sign
+15AB22	hex	1152	day-change card font g48: / (code 20)
+15AFA4	hex	1152	day-change card font g48: Mo (code 21)
+15B426	hex	1152	day-change card font g48: Tu (code 22)
+15B8A8	hex	1152	day-change card font g48: We (code 23)
+15BD2A	hex	1152	day-change card font g48: Th (code 24)
+15C1AC	hex	1152	day-change card font g48: Fr (code 25)
+15C62E	hex	1152	day-change card font g48: Sa (code 26)
+15CAB0	hex	1152	day-change card font g48: Su (code 27)
+0E6768	hex	12	day-change card format "%d/%d(%c)" (0x20 = "/" glyph)

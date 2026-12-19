@@ -1425,4 +1425,4 @@ Ptr $1B52C "Popular"
 # 不人気商品
 Ptr $1B530 "Unpopular"
 # なし
-Ptr $1B86C $1B908 "nothing"
+Ptr $1B86C $1B908 "none"

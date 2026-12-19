@@ -2,7 +2,7 @@
 usage: python3 gfx/scripts/raw_gen.py [--preview DIR]
 Writes gfx/raw/<OFF>.png (+ .map / .hex) and gfx/raw/raw.tsv, consumed by tools/rawinject.py after the build.
 Sources are read from the ORIGINAL rom (rom/*.gba); everything is edited in place at the same offset and size."""
-import os, sys, struct
+import os, sys, struct, math
 sys.path.insert(0, os.path.dirname(__file__))
 import raw_lib as L
 from PIL import Image
@@ -286,6 +286,88 @@ def datefont():
 
 
 datefont()
+
+
+# ---------------------------------------------------------------- day-change title card "3月17日(月)" -> "3/17(Mo)"
+# Big anti-aliased font g48 = MFM 15AAEC: 20 glyphs x 1154 bytes (u16 code + 48x48 4bpp row-major, 24 bytes/row).
+# Codes: 20 space, 21-27 月火水木金土日, 28 ( 29 ), 30-39 digits. Index 14 = white fill, 1..13 = edge ramp
+# (dark outline fading out), 0 = transparent. Card is drawn by sprintf(fmt at 0E6768, month, day, 0x21+weekday):
+# "%d月%d日(%c)". New fmt "%d\x20%d(%c)" with glyph 20 (space, otherwise unused here) redrawn as "/".
+G48 = 0x15AB20
+CT, CB, XT = 7, 40, 19.5  # cap top, baseline, x-height top (skeleton coordinates)
+G48_LET = {  # (width, [polylines]) skeleton strokes; x relative to the letter's left edge
+    'M': (15, [[(0, CB), (0, CT), (7.5, 28), (15, CT), (15, CB)]]),
+    'T': (15, [[(0, CT), (15, CT)], [(7.5, CT), (7.5, CB)]]),
+    'W': (16, [[(0, CT), (3.5, CB), (8, 18), (12.5, CB), (16, CT)]]),
+    'F': (12, [[(0, CB), (0, CT), (12, CT)], [(0, 23), (10, 23)]]),
+    'S': (13, [[(13, 10.5), (10, CT), (4, CT), (0, 10.5), (0, 17.5), (3.5, 21.5), (9.5, 24.5), (13, 28.5),
+                (13, 36.5), (9.5, CB), (3.5, CB), (0, 36.5)]]),
+    'o': (12, [[(6 + 6 * math.cos(a / 16 * math.pi), 29.75 + 10.25 * math.sin(a / 16 * math.pi)) for a in range(33)]]),
+    'u': (12, [[(0, XT), (0, 35.5), (3, CB), (8.5, CB), (12, 36)], [(12, XT), (12, CB)]]),
+    'e': (12, [[(0.5, 29), (12, 29), (12, 24.5), (9, XT), (3, XT), (0, 24.5), (0, 35.5), (3, CB), (9, CB), (12, 37)]]),
+    'h': (12, [[(0, CT), (0, CB)], [(0, 24.5), (4, XT), (9, XT), (12, 23.5), (12, CB)]]),
+    'r': (10, [[(0, XT), (0, CB)], [(0, 26), (4, 20.5), (10, XT)]]),
+    'a': (12, [[(1, 21.5), (4, XT), (9, XT), (12, 23), (12, CB)], [(12, 29), (4, 29), (0, 32.5), (0, 37), (3, CB),
+                                                                   (9, CB), (12, 36.5)]]),
+}
+
+
+def g48_glyph(strokes, r=2.7):
+    def segd(px, py, a, b):
+        (x1, y1), (x2, y2) = a, b
+        dx, dy = x2 - x1, y2 - y1
+        L2 = dx * dx + dy * dy
+        t = 0 if L2 == 0 else max(0, min(1, ((px - x1) * dx + (py - y1) * dy) / L2))
+        return math.hypot(px - x1 - t * dx, py - y1 - t * dy)
+    segs = [(p[i], p[i + 1]) for p in strokes for i in range(len(p) - 1)]
+    px = [[0] * 48 for _ in range(48)]
+    for y in range(48):
+        for x in range(48):
+            dd = min(segd(x + .5, y + .5, a, b) for a, b in segs) - r
+            if dd <= 0:
+                px[y][x] = 14
+            elif dd <= 2.5:
+                px[y][x] = max(1, min(13, round(1 + 5 * dd)))
+    out = bytearray()
+    for row in px:
+        for x in range(0, 48, 2):
+            out.append(row[x] | row[x + 1] << 4)
+    return bytes(out), px
+
+
+def g48_card():
+    sheet = []
+    jobs = [(0, '/', [[(12, 43), (36, 4)]])]
+    for i, wd in enumerate(['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su']):
+        (w1, s1), (w2, s2) = G48_LET[wd[0]], G48_LET[wd[1]]
+        x0 = (48 - (w1 + 9 + w2)) / 2
+        st = [[(x0 + x, y) for x, y in p] for p in s1] + [[(x0 + w1 + 9 + x, y) for x, y in p] for p in s2]
+        jobs.append((1 + i, wd, st))
+    for i, name, st in jobs:
+        data, px = g48_glyph(st)
+        off = G48 + i * 1154 + 2
+        assert L.ROM[off - 1] == 0x20 + i
+        open(os.path.join(L.RAW, '%06X.hex' % off), 'w').write(data.hex() + '\n')
+        TSV.append(('%06X' % off, 'hex', '1152', 'day-change card font g48: %s (code %02X)' % (name, 0x20 + i)))
+        sheet.append(px)
+    fmt = L.ROM[0xE6768:0xE6774]
+    assert fmt == b'%d!%d\'(%c)\x00\x00', fmt
+    new = b'%d %d(%c)'.ljust(12, b'\x00')
+    open(os.path.join(L.RAW, '0E6768.hex'), 'w').write(new.hex() + '\n')
+    TSV.append(('0E6768', 'hex', '12', 'day-change card format "%d/%d(%c)" (0x20 = "/" glyph)'))
+    if PREV:
+        im = Image.new('RGB', (len(sheet) * 50, 48), (0, 160, 160))
+        for k, px in enumerate(sheet):
+            for y in range(48):
+                for x in range(48):
+                    c = px[y][x]
+                    if c:
+                        v = 255 if c == 14 else max(0, 40 + (c - 7) * 25) if c > 7 else max(0, 160 - c * 22)
+                        im.putpixel((k * 50 + x, y), (v, v, v))
+        im.resize((im.width * 2, im.height * 2), Image.NEAREST).save(os.path.join(PREV, 'g48.png'))
+
+
+g48_card()
 
 
 # Multi Chat skip button (x4) = MBM 6A7254 (its MCM 6A726C): handled by the MBM pipeline, not here.

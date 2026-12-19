@@ -50,7 +50,7 @@ WaitTextBox
 ShowChara 2 1 55
 # ほめてない、ほめ
 # てない…
-ShowTextBox "Please, nyo~\nYour praise\nis too much\nfor me, nyo!"
+ShowTextBox "I wasn't\npraising you,\nI wasn't\npraising you..."
 WaitTextBox
 SineWipe 30
 Wait 30

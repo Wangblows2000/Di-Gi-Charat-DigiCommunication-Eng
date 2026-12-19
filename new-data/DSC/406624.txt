@@ -24,7 +24,7 @@ ShowChara 5 1 35
 # 先ほど、ピョコラ
 # 様からご命令があ
 # ったのだが…
-ShowTextBox "A little while\nago, I received\nan order from\nLady Pycola."
+ShowTextBox "A little while\nago, I received\nan order from\nLady Pyocola."
 WaitTextBox
 ShowChara 7 2 47
 # 命令？
