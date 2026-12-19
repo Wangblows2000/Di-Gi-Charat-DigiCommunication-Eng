@@ -6,6 +6,11 @@ import mfmfont
 
 _cache = {}
 
+# glyphs replaced for legibility: the game's h5x10 'm' is 4px and reads as 'n'
+PATCH = {
+    ('h5x10', 'm'): ['.....', '.....', '####.', '#.#.#', '#.#.#', '#.#.#', '#.#.#', '#.#.#', '#.#.#', '.....'],
+}
+
 
 def _sjis_code(ch):
     if ch == ' ':
@@ -38,6 +43,9 @@ def trim(rows):
 def glyph(fname, ch, prop=True, space=None):
     """Returns (rows cropped horizontally, advance). prop=True trims side bearings (variable width)."""
     w, h, g = font(fname)
+    if (fname, ch) in PATCH:
+        p = [[1 if c == '#' else 0 for c in r] for r in PATCH[(fname, ch)]]
+        return p, len(p[0])
     code = _sjis_code(ch)
     rows = g.get(code)
     if rows is None:
