@@ -184,7 +184,7 @@ ShowTextBox "What do you think, Manager!?"
 WaitTextBox
 # いいんじゃない
 # このお店を守ろう
-ShowSelMenu09 2 "That's fine!\nI'll protect this store!"
+ShowSelMenu09 2 "That's fine!\nProtect the shop"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 4 2 29

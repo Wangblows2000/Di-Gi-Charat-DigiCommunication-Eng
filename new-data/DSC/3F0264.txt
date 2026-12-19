@@ -103,7 +103,7 @@ ShowTextBox "What do you mean, \"what idea\"? The picnic, of course!"
 WaitTextBox
 # もちろんＯＫ！
 # 何のことだっけ？
-ShowSelMenu09 2 "Right! Let's do it!\nWhat's that, again?"
+ShowSelMenu09 2 "Of course, OK!\nWhat was that?"
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 2 0 25
@@ -271,7 +271,7 @@ ShowTextBox "What do you mean, \"what idea\"? The picnic, of course!"
 WaitTextBox
 # もちろんＯＫ！
 # 何のことだっけ？
-ShowSelMenu09 2 "Right! Let's do it!\nWhat's that, again?"
+ShowSelMenu09 2 "Of course, OK!\nWhat was that?"
 JumpOnSelection 2 2 3 0
 Label 3
 ShowChara 2 0 25

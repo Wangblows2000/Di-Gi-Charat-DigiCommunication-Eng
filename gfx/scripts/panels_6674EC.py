@@ -52,6 +52,12 @@ def rebuild_disc(im):
                     px[x, y] = src[x, y + dy]
                     break
             continue
+        if r <= R - 4:  # interior: horizontal streak texture from the clean band under the kanji
+            yy = 63 + (y % 3)
+            span = [xx for xx in range(249, 306) if math.hypot(xx - CX, yy - CY) <= R - 4]
+            sx = span[(x - span[0] + (y * 13) % len(span)) % len(span)]  # per-row shift keeps streaks horizontal
+            px[x, y] = src[sx, yy]
+            continue
         want = math.atan2(-(y - CY), x - CX)  # vertical mirror angle (bottom half is mostly clean)
         best = min(clean, key=lambda c: (abs(c[0] - r) > 0.5, abs(c[0] - r) // 0.5,
                                          abs(math.remainder(c[1] - want, 2 * math.pi))))
@@ -65,7 +71,8 @@ def main():
     st = {'font': 'k12', 'bold': 1, 'spacing': 2, 'fg': 62, 'outline': 5, 'gradient': [[0, 62], [7, 45]]}
     ops += thick('Final', cx=277, y=30, **st)
     ops += thick('Report', cx=277, y=46, **st)
-    ops.append({'op': 'inpaint', 'rect': [348, 105, 416, 119], 'keep': [i for i in range(64) if i not in LABEL]})
+    ops.append({'op': 'copy', 'from': NAME, 'rect': [349, 90, 417, 103], 'to': [349, 105]})  # clean streaks above
+    ops.append({'op': 'inpaint', 'rect': [347, 119, 417, 119],'keep': [i for i in range(64) if i not in LABEL]})
     ops.append({'op': 'text', 'text': 'Shop Points', 'font': 'h6x12', 'bold': 1, 'spacing': 2, 'x': 351, 'y': 107,
                 'fg': 62, 'outline': 2})
     gfxtext.load = lambda n, _im=im: _im if n == NAME else Image.open(os.path.join(gfxtext.ORIG, n + '.png'))

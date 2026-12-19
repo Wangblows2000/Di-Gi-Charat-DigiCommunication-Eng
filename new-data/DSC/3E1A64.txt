@@ -43,7 +43,7 @@ ShowTextBox "Y-You really want to delete all those memories, gema!?"
 WaitTextBox
 # やっぱり残す
 # 消す！！
-ShowSelMenu09 2 "Actually, keep it\nDelete it!!!"
+ShowSelMenu09 2 "I'll keep it\nDelete it!!!"
 EndScript
 
 
