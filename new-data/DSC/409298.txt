@@ -34,7 +34,7 @@ Subscript 3
 ShowChara 2 4 23
 # $2ってかわいいわね
 # そう思わない？
-ShowTextBox "$2 is cute, isn't it?\nDon't you think so?"
+ShowTextBox "$2 is cute,\nisn't it?\nDon't you think\nso?"
 Wait 60
 EndScript
 
@@ -71,7 +71,7 @@ Subscript 7
 ShowChara 2 4 23
 # $2のコツは愛情よ
 # ていねいにね
-ShowTextBox "The secret to $2 is love.\nBe careful and thorough."
+ShowTextBox "The secret to\n$2 is love.\nBe careful and\nthorough."
 Wait 60
 EndScript
 
@@ -198,7 +198,7 @@ Subscript 21
 ShowChara 2 4 56
 # 次の号の『$2』楽しみね
 # はやく読みたくない？
-ShowTextBox "I'm looking forward to the next issue of \"$2\".\nDon't you want to read it soon?"
+ShowTextBox "I'm looking\nforward to the\nnext issue of\n\"$2\".\nDon't you want\nto read it soon?"
 Wait 60
 EndScript
 
@@ -208,7 +208,7 @@ Subscript 22
 ShowChara 2 4 23
 # 来週、人力$2の大会があるんですって
 # みんなで見に行きましょうか？
-ShowTextBox "I hear there's a human-powered $2 contest next week.\nShall we all go watch?"
+ShowTextBox "I hear there's a\nhuman-powered\n$2 contest\nnext week.\nShall we all go\nwatch?"
 Wait 60
 EndScript
 
@@ -230,7 +230,7 @@ Subscript 24
 ShowChara 2 4 23
 # $2さん、最近有名になっちゃったわね
 # 昔からのファンとしてはちょっと複雑な気分…
-ShowTextBox "$2 has become famous lately, hasn't that happened?\nAs a longtime fan, I feel a bit mixed about it..."
+ShowTextBox "$2 has\nbecome famous\nlately, hasn't\nthat happened?\nAs a longtime\nfan, I feel a\nbit mixed about\nit..."
 Wait 60
 EndScript
 
@@ -258,7 +258,7 @@ Subscript 27
 ShowChara 2 4 23
 # 『$2の里』って言うテーマパークがあるんですって
 # 一度行ってみたいわね
-ShowTextBox "I hear there's a theme park called \"$2 Village\".\nI'd like to go once."
+ShowTextBox "I hear there's a\ntheme park\ncalled \"$2\nVillage\".\nI'd like to go\nonce."
 Wait 60
 EndScript
 
@@ -304,7 +304,7 @@ Subscript 32
 ShowChara 2 4 56
 # 『$2』って実は40年前に白黒で放映されてるのよ
 # 今のはリメイクなの
-ShowTextBox "\"$2\" actually aired in black and white 40 years ago.\nThe current one is a remake."
+ShowTextBox "\"$2\"\nactually aired\nin black and\nwhite 40 years\nago.\nThe current one\nis a remake."
 Wait 60
 # 知ってた？
 ShowTextBox "Did you know?"

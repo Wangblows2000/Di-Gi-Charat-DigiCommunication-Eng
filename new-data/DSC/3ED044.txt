@@ -35,7 +35,7 @@ ShowTextBox "Hey!"
 WaitTextBox
 # お店に$1連れてきたの誰よっ！
 # 店内はペット厳禁よっ！
-ShowTextBox "Who brought $1 into the shop?!\nNo pets allowed in the store!"
+ShowTextBox "Who brought\n$1 into the\nshop?!\nNo pets allowed\nin the store!"
 WaitTextBox
 EndScript
 
@@ -85,7 +85,7 @@ Subscript 7
 ShowChara 2 4 22
 # $1かぁ…
 # 女の子のあこがれなのよね～
-ShowTextBox "$1, huh...\nEvery girl dreams of that."
+ShowTextBox "$1, huh...\nEvery girl\ndreams of that."
 WaitTextBox
 ShowChara 2 0 23
 # アタシも$1の花束とか、もらえれるといいな～
@@ -99,7 +99,7 @@ Subscript 8
 ShowChara 2 4 27
 # あ～～～ッ！
 # アタシ『$1』のスタッフに昔スカウトされたことあったのよ～！！
-ShowTextBox "Ah~~~!\nI was scouted by the staff of \"$1\" once, you know~!!"
+ShowTextBox "Ah~~~!\nI was scouted by\nthe staff of\n\"$1\" once,\nyou know~!!"
 WaitTextBox
 ShowChara 2 0 22
 # …でも、今の仕事の方が楽しいけど…ね♪
@@ -113,7 +113,7 @@ Subscript 9
 ShowChara 2 4 22
 # $1かぁ…
 # あれってドキドキするのよね～
-ShowTextBox "$1, huh...\nThat gets my heart racing."
+ShowTextBox "$1, huh...\nThat gets my\nheart racing."
 WaitTextBox
 ShowChara 2 0 55
 # 大勢ですると、もう手がつけられないし～
@@ -172,12 +172,12 @@ WaitTextBox
 ShowChara 1 4 16
 # うさだは$1がお気に入りだにょ～
 # でも色までこだわらなくてもいいにょ～
-ShowTextBox "Usada likes $1, nyo~\nBut it doesn't have to be a certain color, nyo~"
+ShowTextBox "Usada likes\n$1, nyo~\nBut it doesn't\nhave to be a\ncertain color,\nnyo~"
 WaitTextBox
 ShowChara 2 4 24
 # い～や！
 # 絶対に赤ったら赤！！
-ShowTextBox "No way!\nI said red, and red it is!!"
+ShowTextBox "No way!\nI said red, and\nred it is!!"
 WaitTextBox
 # 赤以外認めな～い！！
 ShowTextBox "I won't accept anything but red!!"
@@ -190,7 +190,7 @@ Subscript 14
 ShowChara 2 4 55
 # ふう～
 # $1のしすぎで疲れちゃった
-ShowTextBox "Phew~\nI'm tired from all the $1."
+ShowTextBox "Phew~\nI'm tired from\nall the $1."
 WaitTextBox
 ShowChara 2 0 22
 # 美容のために$2風呂に入って、今日は早く休もうっと！
@@ -208,7 +208,7 @@ WaitTextBox
 ShowChara 2 0 25
 # ……………………
 # $2って、幸せなのかしら？
-ShowTextBox "...............\nI wonder if $2 is really happy?"
+ShowTextBox "...............\nI wonder if\n$2 is really\nhappy?"
 WaitTextBox
 EndScript
 
@@ -225,7 +225,7 @@ ShowTextBox "$2 potpourri!"
 WaitTextBox
 # ねっ♪
 # いい匂いするでしょ？
-ShowTextBox "See?\nDoesn't it smell nice?"
+ShowTextBox "See?\nDoesn't it smell\nnice?"
 WaitTextBox
 ShowChara 9 4 7
 # ……………

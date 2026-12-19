@@ -70,7 +70,7 @@ Subscript 7
 ShowChara 4 4 30
 # 今日も$2明日も$2…
 # たまにはおやすみほしいぴょ～
-ShowTextBox "Today, $2... Tomorrow, $2...\nI want a break, pyo~"
+ShowTextBox "Today, $2...\nTomorrow,\n$2...\nI want a break,\npyo~"
 Wait 60
 EndScript
 
@@ -80,7 +80,7 @@ Subscript 8
 ShowChara 4 4 29
 # 『$2』昨日見たぴょ
 # おもしろかったぴょ
-ShowTextBox "I saw \"$2\" yesterday, pyo.\nIt was pretty good, pyo."
+ShowTextBox "I saw \"$2\"\nyesterday, pyo.\nIt was pretty\ngood, pyo."
 Wait 60
 EndScript
 
@@ -90,7 +90,7 @@ Subscript 9
 ShowChara 4 4 29
 # なぜか病院の待合い室に、『$2』よく置いてあるぴょ
 # なぜぴょ？
-ShowTextBox "There are always a lot of $2 in the waiting room of the hospital, pyo.\nWhy do they do that?"
+ShowTextBox "There are always\na lot of $2\nin the waiting\nroom of the\nhospital, pyo.\nWhy do they do\nthat?"
 Wait 60
 EndScript
 
@@ -253,7 +253,7 @@ Subscript 27
 ShowChara 4 4 29
 # ぴよこ、$2好きぴょ
 # 意外だぴょ？
-ShowTextBox "Piyoko likes $2, pyo.\nSurprising, pyo?"
+ShowTextBox "Piyoko likes\n$2, pyo.\nSurprising, pyo?"
 Wait 60
 EndScript
 
@@ -290,7 +290,7 @@ Subscript 31
 ShowChara 4 4 30
 # あ、まだ$2やってなかったぴょ
 # しりとり終わったらやるぴょ
-ShowTextBox "Ah, I haven't done $2 yet, pyo.\nI'll do it after the word chain, pyo."
+ShowTextBox "Ah, I haven't\ndone $2 yet,\npyo.\nI'll do it after\nthe word chain,\npyo."
 Wait 60
 EndScript
 

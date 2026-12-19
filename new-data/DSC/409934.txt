@@ -36,7 +36,7 @@ ShowChara 2 0 26
 # 「$1」よ！
 # さあ、この後に続
 # けられるかしら？
-ShowTextBox "\"$1\"!\nNow, can you continue from there?"
+ShowTextBox "\"$1\"!\nNow, can you\ncontinue from\nthere?"
 Wait 60
 EndScript
 
@@ -60,7 +60,7 @@ ShowChara 2 0 24
 # ないの！
 # どうしてくれるの
 # よ！
-ShowTextBox "Ugh, it ended in \"n\"!\nWhat are you going to do about it?!"
+ShowTextBox "Ugh, it ended in\n\"n\"!\nWhat are you\ngoing to do\nabout it?!"
 Wait 60
 EndScript
 
@@ -73,7 +73,7 @@ ShowChara 2 0 27
 # きーっ！
 # もう悔しいったら
 # ありゃしない！
-ShowTextBox "I give up, I give up!\nGrr!\nI'm so frustrated I can't stand it!"
+ShowTextBox "I give up, I\ngive up!\nGrr!\nI'm so\nfrustrated I\ncan't stand it!"
 Wait 60
 EndScript
 
@@ -86,7 +86,7 @@ ShowChara 2 4 26
 # ・ローズ様にかか
 # れば赤子の手をひ
 # ねるようなものね
-ShowTextBox "Ohohohohoho!\nFor Rabi~en~Rose, this is child's play!"
+ShowTextBox "Ohohohohoho!\nFor\nRabi~en~Rose,\nthis is child's\nplay!"
 Wait 60
 EndScript
 
@@ -97,7 +97,7 @@ ShowChara 2 4 27
 # きーっ！
 # 次は絶対負けない
 # んだからねーっ！
-ShowTextBox "Grr!\nI definitely won't lose next time!"
+ShowTextBox "Grr!\nI definitely\nwon't lose next\ntime!"
 Wait 60
 EndScript
 
