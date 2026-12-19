@@ -33,7 +33,7 @@ EndScript
 Subscript 3
 ShowChara 3 4 19
 # $2はかわいいわりに臭うにゅ！
-ShowTextBox "!!! 4087E0 3"
+ShowTextBox "$2 may look cute, but it sure smells, nyu!"
 Wait 60
 EndScript
 
@@ -42,7 +42,7 @@ EndScript
 Subscript 4
 ShowChara 3 4 17
 # $2のおひたしは、なかなおいしいにゅ
-ShowTextBox "!!! 4087E0 4"
+ShowTextBox "Boiled and dressed $2 is pretty good, nyu."
 Wait 60
 EndScript
 
@@ -96,7 +96,7 @@ EndScript
 Subscript 10
 ShowChara 3 4 17
 # $2の免許は大人になってからにゅ
-ShowTextBox "!!! 4087E0 10"
+ShowTextBox "You can only get a $2 license once you're grown up, nyu."
 Wait 60
 EndScript
 
@@ -152,7 +152,7 @@ EndScript
 Subscript 16
 ShowChara 3 4 17
 # $2からは特上の$2紙が作られているにゅ
-ShowTextBox "!!! 4087E0 16"
+ShowTextBox "Top-quality $2 paper is made from $2, nyu."
 Wait 60
 EndScript
 
@@ -162,7 +162,7 @@ Subscript 17
 ShowChara 3 4 20
 # $2砂漠にゅ
 # 都会はきびしいにゅ
-ShowTextBox "!!! 4087E0 17"
+ShowTextBox "$2 desert, nyu. The city is harsh, nyu."
 Wait 60
 EndScript
 

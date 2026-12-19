@@ -19,7 +19,7 @@ EndScript
 Subscript 2
 ShowChara 1 0 8
 # ゲームをあそぶにょ！
-ShowTextBox "!!! 40BF4C 0"
+ShowTextBox "Let's play a game, nyo!"
 EndScript
 
 
@@ -29,7 +29,7 @@ ShowChara 1 0 8
 # 通信ケーブルを使って
 # みんなでいっしょにあ
 # そぶにょ！
-ShowTextBox "!!! 40BF4C 1"
+ShowTextBox "Use a Link Cable and play together with everyone, nyo!"
 EndScript
 
 
@@ -38,7 +38,7 @@ Subscript 4
 ShowChara 1 0 8
 # ゲームのあそび方を説
 # 明するにょ！
-ShowTextBox "!!! 40BF4C 2"
+ShowTextBox "I'll explain how to play the games, nyo!"
 EndScript
 
 
@@ -47,7 +47,7 @@ Subscript 5
 ShowChara 1 0 8
 # ゲームのハイスコアを
 # 見るにょ！
-ShowTextBox "!!! 40BF4C 3"
+ShowTextBox "Check the game High Scores, nyo!"
 EndScript
 
 
@@ -56,7 +56,7 @@ Subscript 6
 ShowChara 1 0 8
 # むむむ…これはいった
 # い何にょ？
-ShowTextBox "!!! 40BF4C 4"
+ShowTextBox "Hmm... what in the world is this, nyo?"
 EndScript
 
 
@@ -66,7 +66,7 @@ ShowChara 1 0 8
 # お客さんからおつりを
 # もらってぴったり金額
 # を合わせるにょ！
-ShowTextBox "!!! 40BF4C 5"
+ShowTextBox "Take change from the customers and make the exact amount, nyo!"
 EndScript
 
 
@@ -76,7 +76,7 @@ ShowChara 1 0 8
 # お店の前でお客さんに
 # 声をかけてたくさん連
 # れて来るにょ！
-ShowTextBox "!!! 40BF4C 6"
+ShowTextBox "Call out to customers in front of the shop and bring in a crowd, nyo!"
 EndScript
 
 
@@ -86,7 +86,7 @@ ShowChara 1 0 8
 # 倉庫から言われた通り
 # の荷物を覚えて運び出
 # すにょ！
-ShowTextBox "!!! 40BF4C 7"
+ShowTextBox "Memorize the goods the warehouse asks for and carry them out, nyo!"
 EndScript
 
 
@@ -96,7 +96,7 @@ ShowChara 1 0 8
 # お店中のよごれをお掃
 # 除してぴっかぴかにす
 # るにょ！
-ShowTextBox "!!! 40BF4C 8"
+ShowTextBox "Clean up all the grime in the shop until it sparkles, nyo!"
 EndScript
 
 
@@ -105,7 +105,7 @@ Subscript 11
 ShowChara 1 0 8
 # トランプのポーカーを
 # するにょ！
-ShowTextBox "!!! 40BF4C 9"
+ShowTextBox "Let's play Poker with cards, nyo!"
 EndScript
 
 
@@ -114,7 +114,7 @@ Subscript 12
 ShowChara 1 0 8
 # トランプの大富豪をす
 # るにょ！
-ShowTextBox "!!! 40BF4C 10"
+ShowTextBox "Let's play Daifugo with cards, nyo!"
 EndScript
 
 
@@ -123,7 +123,7 @@ Subscript 13
 ShowChara 1 0 8
 # トランプの７ならべを
 # するにょ！
-ShowTextBox "!!! 40BF4C 11"
+ShowTextBox "Let's play Sevens with cards, nyo!"
 EndScript
 
 
@@ -132,7 +132,7 @@ Subscript 14
 ShowChara 1 0 8
 # トランプのスピードを
 # するにょ！
-ShowTextBox "!!! 40BF4C 12"
+ShowTextBox "Let's play Speed with cards, nyo!"
 EndScript
 
 
@@ -142,7 +142,7 @@ ShowChara 1 0 8
 # でじこがお猿さんを追
 # いかけてさらわれたゲ
 # マを取り戻すにょ！
-ShowTextBox "!!! 40BF4C 13"
+ShowTextBox "Dejiko chases the monkey and gets the kidnapped Gema back, nyo!"
 EndScript
 
 
@@ -152,7 +152,7 @@ ShowChara 1 0 8
 # うさだが空を飛んでブ
 # ラゲマ団に取られたお
 # 菓子を取り返すにょ！
-ShowTextBox "!!! 40BF4C 14"
+ShowTextBox "Usada flies through the sky to take back the candy the Black Gema Gema Gang stole, nyo!"
 EndScript
 
 
@@ -162,7 +162,7 @@ ShowChara 1 0 8
 # ぷちこが毛虫をよけな
 # がらさくらの花びらを
 # 集めるにょ！
-ShowTextBox "!!! 40BF4C 15"
+ShowTextBox "Puchiko dodges caterpillars and collects cherry blossom petals, nyo!"
 EndScript
 
 
@@ -172,7 +172,7 @@ ShowChara 1 0 8
 # ぴよこがブラゲマ団員
 # に豆をぶつけて節分の
 # 練習をするにょ！
-ShowTextBox "!!! 40BF4C 16"
+ShowTextBox "Piyoko pelts Black Gema Gema Gang grunts with beans to practice for Setsubun, nyo!"
 EndScript
 
 
@@ -181,5 +181,5 @@ Subscript 19
 ShowChara 1 0 8
 # みんなでしりとりをす
 # るにょ！
-ShowTextBox "!!! 40BF4C 17"
+ShowTextBox "Let's all play Shiritori together, nyo!"
 EndScript

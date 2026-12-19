@@ -23,7 +23,7 @@ EndScript
 
 Subscript 3
 # 見るめいしを選ぶするぴょ！
-ShowTextBox "!!! 40BCA8 0"
+ShowTextBox "Choose a Card to view, pyo!"
 EndScript
 
 
@@ -40,31 +40,31 @@ EndScript
 
 Subscript 6
 # 入れかえるのかぴょ？それとも、消すぴょ？
-ShowTextBox "!!! 40BCA8 1"
+ShowTextBox "Do you want to swap it, or delete it, pyo?"
 WaitTextBox
 # いれかえ
 # けす
-ShowSelMenu09 2 "!!! 40BCA8 2"
+ShowSelMenu09 2 "!Swap\nDelete"
 EndScript
 
 
 
 Subscript 7
 # ほんとうに消していいのかぴょ？
-ShowTextBox "!!! 40BCA8 3"
+ShowTextBox "Is it really okay to delete it, pyo?"
 WaitTextBox
 # やっぱり消さない
 # 消す！
-ShowSelMenu09 2 "!!! 40BCA8 4"
+ShowSelMenu09 2 "!Never mind\nDelete it!"
 JumpOnSelection 2 0 1 0
 Label 0
 # やっぱりやめとくぴょ
-ShowTextBox "!!! 40BCA8 5"
+ShowTextBox "I'll leave it alone after all, pyo."
 WaitTextBox
 EndScript
 Label 1
 # 消すぴょ！
-ShowTextBox "!!! 40BCA8 6"
+ShowTextBox "Deleting it, pyo!"
 WaitTextBox
 EndScript
 
@@ -72,14 +72,14 @@ EndScript
 
 Subscript 8
 # 入れかえ先を選ぶぴょ！
-ShowTextBox "!!! 40BCA8 7"
+ShowTextBox "Choose where to swap it to, pyo!"
 EndScript
 
 
 
 Subscript 9
 # 入れかえたぴょ！
-ShowTextBox "!!! 40BCA8 8"
+ShowTextBox "Swapped, pyo!"
 Wait 60
 EndScript
 
@@ -87,6 +87,6 @@ EndScript
 
 Subscript 10
 # やっぱり入れかえないぴょ
-ShowTextBox "!!! 40BCA8 9"
+ShowTextBox "On second thought, no swapping, pyo."
 Wait 60
 EndScript

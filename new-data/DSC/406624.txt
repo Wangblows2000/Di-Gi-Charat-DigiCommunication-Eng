@@ -103,7 +103,7 @@ ShowTextBox "Thank you,\nLady Pyocola!\nGebaa!"
 WaitTextBox
 ShowChara 12 1 60
 # 同感ゲバー！
-ShowTextBox "!!! 406624 15"
+ShowTextBox "Same here, geba!"
 WaitTextBox
 ShowChara 4 2 29
 # 一列に並ぶぴょ！

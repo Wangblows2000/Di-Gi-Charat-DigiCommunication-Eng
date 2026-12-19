@@ -135,7 +135,7 @@ EndScript
 Subscript 16
 ShowChara 3 0 18
 # ばりばり働くにゅ
-ShowTextBox "!!! 40A93C 13"
+ShowTextBox "Let's work super hard, nyu."
 EndScript
 
 

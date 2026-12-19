@@ -19,7 +19,7 @@ EndScript
 Subscript 2
 ShowChara 3 0 17
 # ゲームをあそぶにゅ
-ShowTextBox "!!! 40C24C 0"
+ShowTextBox "Play a game, nyu."
 EndScript
 
 
@@ -29,7 +29,7 @@ ShowChara 3 0 17
 # 通信ケーブルを使って
 # みんなでいっしょにあ
 # そぶにゅ
-ShowTextBox "!!! 40C24C 1"
+ShowTextBox "Use a Link Cable and play together with everyone, nyu."
 EndScript
 
 
@@ -38,7 +38,7 @@ Subscript 4
 ShowChara 3 0 17
 # ゲームのあそび方を説
 # 明するにゅ
-ShowTextBox "!!! 40C24C 2"
+ShowTextBox "Explain how to play the games, nyu."
 EndScript
 
 
@@ -47,7 +47,7 @@ Subscript 5
 ShowChara 3 0 17
 # ゲームのハイスコアを
 # 見るにゅ
-ShowTextBox "!!! 40C24C 3"
+ShowTextBox "Check the game High Scores, nyu."
 EndScript
 
 
@@ -55,7 +55,7 @@ EndScript
 Subscript 6
 ShowChara 3 0 17
 # これ何にゅ？
-ShowTextBox "!!! 40C24C 4"
+ShowTextBox "What's this, nyu?"
 EndScript
 
 
@@ -65,7 +65,7 @@ ShowChara 3 0 17
 # お客さんからおつりを
 # もらってぴったり金額
 # を合わせるにゅ
-ShowTextBox "!!! 40C24C 5"
+ShowTextBox "Take change from the customers and make the exact amount, nyu."
 EndScript
 
 
@@ -75,7 +75,7 @@ ShowChara 3 0 17
 # お店の前でお客さんに
 # 声をかけてたくさん連
 # れて来るにゅ
-ShowTextBox "!!! 40C24C 6"
+ShowTextBox "Call out to customers in front of the shop and bring in a crowd, nyu."
 EndScript
 
 
@@ -85,7 +85,7 @@ ShowChara 3 0 17
 # 倉庫から言われた通り
 # の荷物を覚えて運び出
 # すにゅ
-ShowTextBox "!!! 40C24C 7"
+ShowTextBox "Memorize the goods the warehouse asks for and carry them out, nyu."
 EndScript
 
 
@@ -95,7 +95,7 @@ ShowChara 3 0 17
 # お店中のよごれをお掃
 # 除してぴっかぴかにす
 # るにゅ
-ShowTextBox "!!! 40C24C 8"
+ShowTextBox "Clean up all the grime in the shop until it sparkles, nyu."
 EndScript
 
 
@@ -104,7 +104,7 @@ Subscript 11
 ShowChara 3 0 17
 # トランプのポーカーを
 # するにゅ
-ShowTextBox "!!! 40C24C 9"
+ShowTextBox "Play Poker with cards, nyu."
 EndScript
 
 
@@ -113,7 +113,7 @@ Subscript 12
 ShowChara 3 0 17
 # トランプの大富豪をす
 # るにゅ
-ShowTextBox "!!! 40C24C 10"
+ShowTextBox "Play Daifugo with cards, nyu."
 EndScript
 
 
@@ -122,7 +122,7 @@ Subscript 13
 ShowChara 3 0 17
 # トランプの７ならべを
 # するにゅ
-ShowTextBox "!!! 40C24C 11"
+ShowTextBox "Play Sevens with cards, nyu."
 EndScript
 
 
@@ -131,7 +131,7 @@ Subscript 14
 ShowChara 3 0 17
 # トランプのスピードを
 # するにゅ
-ShowTextBox "!!! 40C24C 12"
+ShowTextBox "Play Speed with cards, nyu."
 EndScript
 
 
@@ -141,7 +141,7 @@ ShowChara 3 0 17
 # でじこがお猿さんを追
 # いかけてさらわれたゲ
 # マを取り戻すにゅ
-ShowTextBox "!!! 40C24C 13"
+ShowTextBox "Dejiko chases the monkey and gets the kidnapped Gema back, nyu."
 EndScript
 
 
@@ -151,7 +151,7 @@ ShowChara 3 0 17
 # うさだが空を飛んでブ
 # ラゲマ団に取られたお
 # 菓子を取り返すにゅ
-ShowTextBox "!!! 40C24C 14"
+ShowTextBox "Usada flies through the sky to take back the candy the Black Gema Gema Gang stole, nyu."
 EndScript
 
 
@@ -161,7 +161,7 @@ ShowChara 3 0 17
 # ぷちこが毛虫をよけな
 # がらさくらの花びらを
 # 集めるにゅ
-ShowTextBox "!!! 40C24C 15"
+ShowTextBox "Puchiko dodges caterpillars and collects cherry blossom petals, nyu."
 EndScript
 
 
@@ -171,7 +171,7 @@ ShowChara 3 0 17
 # ぴよこがブラゲマ団員
 # に豆をぶつけて節分の
 # 練習をするにゅ
-ShowTextBox "!!! 40C24C 16"
+ShowTextBox "Piyoko pelts Black Gema Gema Gang grunts with beans to practice for Setsubun, nyu."
 EndScript
 
 
@@ -180,5 +180,5 @@ Subscript 19
 ShowChara 3 0 17
 # みんなでしりとりをす
 # るにゅ
-ShowTextBox "!!! 40C24C 17"
+ShowTextBox "Play Shiritori together, nyu."
 EndScript

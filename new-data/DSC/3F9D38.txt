@@ -308,22 +308,22 @@ WaitTextBox
 ShowChara 1 1 9
 # サル者は追わず、
 # っていうにょ
-ShowTextBox "!!! 3F9D38 46"
+ShowTextBox "As they say, nyo, never chase a monkey that runs off."
 WaitTextBox
 ShowChara 2 2 23
 # なるほど…って、
 # ええかげんにしな
 # さい！
-ShowTextBox "!!! 3F9D38 47"
+ShowTextBox "I see... Wait, that's enough of that!"
 WaitTextBox
 ShowChara 1 1 9
 # おあとがよろしい
 # ようにょ～
-ShowTextBox "!!! 3F9D38 48"
+ShowTextBox "Looks like that's a good place to end, nyo~"
 WaitTextBox
 ShowChara 8 1 2
 # よくないゲマ～
-ShowTextBox "!!! 3F9D38 49"
+ShowTextBox "It's not good at all, gema~!"
 WaitTextBox
 ShowChara 1 1 15
 # にょにょっ、ゲ、

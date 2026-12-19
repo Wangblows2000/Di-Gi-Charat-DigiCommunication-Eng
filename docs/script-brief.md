@@ -1,4 +1,9 @@
-# Script polish brief (DSC files)
+# Script brief (DSC files)
+
+**User ruling (overrides anything below): stay faithful to the Japanese and to the existing fan translation's
+voice. Do not rewrite existing English for style. No Americanized slang or embellishment ("totally", "run around
+and have fun" padding, added jokes). Edit an existing line only for a clear error of meaning, a typo, a glossary
+name, or a format fix, with the smallest change. New translations: plain, close to the Japanese, natural English.**
 
 The scripts in `new-data/DSC/*.txt` (UTF-8, CRLF line endings — keep them) already have an English translation by an
 earlier fan translator. Each string has the Japanese original in the `#` comment lines above it. Your job: make every

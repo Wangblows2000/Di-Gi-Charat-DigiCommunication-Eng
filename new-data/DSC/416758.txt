@@ -142,7 +142,7 @@ WaitTextBox
 # 床のよごれのこと
 # 便利なコマンド
 # やめる
-ShowSelMenu22 6 "!!! 416758 17"
+ShowSelMenu22 6 "About Slots\nAbout Characters\nAbout Customers\nDirty Floors\nUseful Commands\nQuit"
 JumpOnSelection 6 0 1 2 3 4 5 0
 Label 0
 # グッズがどれぐら

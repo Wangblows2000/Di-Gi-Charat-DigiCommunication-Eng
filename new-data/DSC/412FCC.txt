@@ -208,7 +208,7 @@ Subscript 16
 ShowChara 3 1 17
 # 台風一家はそろっ
 # て低気圧にゅ
-ShowTextBox "!!! 412FCC 17"
+ShowTextBox "The whole typhoon family is in a low mood, nyu."
 WaitTextBox
 HideChara
 EndScript

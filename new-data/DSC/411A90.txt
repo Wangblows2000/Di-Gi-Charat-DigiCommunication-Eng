@@ -193,7 +193,7 @@ ShowChara 1 0 9
 # れがウワサの五月
 # 病ってやつなのか
 # にょ…？
-ShowTextBox "!!! 411A90 17"
+ShowTextBox "Could this be the dreaded May blues I keep hearing about, nyo...?"
 WaitTextBox
 HideChara
 EndScript

@@ -44,7 +44,7 @@ EndScript
 Subscript 5
 ShowChara 4 0 28
 # お買物は楽しいぴょ
-ShowTextBox "!!! 40AB88 3"
+ShowTextBox "Shopping is fun, pyo!"
 EndScript
 
 
@@ -136,7 +136,7 @@ Subscript 16
 ShowChara 4 0 29
 # これでお仕事がはかど
 # るぴょ！
-ShowTextBox "!!! 40AB88 12"
+ShowTextBox "This will make work go a lot faster, pyo!"
 EndScript
 
 

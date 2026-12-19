@@ -27,7 +27,7 @@ EndScript
 Subscript 2
 ShowChara 1 0 8
 # 「$1」…「$1」…何にするかにょ…
-ShowTextBox "!!! 407B7C 2"
+ShowTextBox "\"$1\"... \"$1\"... What should I say, nyo..."
 Wait 1
 EndScript
 
@@ -37,7 +37,7 @@ Subscript 3
 ShowChara 1 0 10
 # 「$1」にょ！
 # さあ続けるにょ！
-ShowTextBox "!!! 407B7C 3"
+ShowTextBox "\"$1\", nyo!\nOkay, your turn, nyo!"
 Wait 60
 EndScript
 
@@ -49,7 +49,7 @@ ShowChara 1 0 12
 # しゃべれる言葉
 # が無いにょ…
 # パスいちにょ～
-ShowTextBox "!!! 407B7C 4"
+ShowTextBox "I'm done for, nyo! I'm out of words to say... I pass, nyo~"
 Wait 60
 EndScript
 
@@ -60,7 +60,7 @@ ShowChara 1 0 12
 # しまったにょ～
 # 「ん」がついてし
 # まったにょ～
-ShowTextBox "!!! 407B7C 5"
+ShowTextBox "Oh no, nyo~! It ended in \"n\", nyo~"
 Wait 60
 EndScript
 
@@ -71,7 +71,7 @@ ShowChara 1 0 12
 # もうダメにょ～
 # でじこ、ギブアッ
 # プだにょ～
-ShowTextBox "!!! 407B7C 6"
+ShowTextBox "I'm done for, nyo~ Dejiko gives up, nyo~"
 Wait 60
 EndScript
 
@@ -83,7 +83,7 @@ ShowChara 1 4 10
 # 勝ったにょ！
 # やっぱりこのでじ
 # こ様が一番にょ！
-ShowTextBox "!!! 407B7C 7"
+ShowTextBox "Dejiko won, nyo! I won, nyo! I knew the great Dejiko is the best, nyo!"
 Wait 60
 EndScript
 
@@ -95,7 +95,7 @@ ShowChara 1 4 12
 # 負けたにょ～～
 # とても悔しいにょ
 # ～～～
-ShowTextBox "!!! 407B7C 8"
+ShowTextBox "I lost, nyo~ I lost, nyo~~ I'm so mad, nyo~~~"
 Wait 60
 EndScript
 
@@ -105,7 +105,7 @@ Subscript 9
 ShowChara 1 4 9
 # まずじゃんけんで
 # 順番を決めるにょ
-ShowTextBox "!!! 407B7C 9"
+ShowTextBox "First, we decide the order with rock-paper-scissors, nyo!"
 Wait 60
 EndScript
 
@@ -115,7 +115,7 @@ Subscript 10
 ShowChara 1 4 8
 # それじゃ行くにょ
 # じゃーんけーん…
-ShowTextBox "!!! 407B7C 10"
+ShowTextBox "Here goes, nyo! Rock, paper, scissors..."
 Wait 30
 HideChara
 EndScript
@@ -125,7 +125,7 @@ EndScript
 Subscript 11
 ShowChara 1 4 9
 # $1にょ！
-ShowTextBox "!!! 407B7C 11"
+ShowTextBox "$1, nyo!"
 Wait 30
 EndScript
 
@@ -135,7 +135,7 @@ Subscript 12
 ShowChara 1 4 10
 # やったにょ、勝っ
 # たにょ！
-ShowTextBox "!!! 407B7C 12"
+ShowTextBox "I did it, nyo! I won, nyo!"
 Wait 30
 EndScript
 
@@ -144,7 +144,7 @@ EndScript
 Subscript 13
 ShowChara 1 4 12
 # 負けたにょ～
-ShowTextBox "!!! 407B7C 13"
+ShowTextBox "I lost, nyo~"
 Wait 30
 EndScript
 
@@ -154,7 +154,7 @@ Subscript 14
 ShowChara 1 4 8
 # あいこにょ
 # もう一回にょ
-ShowTextBox "!!! 407B7C 14"
+ShowTextBox "A tie, nyo! One more time, nyo!"
 Wait 30
 EndScript
 
@@ -163,7 +163,7 @@ EndScript
 Subscript 15
 ShowChara 1 0 8
 # でじこ$1番目に決まりにょ
-ShowTextBox "!!! 407B7C 15"
+ShowTextBox "Dejiko goes number $1, nyo!"
 Wait 60
 EndScript
 
@@ -172,6 +172,6 @@ EndScript
 Subscript 16
 ShowChara 1 0 8
 # 「$1」か「$3」…何にするかにょ…
-ShowTextBox "!!! 407B7C 16"
+ShowTextBox "\"$1\" or \"$3\"... What should I say, nyo..."
 Wait 1
 EndScript

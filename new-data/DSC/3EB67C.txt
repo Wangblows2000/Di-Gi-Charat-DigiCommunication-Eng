@@ -6,36 +6,36 @@ DSCBase $3EB67C
 Subscript 0
 ShowChara 6 4 40
 # $1は$2嫌いで有名です
-ShowTextBox "!!! 3EB67C 0"
+ShowTextBox "$1 is famous for hating $2."
 WaitTextBox
 # お店の常連客$1を失わないためにも、お店で$2は飼えませんね
-ShowTextBox "!!! 3EB67C 1"
+ShowTextBox "To avoid losing $1, a regular at the shop, we can't keep $2 here."
 WaitTextBox
 ShowChara 5 4 38
 # そんなことないぞ
 # カイ！
-ShowTextBox "!!! 3EB67C 2"
+ShowTextBox "That's not true, Ky!"
 WaitTextBox
 ShowChara 5 0 64
 # キチンと話さえすれば、我が店でも飼えるはずだ…
-ShowTextBox "!!! 3EB67C 3"
+ShowTextBox "If we just talk it through properly, we should be able to keep one in our shop too..."
 WaitTextBox
 ShowChara 5 0 38
 # そうだろう？
-ShowTextBox "!!! 3EB67C 4"
+ShowTextBox "Right?"
 WaitTextBox
 ShowChara 6 4 46
 # だって$1は一日にたくさんグッズを買ってくれてるんですよ！
-ShowTextBox "!!! 3EB67C 5"
+ShowTextBox "But $1 buys tons of goods in a single day!"
 WaitTextBox
 # ダメですったらダ
 # メです！
 # $2は絶対ダメダメダメーーッ！！
-ShowTextBox "!!! 3EB67C 6"
+ShowTextBox "No means no! $2 is absolutely, positively NOT allowed!!"
 WaitTextBox
 ShowChara 5 4 57
 # 逆ギレっ！？
-ShowTextBox "!!! 3EB67C 7"
+ShowTextBox "Now you're getting mad at me!?"
 WaitTextBox
 EndScript
 
@@ -44,11 +44,11 @@ EndScript
 Subscript 1
 ShowChara 6 4 40
 # つまり…
-ShowTextBox "!!! 3EB67C 8"
+ShowTextBox "In other words..."
 WaitTextBox
 ShowChara 6 0 41
 # $1には気をつけた方がいいです
-ShowTextBox "!!! 3EB67C 9"
+ShowTextBox "You'd better be careful around $1."
 WaitTextBox
 EndScript
 
@@ -57,11 +57,11 @@ EndScript
 Subscript 2
 ShowChara 6 4 40
 # 自分も$1にはぜひ乗りたいですね
-ShowTextBox "!!! 3EB67C 10"
+ShowTextBox "I'd love to ride $1 myself."
 WaitTextBox
 ShowChara 6 0 41
 # チャンスがあったら教えてください
-ShowTextBox "!!! 3EB67C 11"
+ShowTextBox "Please let me know if you ever get the chance."
 WaitTextBox
 EndScript
 
@@ -70,17 +70,17 @@ EndScript
 Subscript 3
 ShowChara 6 4 40
 # お店でも$1や$2を売ってみますか？
-ShowTextBox "!!! 3EB67C 12"
+ShowTextBox "Shall we try selling $1 and $2 at the shop too?"
 WaitTextBox
 ShowChara 7 4 50
 # おい、待てよカイ
 # それじゃレストラ
 # ンになっちまうだろ
-ShowTextBox "!!! 3EB67C 13"
+ShowTextBox "Hey, hold on, Ky. That'd turn us into a restaurant!"
 WaitTextBox
 ShowChara 6 4 41
 # $3くらい、もうかるかもしれませよ
-ShowTextBox "!!! 3EB67C 14"
+ShowTextBox "Something like $3 might turn a profit, though."
 WaitTextBox
 EndScript
 
@@ -90,7 +90,7 @@ Subscript 4
 ShowChara 6 4 42
 # …店長さん、もう
 # $1の話は結構ですので、そろそろ仕事にもどりましょうか…
-ShowTextBox "!!! 3EB67C 15"
+ShowTextBox "...Manager, that's enough about $1. Shall we get back to work now?"
 WaitTextBox
 EndScript
 
@@ -100,11 +100,11 @@ Subscript 5
 ShowChara 6 4 40
 # $1か…
 # アナローグ星を思い出します
-ShowTextBox "!!! 3EB67C 16"
+ShowTextBox "$1, huh... It reminds me of Planet Analogue."
 WaitTextBox
 ShowChara 6 0 41
 # $1とはちょっと違いますけど、似た花があるのです
-ShowTextBox "!!! 3EB67C 17"
+ShowTextBox "It's a little different from $1, but there's a similar flower there."
 WaitTextBox
 EndScript
 
@@ -114,22 +114,22 @@ Subscript 6
 ShowChara 6 4 46
 # 大変です！
 # ピョコラ様！！
-ShowTextBox "!!! 3EB67C 18"
+ShowTextBox "Terrible news! Lady Pyocola!!"
 WaitTextBox
 ShowChara 6 0 44
 # デ・ジ・キャラッ
 # ト達が今度$1にお店を出すらしいです
-ShowTextBox "!!! 3EB67C 19"
+ShowTextBox "I hear Di Gi Charat and her friends are opening a shop in $1 next."
 WaitTextBox
 ShowChara 6 0 42
 # ブラックゲーマー
 # ズも負けていられ
 # ません！
-ShowTextBox "!!! 3EB67C 20"
+ShowTextBox "Black Gamers can't afford to lose!"
 WaitTextBox
 ShowChara 6 0 41
 # 思い切って$2に出店するのはどうでしょう？
-ShowTextBox "!!! 3EB67C 21"
+ShowTextBox "How about boldly opening a shop in $2?"
 WaitTextBox
 EndScript
 
@@ -138,14 +138,14 @@ EndScript
 Subscript 7
 ShowChara 6 4 40
 # ああ見えて実は$1は$2のプロです
-ShowTextBox "!!! 3EB67C 22"
+ShowTextBox "You wouldn't think it, but $1 is actually a $2 pro."
 WaitTextBox
 # 『$3』から出演依頼も来てるらしいです
-ShowTextBox "!!! 3EB67C 23"
+ShowTextBox "I hear there's even an offer to appear in \"$3\"."
 WaitTextBox
 ShowChara 6 0 41
 # 頼もしいですね♪
-ShowTextBox "!!! 3EB67C 24"
+ShowTextBox "How reassuring."
 WaitTextBox
 EndScript
 
@@ -154,11 +154,11 @@ EndScript
 Subscript 8
 ShowChara 6 4 43
 # 自分も『$1』を読みました
-ShowTextBox "!!! 3EB67C 25"
+ShowTextBox "I read \"$1\" too."
 WaitTextBox
 ShowChara 6 0 46
 # 自分にはどこがおもしろいのか分かりませ～ん！！
-ShowTextBox "!!! 3EB67C 26"
+ShowTextBox "I just don't get what's supposed to be funny about it!!"
 WaitTextBox
 EndScript
 
@@ -167,11 +167,11 @@ EndScript
 Subscript 9
 ShowChara 6 4 40
 # …$1は疲れます
-ShowTextBox "!!! 3EB67C 27"
+ShowTextBox "...$1 is exhausting."
 WaitTextBox
 ShowChara 6 0 43
 # まだ終ってないので、自分がやってきます
-ShowTextBox "!!! 3EB67C 28"
+ShowTextBox "It isn't finished yet, so I'll go take care of it."
 WaitTextBox
 EndScript
 
@@ -180,11 +180,11 @@ EndScript
 Subscript 10
 ShowChara 6 4 40
 # $1…一度行ってみたいです
-ShowTextBox "!!! 3EB67C 29"
+ShowTextBox "$1... I'd like to go there once."
 WaitTextBox
 ShowChara 6 0 42
 # $1でハミガキできたらサイコーです！
-ShowTextBox "!!! 3EB67C 30"
+ShowTextBox "Brushing my teeth in $1 would be the best!"
 WaitTextBox
 EndScript
 
@@ -193,19 +193,19 @@ EndScript
 Subscript 11
 ShowChara 6 4 40
 # リク元帥、そろそろ時間です…
-ShowTextBox "!!! 3EB67C 31"
+ShowTextBox "Marshal Rik, it's almost time..."
 WaitTextBox
 ShowChara 5 4 35
 # うむ…店長、我々は少し出かけてくる
-ShowTextBox "!!! 3EB67C 32"
+ShowTextBox "Mm... Manager, we're stepping out for a while."
 WaitTextBox
 ShowChara 6 4 41
 # $1の飼っている$2が腹痛と虫歯で苦しんでるらしいのです
-ShowTextBox "!!! 3EB67C 33"
+ShowTextBox "It seems $2, which $1 keeps, is suffering from a stomachache and cavities."
 WaitTextBox
 ShowChara 5 4 39
 # ブラックゲマゲマ
 # 団といえ、$2が苦しんでいるのは見すごせないのだ！
-ShowTextBox "!!! 3EB67C 34"
+ShowTextBox "Even as the Black Gema Gema Gang, we can't ignore $2's suffering!"
 WaitTextBox
 EndScript

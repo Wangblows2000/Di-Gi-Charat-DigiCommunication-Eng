@@ -19,7 +19,7 @@ EndScript
 Subscript 2
 ShowChara 4 0 28
 # ゲームをあそぶぴょ
-ShowTextBox "!!! 40C53C 0"
+ShowTextBox "Let's play a game, pyo."
 EndScript
 
 
@@ -29,7 +29,7 @@ ShowChara 4 0 28
 # 通信ケーブルを使って
 # みんなでいっしょにあ
 # そぶぴょ
-ShowTextBox "!!! 40C53C 1"
+ShowTextBox "Use a Link Cable and play together with everyone, pyo."
 EndScript
 
 
@@ -38,7 +38,7 @@ Subscript 4
 ShowChara 4 0 28
 # ゲームのあそび方を説
 # 明するぴょ
-ShowTextBox "!!! 40C53C 2"
+ShowTextBox "I'll explain how to play the games, pyo."
 EndScript
 
 
@@ -47,7 +47,7 @@ Subscript 5
 ShowChara 4 0 28
 # ゲームのハイスコアを
 # 見るぴょ
-ShowTextBox "!!! 40C53C 3"
+ShowTextBox "Check the game High Scores, pyo."
 EndScript
 
 
@@ -56,7 +56,7 @@ Subscript 6
 ShowChara 4 0 28
 # あけてみてのお楽しみ
 # ぴょ
-ShowTextBox "!!! 40C53C 4"
+ShowTextBox "Open it up and find out, pyo."
 EndScript
 
 
@@ -66,7 +66,7 @@ ShowChara 4 0 28
 # お客さんからおつりを
 # もらってぴったり金額
 # を合わせるぴょ
-ShowTextBox "!!! 40C53C 5"
+ShowTextBox "Take change from the customers and make the exact amount, pyo."
 EndScript
 
 
@@ -76,7 +76,7 @@ ShowChara 4 0 28
 # お店の前でお客さんに
 # 声をかけてたくさん連
 # れて来るぴょ
-ShowTextBox "!!! 40C53C 6"
+ShowTextBox "Call out to customers in front of the shop and bring in a crowd, pyo."
 EndScript
 
 
@@ -86,7 +86,7 @@ ShowChara 4 0 28
 # 倉庫から言われた通り
 # の荷物を覚えて運び出
 # すぴょ
-ShowTextBox "!!! 40C53C 7"
+ShowTextBox "Memorize the goods the warehouse asks for and carry them out, pyo."
 EndScript
 
 
@@ -96,7 +96,7 @@ ShowChara 4 0 28
 # お店中のよごれをお掃
 # 除してぴっかぴかにす
 # るぴょ
-ShowTextBox "!!! 40C53C 8"
+ShowTextBox "Clean up all the grime in the shop until it sparkles, pyo."
 EndScript
 
 
@@ -105,7 +105,7 @@ Subscript 11
 ShowChara 4 0 28
 # トランプのポーカーを
 # するぴょ
-ShowTextBox "!!! 40C53C 9"
+ShowTextBox "Let's play Poker with cards, pyo."
 EndScript
 
 
@@ -114,7 +114,7 @@ Subscript 12
 ShowChara 4 0 28
 # トランプの大富豪をす
 # るぴょ
-ShowTextBox "!!! 40C53C 10"
+ShowTextBox "Let's play Daifugo with cards, pyo."
 EndScript
 
 
@@ -123,7 +123,7 @@ Subscript 13
 ShowChara 4 0 28
 # トランプの７ならべを
 # するぴょ
-ShowTextBox "!!! 40C53C 11"
+ShowTextBox "Let's play Sevens with cards, pyo."
 EndScript
 
 
@@ -132,7 +132,7 @@ Subscript 14
 ShowChara 4 0 28
 # トランプのスピードを
 # するぴょ
-ShowTextBox "!!! 40C53C 12"
+ShowTextBox "Let's play Speed with cards, pyo."
 EndScript
 
 
@@ -142,7 +142,7 @@ ShowChara 4 0 28
 # お姉ちゃんがお猿さん
 # を追いかけてさらわれ
 # たゲマを取り戻すぴょ
-ShowTextBox "!!! 40C53C 13"
+ShowTextBox "Sis chases the monkey and gets the kidnapped Gema back, pyo."
 EndScript
 
 
@@ -152,7 +152,7 @@ ShowChara 4 0 28
 # うさだが空を飛んでブ
 # ラゲマ団に取られたお
 # 菓子を取り返すぴょ
-ShowTextBox "!!! 40C53C 14"
+ShowTextBox "Usada flies through the sky to take back the candy the Black Gema Gema Gang stole, pyo."
 EndScript
 
 
@@ -162,7 +162,7 @@ ShowChara 4 0 28
 # ぷちこが毛虫をよけな
 # がらさくらの花びらを
 # 集めるぴょ
-ShowTextBox "!!! 40C53C 15"
+ShowTextBox "Puchiko dodges caterpillars and collects cherry blossom petals, pyo."
 EndScript
 
 
@@ -172,7 +172,7 @@ ShowChara 4 0 28
 # ぴよこがブラゲマ団員
 # に豆をぶつけて節分の
 # 練習をするぴょ
-ShowTextBox "!!! 40C53C 16"
+ShowTextBox "I pelt Black Gema Gema Gang grunts with beans to practice for Setsubun, pyo."
 EndScript
 
 
@@ -181,5 +181,5 @@ Subscript 19
 ShowChara 4 0 28
 # みんなでしりとりをす
 # るぴょ
-ShowTextBox "!!! 40C53C 17"
+ShowTextBox "Let's all play Shiritori together, pyo."
 EndScript

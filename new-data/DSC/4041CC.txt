@@ -118,7 +118,7 @@ ShowTextBox "Coo!"
 WaitTextBox
 ShowChara 7 2 48
 # おうっ！
-ShowTextBox "!!! 4041CC 21"
+ShowTextBox "Yes, sir!"
 WaitTextBox
 ShowChara 4 2 29
 # でじこお姉ちゃん

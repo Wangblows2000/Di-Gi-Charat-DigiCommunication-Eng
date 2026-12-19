@@ -19,7 +19,7 @@ EndScript
 Subscript 2
 ShowChara 2 0 22
 # ゲームをあそぶわ
-ShowTextBox "!!! 40C838 0"
+ShowTextBox "I'll play a game."
 EndScript
 
 
@@ -29,7 +29,7 @@ ShowChara 2 0 22
 # 通信ケーブルを使って
 # みんなでいっしょにあ
 # そびましょう
-ShowTextBox "!!! 40C838 1"
+ShowTextBox "Let's use a Link Cable and play together with everyone."
 EndScript
 
 
@@ -38,7 +38,7 @@ Subscript 4
 ShowChara 2 0 22
 # ゲームのあそび方を説
 # 明するわね
-ShowTextBox "!!! 40C838 2"
+ShowTextBox "I'll explain how to play the games."
 EndScript
 
 
@@ -47,7 +47,7 @@ Subscript 5
 ShowChara 2 0 22
 # ゲームのハイスコアを
 # 見るわ
-ShowTextBox "!!! 40C838 3"
+ShowTextBox "I'll check the game High Scores."
 EndScript
 
 
@@ -55,7 +55,7 @@ EndScript
 Subscript 6
 ShowChara 2 0 22
 # これ…何かしら？
-ShowTextBox "!!! 40C838 4"
+ShowTextBox "This... what could it be?"
 EndScript
 
 
@@ -65,7 +65,7 @@ ShowChara 2 0 22
 # お客さんからおつりを
 # もらってぴったり金額
 # を合わせてね
-ShowTextBox "!!! 40C838 5"
+ShowTextBox "Take change from the customers and make the exact amount."
 EndScript
 
 
@@ -75,7 +75,7 @@ ShowChara 2 0 22
 # お店の前でお客さんに
 # 声をかけてたくさん連
 # れて来るわ
-ShowTextBox "!!! 40C838 6"
+ShowTextBox "Call out to customers in front of the shop and bring in a crowd."
 EndScript
 
 
@@ -85,7 +85,7 @@ ShowChara 2 0 22
 # 倉庫から言われた通り
 # の荷物を覚えて運び出
 # すのね
-ShowTextBox "!!! 40C838 7"
+ShowTextBox "So we memorize the goods the warehouse asks for and carry them out."
 EndScript
 
 
@@ -94,7 +94,7 @@ Subscript 10
 ShowChara 2 0 22
 # お店中をお掃除して綺
 # 麗にみがき上げるわ
-ShowTextBox "!!! 40C838 8"
+ShowTextBox "I'll clean the whole shop until it shines."
 EndScript
 
 
@@ -103,7 +103,7 @@ Subscript 11
 ShowChara 2 0 22
 # トランプのポーカーを
 # するわ
-ShowTextBox "!!! 40C838 9"
+ShowTextBox "We'll play Poker with cards."
 EndScript
 
 
@@ -112,7 +112,7 @@ Subscript 12
 ShowChara 2 0 22
 # トランプの大富豪をす
 # るわ
-ShowTextBox "!!! 40C838 10"
+ShowTextBox "We'll play Daifugo with cards."
 EndScript
 
 
@@ -121,7 +121,7 @@ Subscript 13
 ShowChara 2 0 22
 # トランプの７ならべを
 # するわ
-ShowTextBox "!!! 40C838 11"
+ShowTextBox "We'll play Sevens with cards."
 EndScript
 
 
@@ -130,7 +130,7 @@ Subscript 14
 ShowChara 2 0 22
 # トランプのスピードを
 # するわ
-ShowTextBox "!!! 40C838 12"
+ShowTextBox "We'll play Speed with cards."
 EndScript
 
 
@@ -140,7 +140,7 @@ ShowChara 2 0 22
 # でじこがお猿さんを追
 # いかけてさらわれたゲ
 # マを取り戻すわ
-ShowTextBox "!!! 40C838 13"
+ShowTextBox "Dejiko chases the monkey and gets the kidnapped Gema back."
 EndScript
 
 
@@ -150,7 +150,7 @@ ShowChara 2 0 22
 # アタシが華麗に宙を舞
 # いブラゲマ団に取られ
 # たお菓子を取り返すわ
-ShowTextBox "!!! 40C838 14"
+ShowTextBox "I'll glide gracefully through the sky and take back the candy the Black Gema Gema Gang stole."
 EndScript
 
 
@@ -160,7 +160,7 @@ ShowChara 2 0 22
 # ぷちこが毛虫をよけな
 # がらさくらの花びらを
 # 集めるわ
-ShowTextBox "!!! 40C838 15"
+ShowTextBox "Puchiko dodges caterpillars and collects cherry blossom petals."
 EndScript
 
 
@@ -170,7 +170,7 @@ ShowChara 2 0 22
 # ぴよこがブラゲマ団員
 # に豆をぶつけて節分の
 # 練習をするわ
-ShowTextBox "!!! 40C838 16"
+ShowTextBox "Piyoko pelts Black Gema Gema Gang grunts with beans to practice for Setsubun."
 EndScript
 
 
@@ -179,5 +179,5 @@ Subscript 19
 ShowChara 2 0 22
 # みんなでしりとりをす
 # るわ
-ShowTextBox "!!! 40C838 17"
+ShowTextBox "We'll all play Shiritori together."
 EndScript

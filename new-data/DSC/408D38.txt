@@ -6,7 +6,7 @@ DSCBase $408D38
 Subscript 0
 ShowChara 4 4 29
 # $2をさらって、でじこお姉ちゃんの代りに身代金をたくさんとるぴょ！
-ShowTextBox "!!! 408D38 0"
+ShowTextBox "I'll kidnap $2 and collect a huge ransom in Big Sis Dejiko's place, pyo!"
 Wait 60
 EndScript
 
@@ -33,7 +33,7 @@ EndScript
 Subscript 3
 ShowChara 4 4 29
 # この前リクが怪我したノラ$2を手当てしてあげてたぴょ
-ShowTextBox "!!! 408D38 3"
+ShowTextBox "The other day Rik was treating an injured stray $2, pyo."
 Wait 60
 EndScript
 
@@ -108,7 +108,7 @@ EndScript
 Subscript 11
 ShowChara 4 4 29
 # $2、$2、たのしいぴょ～
-ShowTextBox "!!! 408D38 11"
+ShowTextBox "$2, $2, so much fun, pyo~"
 Wait 60
 EndScript
 

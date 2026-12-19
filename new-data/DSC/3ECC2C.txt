@@ -7,29 +7,29 @@ Subscript 0
 ShowChara 5 4 39
 # ……………………
 # …今、謎が解けた
-ShowTextBox "!!! 3ECC2C 0"
+ShowTextBox "...... Just now, the mystery was solved."
 WaitTextBox
 ShowChara 5 0 35
 # 以前から気にはな
 # っていたんだが、
 # どうやら私の推理
 # では…
-ShowTextBox "!!! 3ECC2C 1"
+ShowTextBox "It's been bothering me for some time, and according to my deductions..."
 WaitTextBox
 ShowChara 5 0 38
 # $1の先祖は間違いなく$2だ！！
-ShowTextBox "!!! 3ECC2C 2"
+ShowTextBox "$1's ancestor is undoubtedly $2!!"
 WaitTextBox
 ShowChara 5 0 37
 # アゴの骨格や性格
 # を見ても、間違い
 # ないだろう！
-ShowTextBox "!!! 3ECC2C 3"
+ShowTextBox "Judging by the jaw structure and personality, there can be no mistake!"
 WaitTextBox
 ShowChara 7 4 49
 # …そんなわけねー
 # だろ
-ShowTextBox "!!! 3ECC2C 4"
+ShowTextBox "...Like that'd ever happen."
 WaitTextBox
 EndScript
 
@@ -39,11 +39,11 @@ Subscript 1
 ShowChara 5 4 57
 # アナローグ星にお
 # いて、$1は高価なもの…
-ShowTextBox "!!! 3ECC2C 5"
+ShowTextBox "On Planet Analogue, $1 is a luxury item..."
 WaitTextBox
 ShowChara 5 0 37
 # それが地球にはこんなにあるとは…
-ShowTextBox "!!! 3ECC2C 6"
+ShowTextBox "And yet there are this many on Earth..."
 WaitTextBox
 EndScript
 
@@ -52,30 +52,30 @@ EndScript
 Subscript 2
 ShowChara 5 4 37
 # ん…？
-ShowTextBox "!!! 3ECC2C 7"
+ShowTextBox "Hm...?"
 WaitTextBox
 ShowChara 5 0 35
 # おい店長、お店の
 # 中が$1臭くないか？
-ShowTextBox "!!! 3ECC2C 8"
+ShowTextBox "Hey, Manager, doesn't it smell like $1 in the shop?"
 WaitTextBox
 ShowChara 6 4 40
 # そう言われると、
 # 臭いますね…$1のにおい
-ShowTextBox "!!! 3ECC2C 9"
+ShowTextBox "Now that you mention it, it does... The smell of $1."
 WaitTextBox
 ShowChara 7 4 51
 # 俺、急に腹へってきた～
-ShowTextBox "!!! 3ECC2C 10"
+ShowTextBox "I suddenly got hungry~"
 WaitTextBox
 ShowChara 4 4 31
 # おまえたち、なに言ってるぴょ！
-ShowTextBox "!!! 3ECC2C 11"
+ShowTextBox "What are you all saying, pyo!"
 WaitTextBox
 # こんなにおいダメ
 # ぴょ！
 # さっさと$2の消臭剤を買ってくるぴょ！
-ShowTextBox "!!! 3ECC2C 12"
+ShowTextBox "That smell is awful, pyo! Hurry up and buy some $2 deodorizer, pyo!"
 WaitTextBox
 EndScript
 
@@ -84,19 +84,19 @@ EndScript
 Subscript 3
 ShowChara 5 4 37
 # $1で売られている$2は…
-ShowTextBox "!!! 3ECC2C 13"
+ShowTextBox "The $2 sold at $1 is..."
 WaitTextBox
 ShowChara 5 0 38
 # 味がうすい！
-ShowTextBox "!!! 3ECC2C 14"
+ShowTextBox "Weak in flavor!"
 WaitTextBox
 ShowChara 5 0 57
 # こんな事が許されていいのか！？
-ShowTextBox "!!! 3ECC2C 15"
+ShowTextBox "How can this be allowed!?"
 WaitTextBox
 ShowChara 5 0 39
 # 我々より『悪』とは…許せん！
-ShowTextBox "!!! 3ECC2C 16"
+ShowTextBox "More \"evil\" than we are... Unforgivable!"
 WaitTextBox
 EndScript
 
@@ -105,15 +105,15 @@ EndScript
 Subscript 4
 ShowChara 5 4 37
 # $1は$2が発見された場所…
-ShowTextBox "!!! 3ECC2C 17"
+ShowTextBox "$1 is where $2 was discovered..."
 WaitTextBox
 ShowChara 5 0 39
 # $2の他にも生物学上珍しい生物が生息する…と言われてる
-ShowTextBox "!!! 3ECC2C 18"
+ShowTextBox "They say other biologically rare creatures live there besides $2."
 WaitTextBox
 ShowChara 5 0 36
 # 店長、またひとつおりこうになったな
-ShowTextBox "!!! 3ECC2C 19"
+ShowTextBox "Manager, you've gotten a little smarter again."
 WaitTextBox
 EndScript
 
@@ -122,15 +122,15 @@ EndScript
 Subscript 5
 ShowChara 5 4 35
 # $1くらいの肉体労働ならば、$2でも可能だ
-ShowTextBox "!!! 3ECC2C 20"
+ShowTextBox "Manual labor like $1 is something even $2 can do."
 WaitTextBox
 ShowChara 5 0 39
 # 私は将来ブラックゲマゲマ団$2部隊を作ろうと考えている…
-ShowTextBox "!!! 3ECC2C 21"
+ShowTextBox "I'm planning to form a Black Gema Gema Gang $2 unit someday..."
 WaitTextBox
 ShowChara 5 0 36
 # そうすれば、$1などあっという間だ！
-ShowTextBox "!!! 3ECC2C 22"
+ShowTextBox "Then something like $1 would be done in no time!"
 WaitTextBox
 EndScript
 
@@ -139,11 +139,11 @@ EndScript
 Subscript 6
 ShowChara 5 4 35
 # 私の$1は$2がお気に入りでな
-ShowTextBox "!!! 3ECC2C 23"
+ShowTextBox "My $1 is fond of $2."
 WaitTextBox
 ShowChara 5 0 65
 # 『$3』がはじまると、テレビに向かって$2しはじめるのだ@
-ShowTextBox "!!! 3ECC2C 24"
+ShowTextBox "When \"$3\" starts, it begins to $2 at the TV."
 WaitTextBox
 EndScript
 
@@ -152,10 +152,10 @@ EndScript
 Subscript 7
 ShowChara 5 4 37
 # 『$1』など汚らわしい…
-ShowTextBox "!!! 3ECC2C 25"
+ShowTextBox "Something like \"$1\" is filthy..."
 WaitTextBox
 ShowChara 5 0 38
 # そんなものより私の書いた『$2飼育物語』をオススメだ！
-ShowTextBox "!!! 3ECC2C 26"
+ShowTextBox "Rather than that rubbish, I recommend my own \"The Tale of Raising $2\"!"
 WaitTextBox
 EndScript

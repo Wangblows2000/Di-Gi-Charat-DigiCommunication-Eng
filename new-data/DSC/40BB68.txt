@@ -23,7 +23,7 @@ EndScript
 
 Subscript 3
 # 見るめいしをえらぶにゅ
-ShowTextBox "!!! 40BB68 0"
+ShowTextBox "Choose a Card to view, nyu."
 EndScript
 
 
@@ -40,31 +40,31 @@ EndScript
 
 Subscript 6
 # 入れかえるのかにゅ？それとも、消すにゅ？
-ShowTextBox "!!! 40BB68 1"
+ShowTextBox "Swap it, or delete it, nyu?"
 WaitTextBox
 # 入れかえ
 # 消す
-ShowSelMenu09 2 "!!! 40BB68 2"
+ShowSelMenu09 2 "!Swap\nDelete"
 EndScript
 
 
 
 Subscript 7
 # ほんとうに消すにゅ？
-ShowTextBox "!!! 40BB68 3"
+ShowTextBox "Really delete it, nyu?"
 WaitTextBox
 # やっぱり消さない
 # 消す！
-ShowSelMenu09 2 "!!! 40BB68 4"
+ShowSelMenu09 2 "!Never mind\nDelete it!"
 JumpOnSelection 2 0 1 0
 Label 0
 # やっぱりのこしておくにゅ
-ShowTextBox "!!! 40BB68 5"
+ShowTextBox "We'll keep it after all, nyu."
 WaitTextBox
 EndScript
 Label 1
 # 消すにゅ
-ShowTextBox "!!! 40BB68 6"
+ShowTextBox "Deleting it, nyu."
 WaitTextBox
 EndScript
 
@@ -72,14 +72,14 @@ EndScript
 
 Subscript 8
 # いれかえさきをえらぶにゅ
-ShowTextBox "!!! 40BB68 7"
+ShowTextBox "Choose where to swap it to, nyu."
 EndScript
 
 
 
 Subscript 9
 # 入れかえたにゅ
-ShowTextBox "!!! 40BB68 8"
+ShowTextBox "Swapped, nyu."
 Wait 60
 EndScript
 
@@ -87,6 +87,6 @@ EndScript
 
 Subscript 10
 # やっぱり入れかえないにゅ
-ShowTextBox "!!! 40BB68 9"
+ShowTextBox "On second thought, no swapping, nyu."
 Wait 60
 EndScript

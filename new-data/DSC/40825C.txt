@@ -6,7 +6,7 @@ DSCBase $40825C
 Subscript 0
 ShowChara 1 4 9
 # この前$2がお店に来てたにょ
-ShowTextBox "!!! 40825C 0"
+ShowTextBox "$2 came by the shop the other day, nyo."
 Wait 60
 EndScript
 
@@ -17,7 +17,7 @@ ShowChara 1 4 9
 # そろそろ$2の季節だにょ
 # おなかいっぱい食
 # べるにょ！
-ShowTextBox "!!! 40825C 1"
+ShowTextBox "It's almost $2 season, nyo! I'm gonna eat until I'm stuffed, nyo!"
 Wait 60
 EndScript
 
@@ -28,7 +28,7 @@ ShowChara 1 4 9
 # ちょっとノドがか
 # わいたにょ
 # $2を飲むにょ～
-ShowTextBox "!!! 40825C 2"
+ShowTextBox "I'm a little thirsty, nyo. Time for some $2, nyo~"
 Wait 60
 EndScript
 
@@ -38,7 +38,7 @@ Subscript 3
 ShowChara 1 4 12
 # $2ってなんで$2って言うにょ？
 # 気になるにょ～～
-ShowTextBox "!!! 40825C 3"
+ShowTextBox "Why is $2 called $2, nyo? I wonder, nyo~~"
 Wait 60
 EndScript
 
@@ -47,7 +47,7 @@ EndScript
 Subscript 4
 ShowChara 1 4 8
 # $2って食べられるにょ？
-ShowTextBox "!!! 40825C 4"
+ShowTextBox "Can you eat $2, nyo?"
 Wait 60
 EndScript
 
@@ -56,7 +56,7 @@ EndScript
 Subscript 5
 ShowChara 1 4 9
 # 今日は$2でイベントがあって、人がいっぱいらしいにょ
-ShowTextBox "!!! 40825C 5"
+ShowTextBox "They say there's an event at $2 today and it's packed, nyo."
 Wait 60
 EndScript
 
@@ -66,7 +66,7 @@ Subscript 6
 ShowChara 1 4 12
 # 夜の$2はブキミにょ…
 # 恐いにょ～
-ShowTextBox "!!! 40825C 6"
+ShowTextBox "$2 is creepy at night... It's scary, nyo~"
 Wait 60
 EndScript
 
@@ -75,7 +75,7 @@ EndScript
 Subscript 7
 ShowChara 1 4 16
 # $2と聞くと…急にだるくなるにょ
-ShowTextBox "!!! 40825C 7"
+ShowTextBox "Just hearing \"$2\" makes me suddenly feel sluggish, nyo."
 Wait 60
 EndScript
 
@@ -85,7 +85,7 @@ Subscript 8
 ShowChara 1 4 10
 # 『$2』おもしろいにょ！
 # でじこも大好きだにょ
-ShowTextBox "!!! 40825C 8"
+ShowTextBox "\"$2\" is so fun, nyo! Dejiko loves it, nyo."
 Wait 60
 EndScript
 
@@ -95,7 +95,7 @@ Subscript 9
 ShowChara 1 4 10
 # 『$2』おもしろいにょ！
 # でじこ、全部読んだにょ！
-ShowTextBox "!!! 40825C 9"
+ShowTextBox "\"$2\" is so fun, nyo! Dejiko read the whole thing, nyo!"
 Wait 60
 EndScript
 
@@ -104,7 +104,7 @@ EndScript
 Subscript 10
 ShowChara 1 4 9
 # 最近、電気$2が流行ってるらしいにょ～
-ShowTextBox "!!! 40825C 10"
+ShowTextBox "I hear electric $2 is all the rage lately, nyo~"
 Wait 60
 EndScript
 
@@ -113,7 +113,7 @@ EndScript
 Subscript 11
 ShowChara 1 4 9
 # しりとりが終わったら、次はみんなで$2でもやるにょ
-ShowTextBox "!!! 40825C 11"
+ShowTextBox "After Shiritori, let's all play $2 next, nyo!"
 Wait 60
 EndScript
 
@@ -122,7 +122,7 @@ EndScript
 Subscript 12
 ShowChara 1 4 12
 # ゆうべ$2が夢に出てきて、くどくどお説教されたにょ～
-ShowTextBox "!!! 40825C 12"
+ShowTextBox "$2 showed up in my dream last night and lectured me on and on, nyo~"
 Wait 60
 EndScript
 
@@ -131,7 +131,7 @@ EndScript
 Subscript 13
 ShowChara 1 4 9
 # 今日の夕ご飯は$2にするかにょ
-ShowTextBox "!!! 40825C 13"
+ShowTextBox "Maybe I'll have $2 for dinner tonight, nyo."
 Wait 60
 EndScript
 
@@ -140,7 +140,7 @@ EndScript
 Subscript 14
 ShowChara 1 4 15
 # この前、全部$2で埋まってる自動販売機を見かけたにょ！
-ShowTextBox "!!! 40825C 14"
+ShowTextBox "I saw a vending machine stuffed with nothing but $2 the other day, nyo!"
 Wait 60
 EndScript
 
@@ -149,7 +149,7 @@ EndScript
 Subscript 15
 ShowChara 1 4 9
 # でじこ、$2に負けないくらいかわいいにょ！
-ShowTextBox "!!! 40825C 15"
+ShowTextBox "Dejiko is just as cute as $2, nyo!"
 Wait 60
 EndScript
 
@@ -159,7 +159,7 @@ Subscript 16
 ShowChara 1 4 9
 # 知ってるかにょ？
 # $2を花屋で買うと、意外と高いんだにょ～
-ShowTextBox "!!! 40825C 16"
+ShowTextBox "Did you know, nyo? If you buy $2 at a flower shop, it's surprisingly expensive, nyo~"
 Wait 60
 EndScript
 
@@ -168,7 +168,7 @@ EndScript
 Subscript 17
 ShowChara 1 4 8
 # …$2ってどこにあるにょ？
-ShowTextBox "!!! 40825C 17"
+ShowTextBox "...Where is $2, anyway, nyo?"
 Wait 60
 EndScript
 
@@ -177,7 +177,7 @@ EndScript
 Subscript 18
 ShowChara 1 4 9
 # しりとり終わったら、みんなで$2に遊びに行くのもいいにょ！
-ShowTextBox "!!! 40825C 18"
+ShowTextBox "After Shiritori, it'd be fun to all go hang out at $2, nyo!"
 Wait 60
 EndScript
 
@@ -187,7 +187,7 @@ Subscript 19
 ShowChara 1 4 8
 # そう言えばまだ先週の$2が残って…ごにょごにょ
 # なんでもないにょ
-ShowTextBox "!!! 40825C 19"
+ShowTextBox "Come to think of it, I still have last week's $2 left... mumble mumble. It's nothing, nyo."
 Wait 60
 EndScript
 
@@ -196,7 +196,7 @@ EndScript
 Subscript 20
 ShowChara 1 4 8
 # そう言えばそろそろ『$2』が始まる時間にょ…
-ShowTextBox "!!! 40825C 20"
+ShowTextBox "Oh, it's almost time for \"$2\" to start, nyo..."
 Wait 60
 EndScript
 
@@ -206,7 +206,7 @@ Subscript 21
 ShowChara 1 4 16
 # 『$2』なんて読んでるにょ？
 # いまどき流行らないにょ～
-ShowTextBox "!!! 40825C 21"
+ShowTextBox "You read \"$2\", nyo? Nobody's into that these days, nyo~"
 Wait 60
 EndScript
 
@@ -215,7 +215,7 @@ EndScript
 Subscript 22
 ShowChara 1 4 12
 # この前…$2に乗ったら、おもいっきり乗り物酔いしたにょ～
-ShowTextBox "!!! 40825C 22"
+ShowTextBox "The other day I rode $2 and got terribly motion sick, nyo~"
 Wait 60
 EndScript
 
@@ -224,7 +224,7 @@ EndScript
 Subscript 23
 ShowChara 1 4 15
 # $2…するにょ！？
-ShowTextBox "!!! 40825C 23"
+ShowTextBox "$2...? We're doing that, nyo!?"
 Wait 60
 EndScript
 
@@ -233,7 +233,7 @@ EndScript
 Subscript 24
 ShowChara 1 4 10
 # 実はでじこと$2はマブダチのあいだがらにょ！
-ShowTextBox "!!! 40825C 24"
+ShowTextBox "The truth is, Dejiko and $2 are best buddies, nyo!"
 Wait 60
 EndScript
 
@@ -242,7 +242,7 @@ EndScript
 Subscript 25
 ShowChara 1 4 12
 # $2…行列に並んだのに買えなかったつらい思い出がよみがえるにょ～
-ShowTextBox "!!! 40825C 25"
+ShowTextBox "$2... It brings back painful memories of waiting in line and still not getting any, nyo~"
 Wait 60
 EndScript
 
@@ -251,7 +251,7 @@ EndScript
 Subscript 26
 ShowChara 1 4 9
 # $2は甘くておいしいにょ～
-ShowTextBox "!!! 40825C 26"
+ShowTextBox "$2 is sweet and yummy, nyo~"
 Wait 60
 EndScript
 
@@ -260,7 +260,7 @@ EndScript
 Subscript 27
 ShowChara 1 4 9
 # でじこ小さい頃、$2にかまれたにょ…
-ShowTextBox "!!! 40825C 27"
+ShowTextBox "When Dejiko was little, $2 bit me, nyo..."
 Wait 60
 EndScript
 
@@ -269,7 +269,7 @@ EndScript
 Subscript 28
 ShowChara 1 4 9
 # $2を見てると心がなごむにょ～
-ShowTextBox "!!! 40825C 28"
+ShowTextBox "Looking at $2 soothes my heart, nyo~"
 Wait 60
 EndScript
 
@@ -278,7 +278,7 @@ EndScript
 Subscript 29
 ShowChara 1 4 14
 # いつか$2にでじこの金ぴかな像を建てるにょ～
-ShowTextBox "!!! 40825C 29"
+ShowTextBox "Someday I'm gonna build a shiny gold statue of Dejiko at $2, nyo~"
 Wait 60
 EndScript
 
@@ -288,7 +288,7 @@ Subscript 30
 ShowChara 1 4 9
 # $2…あこがれるにょ
 # 行ってみたいにょ
-ShowTextBox "!!! 40825C 30"
+ShowTextBox "$2... I really admire it, nyo. I wanna go there, nyo."
 Wait 60
 EndScript
 
@@ -297,7 +297,7 @@ EndScript
 Subscript 31
 ShowChara 1 4 9
 # $2…労働とは大切なことだにょ
-ShowTextBox "!!! 40825C 31"
+ShowTextBox "$2... Work is important, nyo."
 Wait 60
 EndScript
 
@@ -307,7 +307,7 @@ Subscript 32
 ShowChara 1 4 9
 # 最近『$2』ってよく聞くにょ～
 # ナウイにょ？
-ShowTextBox "!!! 40825C 32"
+ShowTextBox "I keep hearing about \"$2\" lately, nyo~ Is it hip, nyo?"
 Wait 60
 EndScript
 
@@ -316,7 +316,7 @@ EndScript
 Subscript 33
 ShowChara 1 4 11
 # 『$2』の主人公の優柔不断さがムカツクにょ！
-ShowTextBox "!!! 40825C 33"
+ShowTextBox "The hero of \"$2\" is so wishy-washy it makes me mad, nyo!"
 Wait 60
 EndScript
 
@@ -325,7 +325,7 @@ EndScript
 Subscript 34
 ShowChara 1 4 12
 # でじこ$2なんか乗りたくないにょ
-ShowTextBox "!!! 40825C 34"
+ShowTextBox "Dejiko doesn't wanna ride $2, nyo."
 Wait 60
 EndScript
 
@@ -334,6 +334,6 @@ EndScript
 Subscript 35
 ShowChara 1 4 10
 # $2なら、でじこにおまかせにょ！大得意にょ！
-ShowTextBox "!!! 40825C 35"
+ShowTextBox "If it's $2, leave it to Dejiko, nyo! I'm a pro, nyo!"
 Wait 60
 EndScript

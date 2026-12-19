@@ -6,33 +6,33 @@ DSCBase $3EC49C
 Subscript 0
 ShowChara 4 4 28
 # $1の夕暮れはロマンチックで最高ぴょ！
-ShowTextBox "!!! 3EC49C 0"
+ShowTextBox "The sunset at $1 is romantic and wonderful, pyo!"
 WaitTextBox
 ShowChara 5 4 57
 # ピョコラ様、そのようなこといったいどこで？
-ShowTextBox "!!! 3EC49C 1"
+ShowTextBox "Lady Pyocola, wherever did you hear such a thing?"
 WaitTextBox
 ShowChara 4 4 29
 # お客さんが言ってたぴょ！
-ShowTextBox "!!! 3EC49C 2"
+ShowTextBox "A customer said it, pyo!"
 WaitTextBox
 ShowChara 5 4 64
 # ………お客さん？
-ShowTextBox "!!! 3EC49C 3"
+ShowTextBox "......A customer?"
 WaitTextBox
 ShowChara 5 0 39
 # （今日来たお客は$2と$3…そして$4）
-ShowTextBox "!!! 3EC49C 4"
+ShowTextBox "(Today's customers were $2 and $3... and $4.)"
 WaitTextBox
 ShowChara 5 0 37
 # （その中でそんな事を言うのは…）
 # ブツブツ…
-ShowTextBox "!!! 3EC49C 5"
+ShowTextBox "(Which of them would say such a thing...?) Mutter mutter..."
 WaitTextBox
 ShowChara 4 4 34
 # ところでロマンチックって何ぴょ？
 # …食べれるぴょ？
-ShowTextBox "!!! 3EC49C 6"
+ShowTextBox "By the way, what's \"romantic\", pyo? ...Can you eat it, pyo?"
 WaitTextBox
 EndScript
 
@@ -41,25 +41,25 @@ EndScript
 Subscript 1
 ShowChara 4 4 28
 # $1は近所でよく見かけるぴょ！
-ShowTextBox "!!! 3EC49C 7"
+ShowTextBox "You see $1 around the neighborhood all the time, pyo!"
 WaitTextBox
 # 自称『$2』ファンらしいぴょ
-ShowTextBox "!!! 3EC49C 8"
+ShowTextBox "Apparently they call themselves a \"$2\" fan, pyo."
 WaitTextBox
 ShowChara 4 0 29
 # いい大人が恥ずか
 # しいぴょ！
-ShowTextBox "!!! 3EC49C 9"
+ShowTextBox "A grown-up should be ashamed of that, pyo!"
 WaitTextBox
 ShowChara 5 4 35
 # ピョコラ様の言うとおり！
-ShowTextBox "!!! 3EC49C 10"
+ShowTextBox "Exactly as you say, Lady Pyocola!"
 WaitTextBox
 ShowChara 5 0 39
 # みっともなさすぎ
 # 生きる恥さらし…
 # ですな
-ShowTextBox "!!! 3EC49C 11"
+ShowTextBox "Far too pathetic. A walking disgrace, indeed..."
 WaitTextBox
 EndScript
 
@@ -68,16 +68,16 @@ EndScript
 Subscript 2
 ShowChara 4 4 28
 # さっきお店に来てた$1が$2のチケット落としていったぴょ
-ShowTextBox "!!! 3EC49C 12"
+ShowTextBox "The $1 who was just in the shop dropped a ticket to $2, pyo."
 WaitTextBox
 ShowChara 4 0 29
 # 今度みんなで遊びに行くぴょ！
-ShowTextBox "!!! 3EC49C 13"
+ShowTextBox "Let's all go and have fun there sometime, pyo!"
 WaitTextBox
 ShowChara 6 4 41
 # そうですね、$3と$4を持って…
 # 店長さんもぜひ！
-ShowTextBox "!!! 3EC49C 14"
+ShowTextBox "Yes, let's. Bring $3 and $4... Manager, please come too!"
 WaitTextBox
 ShowChara 4 4 33
 # ぴょ！？
@@ -85,19 +85,19 @@ ShowChara 4 4 33
 # ってるぴょ！！
 # 交番に届けるぴょ
 # ？
-ShowTextBox "!!! 3EC49C 15"
+ShowTextBox "Pyo!? Manager, what are you saying, pyo!! You want to turn it in at the police box, pyo?"
 WaitTextBox
 ShowChara 4 0 31
 # そんなことしたら
 # 『悪』じゃないぴょ！
-ShowTextBox "!!! 3EC49C 16"
+ShowTextBox "That wouldn't be \"evil\" at all, pyo!"
 WaitTextBox
 ShowChara 4 0 29
 # ぴよこ達はブラッ
 # クゲマゲマ団！
 # 『一日一悪』だぴ
 # ょ！！
-ShowTextBox "!!! 3EC49C 17"
+ShowTextBox "We're the Black Gema Gema Gang! \"One evil deed a day\", pyo!!"
 WaitTextBox
 EndScript
 
@@ -106,34 +106,34 @@ EndScript
 Subscript 3
 ShowChara 4 4 29
 # $1は『$2』でも読むべきぴょ
-ShowTextBox "!!! 3EC49C 18"
+ShowTextBox "$1 should go read \"$2\" or something, pyo."
 WaitTextBox
 # 読んであの性格を直した方がいいぴょ！
-ShowTextBox "!!! 3EC49C 19"
+ShowTextBox "They'd better read it and fix that personality, pyo!"
 WaitTextBox
 ShowChara 4 0 28
 # リク！
-ShowTextBox "!!! 3EC49C 20"
+ShowTextBox "Rik!"
 WaitTextBox
 ShowChara 5 4 35
 # ハッ…ピョコラ様
-ShowTextBox "!!! 3EC49C 21"
+ShowTextBox "Yes, Lady Pyocola?"
 WaitTextBox
 ShowChara 4 4 29
 # $1に現金着払いで『$2』を全巻送りつけるぴょ！
-ShowTextBox "!!! 3EC49C 22"
+ShowTextBox "Send $1 the complete \"$2\" series, cash on delivery, pyo!"
 WaitTextBox
 # それで、人生勉強してもらうぴょ！
-ShowTextBox "!!! 3EC49C 23"
+ShowTextBox "That'll teach them a lesson about life, pyo!"
 WaitTextBox
 ShowChara 5 4 36
 # なるほど…流石です、ピョコラ様
-ShowTextBox "!!! 3EC49C 24"
+ShowTextBox "I see... Brilliant as always, Lady Pyocola."
 WaitTextBox
 ShowChara 4 4 34
 # ブラックゲマゲマ
 # 団は『一日一悪』ぴょ！
-ShowTextBox "!!! 3EC49C 25"
+ShowTextBox "The Black Gema Gema Gang does \"one evil deed a day\", pyo!"
 WaitTextBox
 EndScript
 
@@ -143,14 +143,14 @@ Subscript 4
 ShowChara 4 4 28
 # でじこお姉ちゃん
 # この前$1に乗ったって言ってたぴょ！
-ShowTextBox "!!! 3EC49C 26"
+ShowTextBox "Big sis Dejiko said she rode $1 the other day, pyo!"
 WaitTextBox
 ShowChara 4 0 31
 # ぴよこは$1より速い$2に乗ってみせるぴょ！
-ShowTextBox "!!! 3EC49C 27"
+ShowTextBox "Piyoko will show her by riding $2, which is faster than $1, pyo!"
 WaitTextBox
 # 負けないぴょ！
-ShowTextBox "!!! 3EC49C 28"
+ShowTextBox "Piyoko won't lose, pyo!"
 WaitTextBox
 EndScript
 
@@ -159,31 +159,31 @@ EndScript
 Subscript 5
 ShowChara 4 4 33
 # ぴょっ！？
-ShowTextBox "!!! 3EC49C 29"
+ShowTextBox "Pyo!?"
 WaitTextBox
 ShowChara 4 0 31
 # 急におなかが痛く
 # なってきたぴょ…
 # さっき食べた$1がいけなかったぴょ？
-ShowTextBox "!!! 3EC49C 30"
+ShowTextBox "Piyoko's tummy suddenly hurts, pyo... Was it the $1 I ate earlier, pyo?"
 WaitTextBox
 ShowChara 7 4 52
 # $1と$2…
 # 実は食い合わせが悪いんだ
-ShowTextBox "!!! 3EC49C 31"
+ShowTextBox "$1 and $2... They actually don't go well together."
 WaitTextBox
 ShowChara 7 0 48
 # みんなも気をつけてな
-ShowTextBox "!!! 3EC49C 32"
+ShowTextBox "You all be careful, too."
 WaitTextBox
 ShowChara 7 0 47
 # ほら、ぴよこ
 # お薬…
-ShowTextBox "!!! 3EC49C 33"
+ShowTextBox "Here, Piyoko. Your medicine..."
 WaitTextBox
 ShowChara 4 4 29
 # クウ、ありがとぴょ♪
-ShowTextBox "!!! 3EC49C 34"
+ShowTextBox "Thanks, Coo, pyo!"
 WaitTextBox
 EndScript
 
@@ -193,14 +193,14 @@ Subscript 6
 ShowChara 4 4 31
 # でじこお姉ちゃん
 # のお店で『$1』のグッズが大人気ぴょ！
-ShowTextBox "!!! 3EC49C 35"
+ShowTextBox "\"$1\" goods are super popular at big sis Dejiko's shop, pyo!"
 WaitTextBox
 # ぴよこ達も負けてられないぴょ
-ShowTextBox "!!! 3EC49C 36"
+ShowTextBox "Piyoko and the others can't lose, pyo!"
 WaitTextBox
 ShowChara 4 0 29
 # 『$2』グッズを大量に仕入れて、売りまくるぴょ！
-ShowTextBox "!!! 3EC49C 37"
+ShowTextBox "We'll stock up on \"$2\" goods and sell, sell, sell, pyo!"
 WaitTextBox
 EndScript
 
@@ -209,20 +209,20 @@ EndScript
 Subscript 7
 ShowChara 4 4 28
 # ウワサで聞いたぴょ
-ShowTextBox "!!! 3EC49C 38"
+ShowTextBox "Piyoko heard a rumor, pyo."
 WaitTextBox
 # うさだお姉ちゃん
 # に『$1』からスカウトの話が来たらしいんだぴょ
-ShowTextBox "!!! 3EC49C 39"
+ShowTextBox "Apparently big sis Usada got a scouting offer from \"$1\", pyo."
 WaitTextBox
 ShowChara 4 0 28
 # でも、断ったらしいぴょ
-ShowTextBox "!!! 3EC49C 40"
+ShowTextBox "But she turned it down, they say, pyo."
 WaitTextBox
 ShowChara 4 0 34
 # どうしてぴょ？
 # ぴよこには分からないぴょ
-ShowTextBox "!!! 3EC49C 41"
+ShowTextBox "Why, pyo? Piyoko doesn't get it, pyo."
 WaitTextBox
 EndScript
 
@@ -232,10 +232,10 @@ Subscript 8
 ShowChara 4 4 29
 # 店長さんのおかげ
 # で、ぴよこ$1が上手になったぴょ
-ShowTextBox "!!! 3EC49C 42"
+ShowTextBox "Thanks to the Manager, Piyoko got good at $1, pyo."
 WaitTextBox
 # 次は$2にも挑戦ぴょ！
-ShowTextBox "!!! 3EC49C 43"
+ShowTextBox "Next, Piyoko will take on $2, pyo!"
 WaitTextBox
 EndScript
 
@@ -244,27 +244,27 @@ EndScript
 Subscript 9
 ShowChara 4 4 29
 # お店の裏にある$1に実がなってたぴょ
-ShowTextBox "!!! 3EC49C 44"
+ShowTextBox "The $1 behind the shop is bearing fruit, pyo."
 WaitTextBox
 ShowChara 4 0 28
 # これって…食べれるぴょ？
-ShowTextBox "!!! 3EC49C 45"
+ShowTextBox "Can you... eat it, pyo?"
 WaitTextBox
 ShowChara 7 4 58
 # やめとけ、ぴよこ！
-ShowTextBox "!!! 3EC49C 46"
+ShowTextBox "Don't, Piyoko!"
 WaitTextBox
 ShowChara 7 0 52
 # $1の実を食べると、おなか痛くなるぜ！
-ShowTextBox "!!! 3EC49C 47"
+ShowTextBox "Eating the fruit of $1 gives you a stomachache!"
 WaitTextBox
 ShowChara 4 4 34
 # そうぴょ？
-ShowTextBox "!!! 3EC49C 48"
+ShowTextBox "Really, pyo?"
 WaitTextBox
 ShowChara 7 4 51
 # …もう実験済みだ
-ShowTextBox "!!! 3EC49C 49"
+ShowTextBox "...I've already tested it."
 WaitTextBox
 EndScript
 
@@ -274,38 +274,38 @@ Subscript 10
 ShowChara 4 4 31
 # む～～～～！！
 # 思い出したぴょ！
-ShowTextBox "!!! 3EC49C 50"
+ShowTextBox "Mmmmm!! Piyoko remembered, pyo!"
 WaitTextBox
 # でじこお姉ちゃん
 # がよく『$1風呂』に入ってるぴょ！
 # 健康にいいらしいぴょ
-ShowTextBox "!!! 3EC49C 51"
+ShowTextBox "Big sis Dejiko often takes a \"$1 bath\", pyo! It's supposed to be good for your health, pyo."
 WaitTextBox
 ShowChara 4 0 30
 # ぴよこも入りたいぴょ～
-ShowTextBox "!!! 3EC49C 52"
+ShowTextBox "Piyoko wants to take one too, pyo~"
 WaitTextBox
 ShowChara 5 4 35
 # おまかせください
 # ピョコラ様！
-ShowTextBox "!!! 3EC49C 53"
+ShowTextBox "Leave it to me, Lady Pyocola!"
 WaitTextBox
 ShowChara 5 0 39
 # 『$1風呂』はムリとして『$2風呂』をご用意しました！
-ShowTextBox "!!! 3EC49C 54"
+ShowTextBox "A \"$1 bath\" was out of the question, so I've prepared a \"$2 bath\"!"
 WaitTextBox
 ShowChara 6 0 41
 # $3の花びらも散らして、ゴージャスです！
-ShowTextBox "!!! 3EC49C 55"
+ShowTextBox "We've even scattered $3 petals in it. Gorgeous!"
 WaitTextBox
 ShowChara 4 4 29
 # わ～～～い！
 # うれしいぴょ！！
-ShowTextBox "!!! 3EC49C 56"
+ShowTextBox "Yaaay! Piyoko is so happy, pyo!!"
 WaitTextBox
 ShowChara 7 4 49
 # …マジかよ、おまえら
-ShowTextBox "!!! 3EC49C 57"
+ShowTextBox "...Seriously, you guys?"
 WaitTextBox
 EndScript
 
@@ -314,31 +314,31 @@ EndScript
 Subscript 11
 ShowChara 4 4 28
 # そういえば最近、$1には『$2ランド』ができたぴょ！
-ShowTextBox "!!! 3EC49C 58"
+ShowTextBox "Come to think of it, a \"$2 Land\" recently opened in $1, pyo!"
 WaitTextBox
 # …リク、うれしいぴょ？
-ShowTextBox "!!! 3EC49C 59"
+ShowTextBox "...Rik, are you happy, pyo?"
 WaitTextBox
 ShowChara 5 4 65
 # 当然ですピョコラ
 # 様！！
 # この胸の高鳴りおさえきれません！
-ShowTextBox "!!! 3EC49C 60"
+ShowTextBox "Of course, Lady Pyocola!! I can't contain my racing heart!"
 WaitTextBox
 ShowChara 4 4 29
 # それじゃ今すぐ行ってみるぴょ？
-ShowTextBox "!!! 3EC49C 61"
+ShowTextBox "Then shall we go right now, pyo?"
 WaitTextBox
 ShowChara 4 0 28
 # $3に乗って行けばすぐ着くぴょ！
-ShowTextBox "!!! 3EC49C 62"
+ShowTextBox "If we ride $3, we'll be there in no time, pyo!"
 WaitTextBox
 ShowChara 5 4 39
 # ハッ…さっそく手配いたします！
-ShowTextBox "!!! 3EC49C 63"
+ShowTextBox "Yes, ma'am... I'll make arrangements at once!"
 WaitTextBox
 ShowChara 5 0 38
 # 店長、運転はまかせるぞ！
-ShowTextBox "!!! 3EC49C 64"
+ShowTextBox "Manager, I'm leaving the driving to you!"
 WaitTextBox
 EndScript

@@ -6,11 +6,11 @@ DSCBase $3EBFAC
 Subscript 0
 ShowChara 3 4 17
 # ぷちこ、昨日$1が$2で、$3してたの見たにゅ
-ShowTextBox "!!! 3EBFAC 0"
+ShowTextBox "Puchiko saw $1 doing $3 at $2 yesterday, nyu."
 WaitTextBox
 ShowChara 3 0 21
 # さびしそうだったにゅ
-ShowTextBox "!!! 3EBFAC 1"
+ShowTextBox "They looked lonely, nyu."
 WaitTextBox
 EndScript
 
@@ -19,10 +19,10 @@ EndScript
 Subscript 1
 ShowChara 3 4 17
 # $1でも教えれば、$2くらいできるにゅ
-ShowTextBox "!!! 3EBFAC 2"
+ShowTextBox "If you teach $1, it can even do $2, nyu."
 WaitTextBox
 # 馬鹿にしたもんじゃないにゅ
-ShowTextBox "!!! 3EBFAC 3"
+ShowTextBox "Don't underestimate them, nyu."
 WaitTextBox
 EndScript
 
@@ -31,10 +31,10 @@ EndScript
 Subscript 2
 ShowChara 3 4 18
 # $1は本場$2産に限るにゅ
-ShowTextBox "!!! 3EBFAC 4"
+ShowTextBox "$1 has to be the genuine article from $2, nyu."
 WaitTextBox
 # 今度いっしょに食べるにゅ！
-ShowTextBox "!!! 3EBFAC 5"
+ShowTextBox "Let's eat it together sometime, nyu!"
 WaitTextBox
 EndScript
 
@@ -43,11 +43,11 @@ EndScript
 Subscript 3
 ShowChara 3 4 17
 # $1は$2に乗って、故郷に帰ったにゅ
-ShowTextBox "!!! 3EBFAC 6"
+ShowTextBox "$1 got on $2 and went back home, nyu."
 WaitTextBox
 ShowChara 3 0 21
 # 落ちぶれたもんにゅ
-ShowTextBox "!!! 3EBFAC 7"
+ShowTextBox "What a fall from grace, nyu."
 WaitTextBox
 EndScript
 
@@ -56,7 +56,7 @@ EndScript
 Subscript 4
 ShowChara 3 4 21
 # その話を聞いて、$1もきっと救われるにゅ
-ShowTextBox "!!! 3EBFAC 8"
+ShowTextBox "Hearing that story, $1 will surely feel saved, nyu."
 WaitTextBox
 EndScript
 
@@ -65,11 +65,11 @@ EndScript
 Subscript 5
 ShowChara 3 4 18
 # 思い出は大切にゅ
-ShowTextBox "!!! 3EBFAC 9"
+ShowTextBox "Memories are precious, nyu."
 WaitTextBox
 ShowChara 3 0 21
 # $1のあの笑顔を忘れないにゅ…
-ShowTextBox "!!! 3EBFAC 10"
+ShowTextBox "Puchiko won't forget $1's smile, nyu..."
 WaitTextBox
 EndScript
 
@@ -78,11 +78,11 @@ EndScript
 Subscript 6
 ShowChara 3 4 21
 # ぷちこ、いつか$1に乗って、お空を飛びたいにゅ
-ShowTextBox "!!! 3EBFAC 11"
+ShowTextBox "Someday Puchiko wants to ride $1 and fly through the sky, nyu."
 WaitTextBox
 ShowChara 3 0 17
 # ムリにゅ？
-ShowTextBox "!!! 3EBFAC 12"
+ShowTextBox "Impossible, nyu?"
 WaitTextBox
 EndScript
 
@@ -91,10 +91,10 @@ EndScript
 Subscript 7
 ShowChara 3 4 17
 # ぷちこ、１度でいいから$1をさわってみたいにゅ
-ShowTextBox "!!! 3EBFAC 13"
+ShowTextBox "Puchiko wants to touch $1 just once, nyu."
 WaitTextBox
 # この際、$2でもいいにゅ
-ShowTextBox "!!! 3EBFAC 14"
+ShowTextBox "At this point, even $2 would do, nyu."
 WaitTextBox
 EndScript
 
@@ -103,10 +103,10 @@ EndScript
 Subscript 8
 ShowChara 3 4 21
 # ぷちこ、昨日お店の裏で$1の花を見つけたにゅ
-ShowTextBox "!!! 3EBFAC 15"
+ShowTextBox "Yesterday Puchiko found a $1 flower behind the shop, nyu."
 WaitTextBox
 # 風流にゅ…
-ShowTextBox "!!! 3EBFAC 16"
+ShowTextBox "How elegant, nyu..."
 WaitTextBox
 EndScript
 
@@ -115,11 +115,11 @@ EndScript
 Subscript 9
 ShowChara 3 4 17
 # おかげさまで『$1』グッズは大人気にゅ
-ShowTextBox "!!! 3EBFAC 17"
+ShowTextBox "Thanks to everyone, \"$1\" goods are super popular, nyu."
 WaitTextBox
 ShowChara 3 0 18
 # 今年のビッグヒット商品にゅ！
-ShowTextBox "!!! 3EBFAC 18"
+ShowTextBox "It's this year's big hit, nyu!"
 WaitTextBox
 EndScript
 
@@ -128,11 +128,11 @@ EndScript
 Subscript 10
 ShowChara 3 4 21
 # 人生楽ありゃ苦もあるんだにゅ
-ShowTextBox "!!! 3EBFAC 19"
+ShowTextBox "Life has its ups and downs, nyu."
 WaitTextBox
 ShowChara 3 0 18
 # $1、えんやこらにゅ
-ShowTextBox "!!! 3EBFAC 20"
+ShowTextBox "$1, heave-ho, nyu."
 WaitTextBox
 EndScript
 
@@ -141,11 +141,11 @@ EndScript
 Subscript 11
 ShowChara 3 4 18
 # それって『すてきなデフレスパイラル』にゅ？
-ShowTextBox "!!! 3EBFAC 21"
+ShowTextBox "Is that like a \"lovely deflationary spiral\", nyu?"
 WaitTextBox
 ShowChara 8 4 2
 # ぷちこ、言ってる意味分かってないゲマ
-ShowTextBox "!!! 3EBFAC 22"
+ShowTextBox "Puchiko has no idea what that means, gema."
 WaitTextBox
 EndScript
 
@@ -156,12 +156,12 @@ ShowChara 3 4 17
 # …$1
 # ぷちこのオススメ
 # ドリンクにゅ！
-ShowTextBox "!!! 3EBFAC 23"
+ShowTextBox "...$1, Puchiko's recommended drink, nyu!"
 WaitTextBox
 ShowChara 3 0 18
 # 店長さんも気に入
 # ると思うにゅ！
-ShowTextBox "!!! 3EBFAC 24"
+ShowTextBox "Puchiko thinks Manager will like it too, nyu!"
 WaitTextBox
 EndScript
 
@@ -171,13 +171,13 @@ Subscript 13
 ShowChara 3 4 21
 # おなかが空いた時
 # 頭の中で$1を思い浮かべるにゅ
-ShowTextBox "!!! 3EBFAC 25"
+ShowTextBox "When you're hungry, picture $1 in your head, nyu."
 WaitTextBox
 ShowChara 3 0 20
 # …そうすれば少し
 # だけ元気になれる
 # にゅ
-ShowTextBox "!!! 3EBFAC 26"
+ShowTextBox "...That'll cheer you up a little, nyu."
 WaitTextBox
 EndScript
 
@@ -186,18 +186,18 @@ EndScript
 Subscript 14
 ShowChara 3 4 17
 # $1で今度『$2』のイベントショーがあるにゅ！
-ShowTextBox "!!! 3EBFAC 27"
+ShowTextBox "There's an event show for \"$2\" at $1 soon, nyu!"
 WaitTextBox
 ShowChara 3 0 18
 # ぷちこ、店長さん
 # におねだりしてい
 # いかにゅ？
-ShowTextBox "!!! 3EBFAC 28"
+ShowTextBox "Can Puchiko beg the Manager for it, nyu?"
 WaitTextBox
 ShowChara 3 0 19
 # ちょっとは気を使
 # えにゅ！
-ShowTextBox "!!! 3EBFAC 29"
+ShowTextBox "Be a little more considerate, nyu!"
 WaitTextBox
 EndScript
 
@@ -206,12 +206,12 @@ EndScript
 Subscript 15
 ShowChara 3 4 17
 # $1は今若者に人気あるお仕事にゅ
-ShowTextBox "!!! 3EBFAC 30"
+ShowTextBox "$1 is a job that's popular with young people these days, nyu."
 WaitTextBox
 ShowChara 3 0 21
 # でも、ぷちこはお
 # 部屋でのんびり$2してたいにゅ
-ShowTextBox "!!! 3EBFAC 31"
+ShowTextBox "But Puchiko would rather just relax in her room and $2, nyu."
 WaitTextBox
 EndScript
 
@@ -221,12 +221,12 @@ Subscript 16
 ShowChara 3 4 17
 # 仕事が終ったら、
 # $1で「おつかれさ～ん」にゅ
-ShowTextBox "!!! 3EBFAC 32"
+ShowTextBox "After work, it's \"good job, everyone~\" at $1, nyu."
 WaitTextBox
 ShowChara 3 0 21
 # ゆとりある職場っ
 # てステキにゅ
-ShowTextBox "!!! 3EBFAC 33"
+ShowTextBox "A relaxed workplace is wonderful, nyu."
 WaitTextBox
 EndScript
 
@@ -235,13 +235,13 @@ EndScript
 Subscript 17
 ShowChara 3 4 18
 # ぷちこに『$1』から出演依頼が来たにゅ
-ShowTextBox "!!! 3EBFAC 34"
+ShowTextBox "Puchiko got an offer to appear in \"$1\", nyu."
 WaitTextBox
 ShowChara 3 0 17
 # でも、ぷちこはお
 # 店が大切にゅ
 # きっぱり断ったにゅ！
-ShowTextBox "!!! 3EBFAC 35"
+ShowTextBox "But the shop is more important to Puchiko, nyu. She flatly refused, nyu!"
 WaitTextBox
 EndScript
 
@@ -250,13 +250,13 @@ EndScript
 Subscript 18
 ShowChara 3 4 18
 # ミス$1の優勝商品は豪華クルージングツアーにゅ
-ShowTextBox "!!! 3EBFAC 36"
+ShowTextBox "The grand prize for Miss $1 is a luxury cruise tour, nyu."
 WaitTextBox
 # $2に乗って$3まで行くにゅ
-ShowTextBox "!!! 3EBFAC 37"
+ShowTextBox "You ride $2 all the way to $3, nyu."
 WaitTextBox
 ShowChara 3 0 17
 # それってリッチにゅ？
-ShowTextBox "!!! 3EBFAC 38"
+ShowTextBox "Isn't that fancy, nyu?"
 WaitTextBox
 EndScript
