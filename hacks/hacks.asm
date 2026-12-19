@@ -229,8 +229,11 @@ textentrymenuwritehook:
             ldrh r2, [r4,#6] ;get current index
             push {r4,r5}
             ldrh r5, [r4,#0x20] ;get max length
-            add r5,r5
-            
+            ;allow 1.5x the double-byte count in single-byte chars
+            ;(2x overflows the name boxes: ASCII glyphs are ~7px wide)
+            lsr r3, r5,#1
+            add r5, r3
+
             ;the original game writes the char in the wrong byte order with strh
             lsr r3, r0,#8
             beq @@single

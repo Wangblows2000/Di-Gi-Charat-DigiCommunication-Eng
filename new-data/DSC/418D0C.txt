@@ -59,7 +59,7 @@ EndScript
 
 Subscript 8
 # 『レジ』は、お客様にグッズを売るお仕事よ
-ShowTextBox "The \"Checkout\"runs the register."
+ShowTextBox "The \"Checkout\" runs the register."
 EndScript
 
 

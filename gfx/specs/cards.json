@@ -115,10 +115,20 @@
    },
    {
     "op": "text",
-    "text": "Run out of passes and you lose, gema...",
+    "text": "Run out of passes and you lose,",
     "font": "h6x12",
     "x": 10,
     "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema...",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
     "fg": 23,
     "outline": 58,
     "outline8": true
@@ -609,7 +619,7 @@
    },
    {
     "op": "text",
-    "text": "Hit them with beans and drive them back,",
+    "text": "Hit them with beans and drive them",
     "font": "h6x12",
     "x": 10,
     "y": 123,
@@ -619,7 +629,7 @@
    },
    {
     "op": "text",
-    "text": "gema!",
+    "text": "back, gema!",
     "font": "h6x12",
     "x": 10,
     "y": 136,
@@ -745,10 +755,20 @@
    },
    {
     "op": "text",
-    "text": "Ask mom or dad about the hands, gema~\u266a",
+    "text": "Ask mom or dad about the hands,",
     "font": "h6x12",
     "x": 10,
     "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema~\u266a",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
     "fg": 23,
     "outline": 58,
     "outline8": true
@@ -871,10 +891,20 @@
    },
    {
     "op": "text",
-    "text": "Too much money is no good either, gema...!",
+    "text": "Too much money is no good either,",
     "font": "h6x12",
     "x": 10,
     "y": 123,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema...!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
     "fg": 3,
     "outline": 60,
     "outline8": true
@@ -997,7 +1027,7 @@
    },
    {
     "op": "text",
-    "text": "But if another customer touches the line, it",
+    "text": "But if another customer touches",
     "font": "h6x12",
     "x": 10,
     "y": 123,
@@ -1007,7 +1037,7 @@
    },
    {
     "op": "text",
-    "text": "breaks, gema",
+    "text": "the line, it breaks, gema",
     "font": "h6x12",
     "x": 10,
     "y": 136,
@@ -1103,7 +1133,7 @@
    },
    {
     "op": "text",
-    "text": "Pick a word starting with the last letter of",
+    "text": "Pick a word starting with the last syllable of",
     "font": "h6x12",
     "x": 10,
     "y": 84,
@@ -1521,10 +1551,20 @@
    },
    {
     "op": "text",
-    "text": "Dodge the customers while you clean, gema!",
+    "text": "Dodge the customers while you",
     "font": "h6x12",
     "x": 10,
     "y": 123,
+    "fg": 36,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "clean, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
     "fg": 36,
     "outline": 58,
     "outline8": true

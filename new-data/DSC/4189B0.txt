@@ -59,7 +59,7 @@ EndScript
 
 Subscript 8
 # 『レジ』…レジをうつにゅ
-ShowTextBox "The \"Checkout\"runs the register, nyu."
+ShowTextBox "The \"Checkout\" runs the register, nyu."
 EndScript
 
 

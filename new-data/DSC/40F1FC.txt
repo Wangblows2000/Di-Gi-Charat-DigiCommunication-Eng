@@ -18,7 +18,7 @@ ShowChara 2 0 22
 # \x04$0円\x1a、
 # 今週の売上は
 # \x04$1円\x1aね
-ShowTextBox "Last weeks'\nproceeds were\n\x04$0\x1a yen.\nThis week,\nproceeds were\n\x04$1\x1a yen."
+ShowTextBox "Last week's\nproceeds were\n\x04$0\x1a yen.\nThis week,\nproceeds were\n\x04$1\x1a yen."
 WaitTextBox
 EndScript
 
@@ -41,7 +41,7 @@ Subscript 3
 ShowChara 2 0 22
 # 今週の人気グッズ
 # は\x03$0\x1a、不人気グッズは\x01$1\x1aよ
-ShowTextBox "The most popular\nitem this was\n\x03$0\x1a.\nThe least\npopular item was\n\x01$1\x1a."
+ShowTextBox "The most popular\nitem this week\nwas \x03$0\x1a.\nThe least\npopular item was\n\x01$1\x1a."
 WaitTextBox
 EndScript
 

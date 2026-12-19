@@ -970,11 +970,11 @@ Ptr $638D4 "#%2d Manager %s"
 # 　　 %s店長
 Ptr $63910 "   Manager %s"
 # %10d点
-Ptr $63914 "%10d pts"
+Ptr $63914 "%8d pts"
 
 ### --- unknown?
 # %d個 %d円
-Ptr $7F31C "%d pcs %d yen"
+Ptr $7F31C "x%d %d yen"
 # もうけ度%d％
 Ptr $7F320 "Profit %d％"
 # %d円
@@ -1418,3 +1418,11 @@ Ptr $EC320 "Manga"
 Ptr $EC324 "Vehicle"
 # 遊び　
 Ptr $EC328 "Game"
+
+### --- weekly settlement (added)
+# 人気商品
+Ptr $1B52C "Popular"
+# 不人気商品
+Ptr $1B530 "Unpopular"
+# なし
+Ptr $1B86C $1B908 "nothing"

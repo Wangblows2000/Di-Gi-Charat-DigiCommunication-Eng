@@ -56,7 +56,7 @@ CARDS = {
  '659FA0': dict(title='Shiritori',
    ctl=['+Control Pad: Choose word', 'A Button: Confirm word'],
    pink=["Let's all play shiritori, gema!"],
-   body=['Pick a word starting with the last letter of the previous word, gema!',
+   body=['Pick a word starting with the last syllable of the previous word, gema!',
          'E.g. if the last word was "Dejiko", pick a word starting with "ko", gema',
          '3 mistakes allowed, gema!']),
  '65CD64': dict(title='Speed',
@@ -156,6 +156,19 @@ for cid, c in CARDS.items():
     bl = []
     for p in c['body']:
         bl += wrap(p, FONT, 220)
+    # the on-screen End button sits bottom-right: keep low lines clear of it
+    if y + 13 * (len(bl) - 1) >= 112:
+        bl, yy = [], y
+        for p in c['body']:
+            words, cur = p.split(' '), ''
+            for wd in words:
+                t = (cur + ' ' + wd) if cur else wd
+                lim = 176 if yy >= 112 else 220
+                if width(t, FONT) <= lim:
+                    cur = t
+                else:
+                    bl.append(cur); yy += 13; cur = wd
+            bl.append(cur); yy += 13
     report.append((cid, 'lines', len(pl), len(bl), tw))
     for l in bl:
         ops.append({"op": "text", "text": l, "font": FONT, "x": 10, "y": y,

@@ -59,7 +59,7 @@ EndScript
 
 Subscript 8
 # 『レジ』ぴょ。お客さんからお金をいただくお仕事ぴょ
-ShowTextBox "The \"Checkout\"runs the register, pyo."
+ShowTextBox "The \"Checkout\" runs the register, pyo."
 EndScript
 
 
@@ -87,7 +87,7 @@ EndScript
 
 Subscript 12
 # 『偵察』ぴょ。でじこお姉ちゃんのお店を偵察するぴょ
-ShowTextBox "\"Recon\"monitors Dejiko's store, pyo."
+ShowTextBox "\"Recon\" monitors Dejiko's store, pyo."
 EndScript
 
 

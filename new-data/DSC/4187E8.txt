@@ -59,7 +59,7 @@ EndScript
 
 Subscript 8
 # 『レジ』は、お客さんにグッズを売るお仕事にょ！
-ShowTextBox "The \"Checkout\"is where the customer buy goods, nyo!"
+ShowTextBox "The \"Checkout\" is the job of selling goods to customers, nyo!"
 EndScript
 
 
