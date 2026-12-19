@@ -1,6 +1,9 @@
 # Di Gi Charat: DigiCommunication — English Translation Patch
 
+<img width="1030" height="1010" alt="collage" src="https://github.com/user-attachments/assets/0e9662d3-bf94-4037-832f-70e59604fd4d" />
+
 English translation of the Game Boy Advance game *Di Gi Charat: DigiCommunication* (デ・ジ・キャラット でじこミュニケーション, Broccoli, 2002).
+https://github.com/Wangblows2000/Di-Gi-Charat-DigiCommunication-Eng/blob/main/release/Di_Gi_Charat_DigiCommunication_English.xdelta
 
 ## Required original ROM
 
