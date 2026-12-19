@@ -10893,7 +10893,7 @@
      "Gema!"
     ],
     "text": "Save Gema!",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -15218,7 +15218,7 @@
     "op": "text",
     "font": "k12",
     "cx": 31,
-    "y": 17,
+    "y": 18,
     "bold": 1,
     "spacing": 1,
     "fg": 9,
@@ -15229,7 +15229,7 @@
      "Up!"
     ],
     "text": "Tidy Up!",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -20153,7 +20153,7 @@
      "Catch"
     ],
     "text": "Cherry Catch",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -24634,18 +24634,18 @@
     "op": "text",
     "font": "k12",
     "cx": 31,
-    "y": 19,
+    "y": 20,
     "bold": 1,
     "spacing": 1,
     "fg": 9,
     "outline": 15,
-    "shadow": 12,
+    "shadow": 13,
     "lines": [
      "Bean",
      "Throw"
     ],
     "text": "Bean Throw",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -32597,7 +32597,7 @@
     "op": "text",
     "font": "k12",
     "cx": 31,
-    "y": 17,
+    "y": 18,
     "bold": 1,
     "spacing": 1,
     "fg": 9,
@@ -32608,7 +32608,7 @@
      "Change"
     ],
     "text": "Make Change",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -37347,7 +37347,7 @@
    },
    {
     "op": "text",
-    "font": "h6x12",
+    "font": "k12",
     "cx": 31,
     "y": 26,
     "bold": 1,
@@ -48706,9 +48706,9 @@
     "op": "text",
     "font": "h6x12",
     "cx": 31,
-    "y": 18,
+    "y": 19,
     "bold": 1,
-    "spacing": 1,
+    "spacing": 2,
     "fg": 9,
     "outline": 15,
     "shadow": 14,
@@ -48717,7 +48717,7 @@
      "Clean!"
     ],
     "text": "Squeaky Clean!",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -54374,7 +54374,7 @@
     "op": "text",
     "font": "k12",
     "cx": 31,
-    "y": 18,
+    "y": 19,
     "bold": 1,
     "spacing": 1,
     "fg": 9,
@@ -54385,7 +54385,7 @@
      "Catch"
     ],
     "text": "Candy Catch",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -60228,7 +60228,7 @@
     "cx": 31,
     "y": 18,
     "bold": 1,
-    "spacing": 1,
+    "spacing": 2,
     "fg": 9,
     "outline": 15,
     "shadow": 14,
@@ -60237,7 +60237,7 @@
      "Together"
     ],
     "text": "Play Together",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -65826,7 +65826,7 @@
     "spacing": 1,
     "fg": 9,
     "outline": 15,
-    "shadow": 12,
+    "shadow": 13,
     "text": "Ky"
    }
   ]
@@ -68561,7 +68561,7 @@
     "spacing": 1,
     "fg": 9,
     "outline": 15,
-    "shadow": 12,
+    "shadow": 13,
     "text": "Coo"
    }
   ]
@@ -74391,7 +74391,7 @@
     "spacing": 1,
     "fg": 9,
     "outline": 15,
-    "shadow": 12,
+    "shadow": 13,
     "text": "Piyoko"
    }
   ]
@@ -77098,7 +77098,7 @@
     "spacing": 1,
     "fg": 9,
     "outline": 15,
-    "shadow": 12,
+    "shadow": 13,
     "text": "Rik"
    }
   ]
@@ -96169,7 +96169,7 @@
     "op": "text",
     "font": "k12",
     "cx": 31,
-    "y": 19,
+    "y": 20,
     "bold": 1,
     "spacing": 1,
     "fg": 9,
@@ -96180,7 +96180,7 @@
      "Slots"
     ],
     "text": "Add Slots",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },
@@ -101126,7 +101126,7 @@
     "spacing": 1,
     "fg": 9,
     "outline": 10,
-    "shadow": 12,
+    "shadow": 13,
     "text": "Fair"
    }
   ]
@@ -113262,7 +113262,7 @@
     "op": "text",
     "font": "k12",
     "cx": 31,
-    "y": 18,
+    "y": 19,
     "bold": 1,
     "spacing": 1,
     "fg": 9,
@@ -113273,7 +113273,7 @@
      "Shop"
     ],
     "text": "Open Shop",
-    "lineh": 14
+    "lineh": 13
    }
   ]
  },

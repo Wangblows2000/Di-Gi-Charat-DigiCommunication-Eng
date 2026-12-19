@@ -68,14 +68,14 @@ for shop, L in ((0, M), (1, S)):
         nl = len(lines)
         # same lettering as bubblesA: k12 bold, h6x12 bold for long words
         wk = max(gfxtext.render_line(l, 'k12', 1, 1, 1, 1)[1] for l in lines)
-        font = 'k12' if wk <= 49 else 'h6x12'
-        lh = 14
+        font = 'k12' if wk <= 49 or n == '6AFA70' else 'h6x12'  # Welcome!: h6x12 'W' clots, overhang a little instead
+        lh = 13
         cy = (y0 + y1) / 2.0
         h = 12
         top = int(round(cy - (h + (nl - 1) * lh) / 2.0)) + o.get('dy', 0)
         t = {"op": "text", "font": font, "cx": 31 + o.get('dx', 0), "y": top, "bold": 1,
-             "spacing": 1, "fg": 9, "outline": 10 if shop else 15,
-             "shadow": o.get('shadow', 12 if gray else 14)}
+             "spacing": 1 if font == 'k12' else 2, "fg": 9, "outline": 10 if shop else 15,
+             "shadow": o.get('shadow', 13 if gray else 14)}
         if nl > 1:
             t["lines"] = lines
             t["text"] = " ".join(lines)

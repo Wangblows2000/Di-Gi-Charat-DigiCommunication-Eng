@@ -45,8 +45,8 @@ def txt(label, style):
     d.update(style)
     if "|" in label:
         d["lines"] = label.split("|")
-        d["lineh"] = 14
-        d["y"] = 11 if label.startswith("Manager") else 18
+        d["lineh"] = 12 if label.startswith("Manager") else 14
+        d["y"] = 18
     else:
         d["text"] = label
         d["y"] = 26
