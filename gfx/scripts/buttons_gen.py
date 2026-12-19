@@ -72,7 +72,7 @@ spec.append({"name": "6A7254", "ops": [
 for n, t in (("63B8E0", "Back"), ("63B9EC", "OK")):
     spec.append({"name": n, "ops": [
         {"op": "fill", "rect": [2, 2, 29, 13], "index": 2},
-        {"op": "text", "text": t, "font": "h5x10", "cx": 16, "y": 3, "fg": 4, "shadow": 5, "bold": 0}]})
+        {"op": "text", "text": t, "font": "h5x10", "cx": 16, "y": 3, "fg": 4, "outline": 5, "outline8": True}]})
 
 # sort labels (64x32, white plate)
 def sortlabel(n, t, x0, x1, bottom_right, font="h5x10", y=10):
@@ -107,10 +107,11 @@ def banner(n, t, plate, font="k12", y=3, outline=9, extra=None, **kw):
     for r, a, b, c in OUTL[1:]:
         ops.append({"op": "fill", "rect": [a, r, b, r], "index": 15})
         ops.append({"op": "fill", "rect": [62 - b, r, 62 - a, r], "index": 15})
+    ops.append({"op": "replace", "rect": [0, 15, 63, 31], "from": [9, 12, 13], "index": plate})
     if extra:
         ops = extra + ops
     ops.append(dict({"op": "text", "text": t, "font": font, "cx": 31, "y": y, "fg": 15, "outline": outline,
-                     "outline8": True, "bold": 1}, **kw))
+                     "outline8": True, "bold": 0}, **kw))
     return {"name": n, "ops": ops}
 
 

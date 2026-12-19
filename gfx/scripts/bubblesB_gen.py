@@ -66,20 +66,15 @@ for shop, L in ((0, M), (1, S)):
         font = o.get('font', 'k10')
         lh = o.get('lineh', 11)
         nl = len(lines)
-        if 'spacing' not in o and 'font' not in o:
-            for fnt, sp, lim in (('k10', 1, 43), ('k10', 0, 43), ('k8', 1, 43)):
-                if max(gfxtext.render_line(l, fnt, o.get('bold', 0), sp, 1, 1)[1] for l in lines) <= lim:
-                    o = dict(o, font=fnt, spacing=sp)
-                    break
-            else:
-                o = dict(o, font='k8', spacing=0)
-            font = o['font']
-            lh = 11 if font == 'k10' else 10
+        # same lettering as bubblesA: k12 bold, h6x12 bold for long words
+        wk = max(gfxtext.render_line(l, 'k12', 1, 1, 1, 1)[1] for l in lines)
+        font = 'k12' if wk <= 49 else 'h6x12'
+        lh = 14
         cy = (y0 + y1) / 2.0
-        h = 9 if font == 'k12' else 8
+        h = 12
         top = int(round(cy - (h + (nl - 1) * lh) / 2.0)) + o.get('dy', 0)
-        t = {"op": "text", "font": font, "cx": 31 + o.get('dx', 0), "y": top, "bold": o.get('bold', 0),
-             "spacing": o.get('spacing', 1), "fg": 9, "outline": 10 if shop else 15,
+        t = {"op": "text", "font": font, "cx": 31 + o.get('dx', 0), "y": top, "bold": 1,
+             "spacing": 1, "fg": 9, "outline": 10 if shop else 15,
              "shadow": o.get('shadow', 12 if gray else 14)}
         if nl > 1:
             t["lines"] = lines

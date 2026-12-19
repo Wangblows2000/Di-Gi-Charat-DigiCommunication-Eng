@@ -1282,8 +1282,8 @@
     "cx": 16,
     "y": 3,
     "fg": 4,
-    "shadow": 5,
-    "bold": 0
+    "outline": 5,
+    "outline8": true
    }
   ]
  },
@@ -1307,8 +1307,8 @@
     "cx": 16,
     "y": 3,
     "fg": 4,
-    "shadow": 5,
-    "bold": 0
+    "outline": 5,
+    "outline8": true
    }
   ]
  },
@@ -1621,6 +1621,21 @@
     "index": 15
    },
    {
+    "op": "replace",
+    "rect": [
+     0,
+     15,
+     63,
+     31
+    ],
+    "from": [
+     9,
+     12,
+     13
+    ],
+    "index": 2
+   },
+   {
     "op": "text",
     "text": "Quit?",
     "font": "k12",
@@ -1629,7 +1644,7 @@
     "fg": 15,
     "outline": 9,
     "outline8": true,
-    "bold": 1
+    "bold": 0
    }
   ]
  },
@@ -1747,6 +1762,21 @@
     "index": 15
    },
    {
+    "op": "replace",
+    "rect": [
+     0,
+     15,
+     63,
+     31
+    ],
+    "from": [
+     9,
+     12,
+     13
+    ],
+    "index": 2
+   },
+   {
     "op": "text",
     "text": "Finish!",
     "font": "k12",
@@ -1755,7 +1785,7 @@
     "fg": 15,
     "outline": 9,
     "outline8": true,
-    "bold": 1
+    "bold": 0
    }
   ]
  },
@@ -1873,6 +1903,21 @@
     "index": 15
    },
    {
+    "op": "replace",
+    "rect": [
+     0,
+     15,
+     63,
+     31
+    ],
+    "from": [
+     9,
+     12,
+     13
+    ],
+    "index": 6
+   },
+   {
     "op": "text",
     "text": "Start!",
     "font": "k12",
@@ -1881,7 +1926,7 @@
     "fg": 15,
     "outline": 9,
     "outline8": true,
-    "bold": 1
+    "bold": 0
    }
   ]
  },
@@ -1999,6 +2044,21 @@
     "index": 15
    },
    {
+    "op": "replace",
+    "rect": [
+     0,
+     15,
+     63,
+     31
+    ],
+    "from": [
+     9,
+     12,
+     13
+    ],
+    "index": 5
+   },
+   {
     "op": "text",
     "text": "Saving",
     "font": "k12",
@@ -2007,7 +2067,7 @@
     "fg": 15,
     "outline": 9,
     "outline8": true,
-    "bold": 1
+    "bold": 0
    }
   ]
  },
@@ -2158,6 +2218,21 @@
     "index": 15
    },
    {
+    "op": "replace",
+    "rect": [
+     0,
+     15,
+     63,
+     31
+    ],
+    "from": [
+     9,
+     12,
+     13
+    ],
+    "index": 5
+   },
+   {
     "op": "text",
     "text": "Link",
     "font": "k12",
@@ -2166,7 +2241,7 @@
     "fg": 15,
     "outline": 9,
     "outline8": true,
-    "bold": 1
+    "bold": 0
    }
   ]
  }
