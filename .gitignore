@@ -28,3 +28,4 @@ work/
 build/
 /DiGi*
 t.gba
+__pycache__/
