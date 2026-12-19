@@ -53,6 +53,16 @@ Ptr $10788 "Favorite food, Favorite animal, Favorite person"
 Ptr $10DEC "Black bean"
 
 ### --- misc shop-related
+# %d すねた\n
+Ptr $13CE4 "%d Sulking\n"
+# %d たたきうり、やるき-20\n
+Ptr $13D48 "%d Fire sale, Motivation -20\n"
+# %s 特殊流行\n
+Ptr $142C4 "%s Special Trend\n"
+# %sと%s
+Ptr $192D4 "%s and %s"
+# %sの%s
+Ptr $1B8C0 $1B960 $1BCEC "%s's %s"
 # 特殊流行 
 Ptr $12C8C "Special Trend"
 # 通常 
@@ -98,11 +108,11 @@ Abs $CA818 Max 16 "Puchiko"
 # ぴよこ
 Abs $CA834 Max 16 "Piyoko"
 # リク
-Abs $CA844 Max 16 "Riku"
+Abs $CA844 Max 16 "Rik"
 # カイ
-Abs $CA854 Max 16 "Kai"
+Abs $CA854 Max 16 "Ky"
 # クウ
-Abs $CA864 Max 16 "Kuu"
+Abs $CA864 Max 16 "Coo"
 # ボールペン
 Abs $CA884 Max 16 "Pen"
 # ペンケース
@@ -133,6 +143,17 @@ Abs $CA944 Max 16 "TShirt"
 Abs $CA954 Max 16 "Watch"
 # ピンズ
 Abs $CA964 Max 16 "Pin"
+
+### --- resume screen blood type select menu
+### --- (must be padded to 4 characters ---)
+# Ａ　
+Ptr $CA2F4 "A   "
+# Ｂ　
+Ptr $CA2FC "B   "
+# ＡＢ
+Ptr $CA304 "AB  "
+# Ｏ　
+Ptr $CA30C "O   "
 
 ### --- item names
 # でじこボールペン
@@ -274,95 +295,95 @@ Abs $CBB40 Max 24 "Piyoko Watch"
 # ぴよこピンズ
 Abs $CBB84 Max 24 "Piyoko Pin"
 # リクボールペン
-Abs $CBBC8 Max 24 "Riku Pen"
+Abs $CBBC8 Max 24 "Rik Pen"
 # リクペンケース
-Abs $CBC0C Max 24 "Riku Pen Case"
+Abs $CBC0C Max 24 "Rik Pen Case"
 # リク消しゴム
-Abs $CBC50 Max 24 "Riku Eraser"
+Abs $CBC50 Max 24 "Rik Eraser"
 # リクポスター
-Abs $CBC94 Max 24 "Riku Poster"
+Abs $CBC94 Max 24 "Rik Poster"
 # リクカレンダー
-Abs $CBCD8 Max 24 "Riku Calendar"
+Abs $CBCD8 Max 24 "Rik Calendar"
 # リクコミック
-Abs $CBD1C Max 24 "Riku Comic"
+Abs $CBD1C Max 24 "Rik Comic"
 # リクぼうし
-Abs $CBD60 Max 24 "Riku Hat"
+Abs $CBD60 Max 24 "Rik Hat"
 # リクＣＤ
-Abs $CBDA4 Max 24 "Riku CD"
+Abs $CBDA4 Max 24 "Rik CD"
 # リクバンド
-Abs $CBDE8 Max 24 "Riku Band"
+Abs $CBDE8 Max 24 "Rik Band"
 # リクトレカ
-Abs $CBE2C Max 24 "Riku Card"
+Abs $CBE2C Max 24 "Rik Card"
 # リクぬいぐるみ
-Abs $CBE70 Max 24 "Riku Doll"
+Abs $CBE70 Max 24 "Rik Doll"
 # リクマグカップ
-Abs $CBEB4 Max 24 "Riku Mug"
+Abs $CBEB4 Max 24 "Rik Mug"
 # リクＴシャツ
-Abs $CBEF8 Max 24 "Riku TShirt"
+Abs $CBEF8 Max 24 "Rik TShirt"
 # リク腕時計
-Abs $CBF3C Max 24 "Riku Watch"
+Abs $CBF3C Max 24 "Rik Watch"
 # リクピンズ
-Abs $CBF80 Max 24 "Riku Pin"
+Abs $CBF80 Max 24 "Rik Pin"
 # カイボールペン
-Abs $CBFC4 Max 24 "Kai Pen"
+Abs $CBFC4 Max 24 "Ky Pen"
 # カイペンケース
-Abs $CC008 Max 24 "Kai Pen Case"
+Abs $CC008 Max 24 "Ky Pen Case"
 # カイ消しゴム
-Abs $CC04C Max 24 "Kai Eraser"
+Abs $CC04C Max 24 "Ky Eraser"
 # カイポスター
-Abs $CC090 Max 24 "Kai Poster"
+Abs $CC090 Max 24 "Ky Poster"
 # カイカレンダー
-Abs $CC0D4 Max 24 "Kai Calendar"
+Abs $CC0D4 Max 24 "Ky Calendar"
 # カイコミック
-Abs $CC118 Max 24 "Kai Comic"
+Abs $CC118 Max 24 "Ky Comic"
 # カイぼうし
-Abs $CC15C Max 24 "Kai Hat"
+Abs $CC15C Max 24 "Ky Hat"
 # カイＣＤ
-Abs $CC1A0 Max 24 "Kai CD"
+Abs $CC1A0 Max 24 "Ky CD"
 # カイバンド
-Abs $CC1E4 Max 24 "Kai Band"
+Abs $CC1E4 Max 24 "Ky Band"
 # カイトレカ
-Abs $CC228 Max 24 "Kai Card"
+Abs $CC228 Max 24 "Ky Card"
 # カイぬいぐるみ
-Abs $CC26C Max 24 "Kai Doll"
+Abs $CC26C Max 24 "Ky Doll"
 # カイマグカップ
-Abs $CC2B0 Max 24 "Kai Mug"
+Abs $CC2B0 Max 24 "Ky Mug"
 # カイＴシャツ
-Abs $CC2F4 Max 24 "Kai TShirt"
+Abs $CC2F4 Max 24 "Ky TShirt"
 # カイ腕時計
-Abs $CC338 Max 24 "Kai Watch"
+Abs $CC338 Max 24 "Ky Watch"
 # カイピンズ
-Abs $CC37C Max 24 "Kai Pin"
+Abs $CC37C Max 24 "Ky Pin"
 # クウボールペン
-Abs $CC3C0 Max 24 "Kuu Pen"
+Abs $CC3C0 Max 24 "Coo Pen"
 # クウペンケース
-Abs $CC404 Max 24 "Kuu Pen Case"
+Abs $CC404 Max 24 "Coo Pen Case"
 # クウ消しゴム
-Abs $CC448 Max 24 "Kuu Eraser"
+Abs $CC448 Max 24 "Coo Eraser"
 # クウポスター
-Abs $CC48C Max 24 "Kuu Poster"
+Abs $CC48C Max 24 "Coo Poster"
 # クウカレンダー
-Abs $CC4D0 Max 24 "Kuu Calendar"
+Abs $CC4D0 Max 24 "Coo Calendar"
 # クウコミック
-Abs $CC514 Max 24 "Kuu Comic"
+Abs $CC514 Max 24 "Coo Comic"
 # クウぼうし
-Abs $CC558 Max 24 "Kuu Hat"
+Abs $CC558 Max 24 "Coo Hat"
 # クウＣＤ
-Abs $CC59C Max 24 "Kuu CD"
+Abs $CC59C Max 24 "Coo CD"
 # クウバンド
-Abs $CC5E0 Max 24 "Kuu Band"
+Abs $CC5E0 Max 24 "Coo Band"
 # クウトレカ
-Abs $CC624 Max 24 "Kuu Card"
+Abs $CC624 Max 24 "Coo Card"
 # クウぬいぐるみ
-Abs $CC668 Max 24 "Kuu Doll"
+Abs $CC668 Max 24 "Coo Doll"
 # クウマグカップ
-Abs $CC6AC Max 24 "Kuu Mug"
+Abs $CC6AC Max 24 "Coo Mug"
 # クウＴシャツ
-Abs $CC6F0 Max 24 "Kuu TShirt"
+Abs $CC6F0 Max 24 "Coo TShirt"
 # クウ腕時計
-Abs $CC734 Max 24 "Kuu Watch"
+Abs $CC734 Max 24 "Coo Watch"
 # クウピンズ
-Abs $CC778 Max 24 "Kuu Pin"
+Abs $CC778 Max 24 "Coo Pin"
 # おいしいブロッコリー
 Abs $CC7BC Max 24 "Tasty Broccoli"
 # ブラゲマ団腕章
@@ -897,17 +918,17 @@ Abs $D41E0 Max 36 "            Piyoko 4            "
 #           ぴよこ・声５          
 Abs $D4204 Max 36 "            Piyoko 5            "
 #           リク・声１            
-Abs $D4228 Max 36 "             Riku 1             "
+Abs $D4228 Max 36 "             Rik 1             "
 #           リク・声２            
-Abs $D424C Max 36 "             Riku 2             "
+Abs $D424C Max 36 "             Rik 2             "
 #           カイ・声１            
-Abs $D4270 Max 36 "             Kai 1              "
+Abs $D4270 Max 36 "             Ky 1              "
 #           カイ・声２            
-Abs $D4294 Max 36 "             Kai 2              "
+Abs $D4294 Max 36 "             Ky 2              "
 #           クウ・声１            
-Abs $D42B8 Max 36 "             Kuu 1              "
+Abs $D42B8 Max 36 "             Coo 1              "
 #           クウ・声２            
-Abs $D42DC Max 36 "             Kuu 2              "
+Abs $D42DC Max 36 "             Coo 2              "
 #           ゲマ・声１            
 Abs $D4300 Max 36 "             Gema 1             "
 #           ゲマ・声２            
@@ -937,35 +958,35 @@ Ptr $527FC "Master Level"
 
 ### --- unknown?
 # なんでもない
-Ptr $57824 "!! 451"
+Ptr $57824 "Nothing"
 # あいかわらず
-Ptr $589A4 "!! 452"
+Ptr $589A4 "As usual"
 # まだ
-Ptr $589E4 "!! 453"
+Ptr $589E4 "Not yet"
 
 ### --- unknown?
 # %2d位 %s店長
-Ptr $638D4 "!! 454"
+Ptr $638D4 "#%2d Manager %s"
 # 　　 %s店長
-Ptr $63910 "!! 455"
+Ptr $63910 "   Manager %s"
 # %10d点
-Ptr $63914 "!! 456"
+Ptr $63914 "%10d pts"
 
 ### --- unknown?
 # %d個 %d円
-Ptr $7F31C "!! 457"
+Ptr $7F31C "%d pcs %d yen"
 # もうけ度%d％
-Ptr $7F320 "!! 458"
+Ptr $7F320 "Profit %d％"
 # %d円
-Ptr $7F3AC "!! 459"
+Ptr $7F3AC "%d yen"
 # すこし
-Ptr $7FA18 "!! 460"
+Ptr $7FA18 "A little"
 # \x02とても\x1a
-Ptr $7FA4C "!! 461"
+Ptr $7FA4C "\x02Very\x1a"
 
 ### --- unknown?
 # %s店
-Ptr $86F24 "!! 462"
+Ptr $86F24 "%s Store"
 
 ### --- credits
 # 　『でじこミュニケーション』
@@ -980,31 +1001,31 @@ Ptr $E8144 "Character Design / Lead Art"
 # 　　　　コゲどんぼ
 Ptr $E814C "     Koge-Donbo*"
 # 原画
-Ptr $E8158 "!! 468"
+Ptr $E8158 "Art"
 # 　　　　渡辺　明夫
-Ptr $E8160 "!! 469"
+Ptr $E8160 "     Akio Watanabe"
 # 監修
-Ptr $E816C "!! 470"
+Ptr $E816C "Supervisor"
 # 　　　　甑　ひとみ
-Ptr $E8174 "!! 471"
+Ptr $E8174 "     Hitomi Koshiki"
 # 原画進行管理
-Ptr $E8184 "!! 472"
+Ptr $E8184 "Art Production Management"
 # 　　　　松倉　友二
-Ptr $E8190 "!! 473"
+Ptr $E8190 "     Yuji Matsukura"
 # 　　　　寺島　清晃
-Ptr $E8198 "!! 474"
+Ptr $E8198 "     Kiyoaki Terashima"
 # 企画
 Ptr $E81B0 "Planning"
 # 　企画総括
-Ptr $E81B8 "!! 476"
+Ptr $E81B8 "  Planning Director"
 # 　　　　河内　武博
-Ptr $E81C0 "!! 477"
+Ptr $E81C0 "     Takehiro Kawachi"
 # 　企画補
-Ptr $E81D4 "!! 478"
+Ptr $E81D4 "  Assistant Planning"
 # 　　　　岡田　潤
-Ptr $E81DC $E8220 $E834C $E8390 "Atsushi Okada"
+Ptr $E81DC $E8220 $E834C $E8390 "     Jun Okada"
 # 　　　　窪田　稔
-Ptr $E81E4 $E8254 "!! 480"
+Ptr $E81E4 $E8254 "     Minoru Kubota"
 # プログラム
 Ptr $E81F8 "Programming"
 # 　メインプログラム
@@ -1034,183 +1055,183 @@ Ptr $E827C "Design"
 # 　システムグラフィック
 Ptr $E8284 "   System Graphics"
 # 　　　　椎名　誠
-Ptr $E828C "!! 495"
+Ptr $E828C "     Makoto Shiina"
 # ドットキャラ／マップグラフィック
-Ptr $E8298 "!! 496"
+Ptr $E8298 "Sprites / Map Graphics"
 # 　　　　藤田　延長
-Ptr $E82A0 "!! 497"
+Ptr $E82A0 "     Nobunaga Fujita"
 # 　　　　渡辺　拓也
-Ptr $E82A8 "!! 498"
+Ptr $E82A8 "     Takuya Watanabe"
 # 　　　　恩田　朋哉
-Ptr $E82B0 "!! 499"
+Ptr $E82B0 "     Tomoya Onda"
 # 　　　　堀井　直樹
-Ptr $E82B8 $E8570 $E85D0 "!! 500"
+Ptr $E82B8 $E8570 $E85D0 "     Naoki Horii"
 # 　ドットキャラ協力
-Ptr $E82C4 "!! 501"
+Ptr $E82C4 "  Sprite Support"
 # 　　　　加納　保宏
-Ptr $E82CC $E8308 "!! 502"
+Ptr $E82CC $E8308 "     Yasuhiro Kano"
 # 　　　　まつざわ　かずや
-Ptr $E82D4 "!! 503"
+Ptr $E82D4 "     Kazuya Matsuzawa"
 # 　　　　青田　浩二
-Ptr $E82DC $E8318 "!! 504"
+Ptr $E82DC $E8318 "     Koji Aota"
 # バストアップ／イベントＣＧ
-Ptr $E82E8 "!! 505"
+Ptr $E82E8 "Portraits / Event CG"
 # 　進行
-Ptr $E82F0 "!! 506"
+Ptr $E82F0 "  Production"
 # 　　　　影山　文憲
-Ptr $E82F8 "!! 507"
+Ptr $E82F8 "     Fuminori Kageyama"
 # 　彩色
-Ptr $E8300 "!! 508"
+Ptr $E8300 "  Coloring"
 # 　　　　山崎　豊
-Ptr $E8310 "!! 509"
+Ptr $E8310 "     Yutaka Yamazaki"
 # 　　　　岡田　佳巳
-Ptr $E8320 "!! 510"
+Ptr $E8320 "     Yoshimi Okada"
 # 　　　　たぢまよしかづ
-Ptr $E8328 "!! 511"
+Ptr $E8328 "     Yoshikazu Tajima"
 # 　　　　溝口　ひとで
-Ptr $E8330 "!! 512"
+Ptr $E8330 "     Hitode Mizoguchi"
 # 　　　　麻倉　桜
-Ptr $E8338 "!! 513"
+Ptr $E8338 "     Sakura Asakura"
 # 　ＣＧ仕上げ
-Ptr $E8344 "!! 514"
+Ptr $E8344 "  CG Finishing"
 # シナリオ
-Ptr $E8358 "!! 515"
+Ptr $E8358 "Scenario"
 # 　メインシナリオ
-Ptr $E8360 "!! 516"
+Ptr $E8360 "  Main Scenario"
 # 　　　　菊地　研一郎
-Ptr $E8368 "!! 517"
+Ptr $E8368 "     Kenichiro Kikuchi"
 # 　マルチ会話シナリオ
-Ptr $E8374 "!! 518"
+Ptr $E8374 "  Multi Chat Scenario"
 # 　　　　渡辺　直行
-Ptr $E837C $E85D8 "!! 519"
+Ptr $E837C $E85D8 "     Naoyuki Watanabe"
 # 　演出
-Ptr $E8388 "!! 520"
+Ptr $E8388 "  Direction"
 # サウンド
-Ptr $E83A4 "!! 521"
+Ptr $E83A4 "Sound"
 # 　作曲／効果音
-Ptr $E83AC "!! 522"
+Ptr $E83AC "  Music / Sound Effects"
 # 　　　　並木　学
-Ptr $E83B4 "!! 523"
+Ptr $E83B4 "     Manabu Namiki"
 # 　既存曲編曲
-Ptr $E83C0 "!! 524"
+Ptr $E83C0 "  Existing Song Arrangement"
 # 　編曲協力
-Ptr $E83D4 "!! 525"
+Ptr $E83D4 "  Arrangement Support"
 # 　　　　濱田　智之
-Ptr $E83DC "!! 526"
+Ptr $E83DC "     Tomoyuki Hamada"
 # 挿入歌
-Ptr $E83F0 "!! 527"
+Ptr $E83F0 "Insert Songs"
 # 「Ｗｅｌｃｏｍｅ！」
-Ptr $E83F8 "!! 528"
+Ptr $E83F8 "\"Welcome!\""
 # 　　　　作詞：コゲどんぼ
-Ptr $E8400 "!! 529"
+Ptr $E8400 "     Lyrics: Koge-Donbo*"
 # 　　　　作曲：坂本　裕介
-Ptr $E8408 $E8434 "!! 530"
+Ptr $E8408 $E8434 "     Music: Yusuke Sakamoto"
 # 「ＰＡＲＴＹ☆ＮＩＧＨＴ」
-Ptr $E8414 "!! 531"
+Ptr $E8414 "\"PARTY☆NIGHT\""
 # 「ビタミン“Ｄ”」
-Ptr $E8418 "!! 532"
+Ptr $E8418 "\"Vitamin \"D\"\""
 # 「１００万＄スマイル」
-Ptr $E841C "!! 533"
+Ptr $E841C "\"1,000,000$ Smile\""
 # 「Ｄ・Ｕ・Ｐ！」
-Ptr $E8420 "!! 534"
+Ptr $E8420 "\"D.U.P!\""
 # 「Ｎｅｖｅｒ　ｇｉｖｅ　ｕｐ」
-Ptr $E8424 "!! 535"
+Ptr $E8424 "\"Never give up\""
 # 　　　　作詞：森　ユキ
-Ptr $E842C "!! 536"
+Ptr $E842C "     Lyrics: Yuki Mori"
 # 「Ｗｅ　ａｒｅ　ＴＨＥ　ＯＮＥ！」
-Ptr $E8440 "!! 537"
+Ptr $E8440 "\"We are THE ONE!\""
 # 　　　　作詞：秋谷　銀四郎
-Ptr $E8448 "!! 538"
+Ptr $E8448 "     Lyrics: Ginshiro Akiya"
 # 　　　　作曲：河辺　健宏
-Ptr $E8450 "!! 539"
+Ptr $E8450 "     Music: Takehiro Kawabe"
 # ＣＡＳＴ
-Ptr $E8464 "!! 540"
+Ptr $E8464 "CAST"
 # 　デ・ジ・キャラット
-Ptr $E846C "!! 541"
+Ptr $E846C "  Di Gi Charat"
 # 　　　　真田　アサミ
-Ptr $E8470 "!! 542"
+Ptr $E8470 "     Asami Sanada"
 # 　ラ・ビ・アン・ローズ
-Ptr $E8478 "!! 543"
+Ptr $E8478 "  Rabi~en~Rose"
 # 　　　　氷上　恭子
-Ptr $E847C "!! 544"
+Ptr $E847C "     Kyoko Hikami"
 # 　プチ・キャラット
-Ptr $E8484 "!! 545"
+Ptr $E8484 "  Petit Charat"
 # 　　　　沢城　みゆき
-Ptr $E8488 "!! 546"
+Ptr $E8488 "     Miyuki Sawashiro"
 # 　ゲマ
-Ptr $E8490 "!! 547"
+Ptr $E8490 "  Gema"
 # 　　　　亀井　芳子
-Ptr $E8494 "!! 548"
+Ptr $E8494 "     Yoshiko Kamei"
 # 　ピョコラ＝アナローグV世
-Ptr $E849C "!! 549"
+Ptr $E849C "  Pyocola Analogue III"
 # 　　　　林原　めぐみ
-Ptr $E84A0 "!! 550"
+Ptr $E84A0 "     Megumi Hayashibara"
 # 　リク＝ハイゼンベルク
-Ptr $E84A8 "!! 551"
+Ptr $E84A8 "  Rik Heisenberg"
 # 　　　　鳥海　浩輔
-Ptr $E84AC "!! 552"
+Ptr $E84AC "     Kosuke Toriumi"
 # 　カイ＝シュヴァイツァー
-Ptr $E84B4 "!! 553"
+Ptr $E84B4 "  Ky Schweitzer"
 # 　　　　鈴木　千尋
-Ptr $E84B8 "!! 554"
+Ptr $E84B8 "     Chihiro Suzuki"
 # 　クウ＝エアハルト
-Ptr $E84C0 "!! 555"
+Ptr $E84C0 "  Coo Erhard"
 # 　　　　サエキトモ
-Ptr $E84C4 "!! 556"
+Ptr $E84C4 "     Tomo Saeki"
 # マニュアル　　　　　　　　
-Ptr $E84D8 "!! 557"
+Ptr $E84D8 "Manual"
 # 　　　　田中　裕也
-Ptr $E84E0 "!! 558"
+Ptr $E84E0 "     Yuya Tanaka"
 # マニュアルデザイン　　　
-Ptr $E84EC "!! 559"
+Ptr $E84EC "Manual Design"
 # 　　　　竹林　勇人
-Ptr $E84F4 "!! 560"
+Ptr $E84F4 "     Hayato Takebayashi"
 # スペシャルサンクス
-Ptr $E8508 "!! 561"
+Ptr $E8508 "Special Thanks"
 # 　　　　有馬　豊
-Ptr $E8510 "!! 562"
+Ptr $E8510 "     Yutaka Arima"
 # 　　　　松田　卓郎
-Ptr $E8518 "!! 563"
+Ptr $E8518 "     Takuro Matsuda"
 # 　　　　田所　宰
-Ptr $E8520 "!! 564"
+Ptr $E8520 "     Osamu Tadokoro"
 # 　　　　柳沢　巌
-Ptr $E8528 "!! 565"
+Ptr $E8528 "     Iwao Yanagisawa"
 # 　　　　近藤　貴浩
-Ptr $E8530 "!! 566"
+Ptr $E8530 "     Takahiro Kondo"
 # 　　　　原篠　誠
-Ptr $E8538 "!! 567"
+Ptr $E8538 "     Makoto Harashino"
 # 　　　　山本　信三
-Ptr $E8540 "!! 568"
+Ptr $E8540 "     Shinzo Yamamoto"
 # 　　　　篠田　信久
-Ptr $E8548 "!! 569"
+Ptr $E8548 "     Nobuhisa Shinoda"
 # 　　株式会社メディアワークス
-Ptr $E8554 "!! 570"
+Ptr $E8554 "     Media Works Co., Ltd."
 # プロダクトマネジメント
-Ptr $E8568 "!! 571"
+Ptr $E8568 "Product Management"
 # 開発
-Ptr $E8584 "!! 572"
+Ptr $E8584 "Development"
 # 　　　　有限会社エムツー
-Ptr $E858C "!! 573"
+Ptr $E858C "     M2 Co., Ltd."
 # 　ＳＹＳＴＥＭ　ＥＮＧＩＮＥ　　　
-Ptr $E8598 "!! 574"
+Ptr $E8598 "  SYSTEM ENGINE"
 # 　Ｈｅｐｈａｅｓｔｕｓ　（Ｃ）Ｍ２
-Ptr $E85A0 "!! 575"
+Ptr $E85A0 "  Hephaestus (C) M2"
 # 　ＳＯＵＮＤ ＤＲＩＶＥＲ
-Ptr $E85AC "!! 576"
+Ptr $E85AC "  SOUND DRIVER"
 # 　ＳＣＭ３ＬＴ（Ｃ）Ｍ２／斎藤彰良
-Ptr $E85B4 "!! 577"
+Ptr $E85B4 "  SCM3LT (C) M2 / Akira Saito"
 # ディレクター
-Ptr $E85C8 "!! 578"
+Ptr $E85C8 "Director"
 # プロデューサー
-Ptr $E85FC "!! 579"
+Ptr $E85FC "Producer"
 # 　　　　大高　寛之
-Ptr $E8604 "!! 580"
+Ptr $E8604 "     Hiroyuki Otaka"
 # エグゼクティブプロデューサー
-Ptr $E8630 "!! 581"
+Ptr $E8630 "Executive Producer"
 # 　　　　木谷　高明
-Ptr $E8638 "!! 582"
+Ptr $E8638 "     Takaaki Kitani"
 # 製作
-Ptr $E867C "!! 583"
+Ptr $E867C "Produced by"
 
 ### --- digicommunication-related
 # あおじる
@@ -1302,11 +1323,11 @@ Ptr $EBB8C $EBC2C $EBC4C $EBC6C $EBC8C "Puchiko"
 # ぴよこ
 Ptr $EBB90 $EBC30 $EBC50 $EBC70 $EBC90 $EBCF0 "Piyoko"
 # リク
-Ptr $EBB94 $EBC94 "Riku"
+Ptr $EBB94 $EBC94 "Rik"
 # カイ
-Ptr $EBB98 $EBC98 "Kai"
+Ptr $EBB98 $EBC98 "Ky"
 # クウ
-Ptr $EBB9C $EBC9C $EBCDC "Kuu"
+Ptr $EBB9C $EBC9C $EBCDC "Coo"
 # ゲマ
 Ptr $EBBA0 "Gema"
 # まじんがっぱ
@@ -1316,7 +1337,7 @@ Ptr $EBBA8 "Hokke Mirin"
 # 謎ゲマ
 Ptr $EBBAC "Nazo Gema"
 # ブラゲマ団員
-Ptr $EBBB0 "Black Gema Gang"
+Ptr $EBBB0 "Black Gema Gema Gang"
 # アタシ
 Ptr $EBC48 "Me"
 # おねえちゃん
@@ -1335,12 +1356,20 @@ Ptr $EBCD4 $EBCF4 "Admiral"
 Ptr $EBCD8 "Me"
 # 俺
 Ptr $EBCFC "Me"
+# レジ
+Ptr $EBD4C $EBDDC "Register"
+# 接客
+Ptr $EBD50 "Service"
+# グッズ整理
+Ptr $EBD54 "Stocking"
+# お掃除
+Ptr $EBD58 "Cleaning"
+# 偵察
+Ptr $EBD5C "Scouting"
 # そろばん
 Ptr $EBDD4 "Abacus"
 # 電卓
 Ptr $EBDD8 "Calculator"
-# レジ
-Ptr $EBDDC "Register"
 # 素手
 Ptr $EBDE4 $EBDF4 "Empty hand"
 # ローラーブレード
@@ -1360,11 +1389,11 @@ Ptr $EBE0C "Super Vacuum"
 # ビームでおそうじ
 Ptr $EBE4C "Beam-Cleaning"
 # 人気あつめ
-Ptr $EBE50 "!! 656"
+Ptr $EBE50 "Popularity Boost"
 # 安値仕入れ
-Ptr $EBE54 "!! 657"
+Ptr $EBE54 "Cheap Stock"
 # なし
-Ptr $EBE58 "!! 658"
+Ptr $EBE58 "None"
 # 人物　
 Ptr $EC2FC "People"
 # 食べ物
