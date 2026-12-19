@@ -1,0 +1,8 @@
+[
+  {"name": "6AC368",
+   "ops": [
+     {"op": "inpaint", "rect": [0, 24, 63, 42], "keep": [0, 3, 8]},
+     {"op": "text", "text": "Album", "font": "k12", "cx": 32, "y": 26, "bold": 1, "spacing": 1,
+      "fg": 9, "outline": 15, "shadow": 14}
+   ]}
+]
