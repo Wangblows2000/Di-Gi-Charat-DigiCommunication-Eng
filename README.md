@@ -15,6 +15,9 @@ English translation of the Game Boy Advance game *Di Gi Charat: DigiCommunicatio
 
 Patch file: `release/Di_Gi_Charat_DigiCommunication_English.xdelta` (xdelta3 / VCDIFF).
 
+- Patch SHA-256: `5ee6c376c5dff78e488c4023c662be54aae9e12498067e9a2ab3387e87de26cc`
+- Patched ROM SHA-256: `3f6630d5294079b062caefd7b9179b820489bf0debbee2e22fd0bde2072004ed`
+
 ```bash
 xdelta3 -d -s original_japanese.gba Di_Gi_Charat_DigiCommunication_English.xdelta Di_Gi_Charat_DigiCommunication_English.gba
 ```
