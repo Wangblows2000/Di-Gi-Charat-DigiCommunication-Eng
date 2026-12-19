@@ -118,9 +118,10 @@ $(HACKS_OUT): $(HACKS)
 $(addprefix new-data/,DSC MBM MFM MRM):
 	mkdir -p $@
 
-t.gba: bin/build$(DOTEXE) $(HACKS_OUT) $(addprefix new-data/,DSC MBM MFM MRM text.txt) $(wildcard new-data/DSC/*.txt) $(wildcard new-data/MBM/*.png)
+t.gba: bin/build$(DOTEXE) $(HACKS_OUT) $(addprefix new-data/,DSC MBM MFM MRM text.txt) $(wildcard new-data/DSC/*.txt) $(wildcard new-data/MBM/*.png) tools/rawinject.py $(wildcard gfx/raw/*)
 	python3 tools/enc.py new-data/DSC new-data/text.txt build/DSC build/text.txt
 	$< $(HACKS_OUT) build/DSC $(addprefix new-data/,MBM MFM MRM) build/text.txt $@ | tee build/build.log
+	python3 tools/rawinject.py $@
 	@! grep -iE "error|fail|warning" build/build.log | grep -v "with no errors"
 
 

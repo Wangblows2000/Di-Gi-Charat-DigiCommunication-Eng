@@ -1,0 +1,59 @@
+# offset	ntiles	cols	note   (ntiles=map: cols=WxH, file OFF.map; ntiles=hex: file OFF.hex, cols=bytes)
+1D3414	69	16	Make Change HUD panel: Target/Current/Time/Chances, yen, sec (tiles)
+1D3E28	map	30x20	Make Change HUD panel: Target/Current/Time/Chances, yen, sec (BrcS map)
+1D7E14	139	16	Make Change result: Rating/Time/Chances/Coins/Optimal/Total + panel (tiles)
+1D9128	map	30x20	Make Change result: Rating/Time/Chances/Coins/Optimal/Total + panel (BrcS map)
+1D2214	13	16	Make Change: Need ... yen (tiles)
+1D2528	map	30x20	Make Change: Need ... yen (BrcS map)
+1FF014	36	16	Squeaky Clean HUD: Time Left / Dirt (tiles)
+1FF628	map	30x20	Squeaky Clean HUD: Time Left / Dirt (BrcS map)
+208D14	34	16	Tidy Up HUD: Time Left / Left (tiles)
+209328	map	30x20	Tidy Up HUD: Time Left / Left (BrcS map)
+1FAC14	61	16	Welcome HUD: Time Left / Goal / Score (tiles)
+1FB528	map	30x20	Welcome HUD: Time Left / Goal / Score (BrcS map)
+1F1914	30	16	Bean Throw HUD: Score / Time (tiles)
+1F1E28	map	30x20	Bean Throw HUD: Score / Time (BrcS map)
+1DDE14	35	16	Save Gema HUD: Chances / Time (tiles)
+1DE428	map	30x20	Save Gema HUD: Chances / Time (BrcS map)
+1D44B4	32	8	Make Change banner: Start!
+1D48B4	32	8	Make Change banner: Miss!
+1D4CB4	32	8	Make Change banner: Too Much!
+1D50B4	32	8	Make Change banner: Time Up!
+1D54B4	32	8	Make Change banner: Success!
+1D58B4	32	8	Make Change banner: Failed...
+1DEA84	32	8	minigame banner SPX 1DE914: Start!
+1DEE84	32	8	minigame banner SPX 1DE914: Success!
+1DF284	32	8	minigame banner SPX 1DE914: Failed...
+1F2484	32	8	minigame banner SPX 1F2314: Start!
+1F2884	32	8	minigame banner SPX 1F2314: Success!
+1F2C84	32	8	minigame banner SPX 1F2314: Failed...
+1FC784	32	8	minigame banner SPX 1FC614: Start!
+1FCB84	32	8	minigame banner SPX 1FC614: Success!
+1FCF84	32	8	minigame banner SPX 1FC614: Failed...
+205284	32	8	minigame banner SPX 205114: Start!
+205684	32	8	minigame banner SPX 205114: Success!
+205A84	32	8	minigame banner SPX 205114: Failed...
+275894	8	4	Work screen tab: Dejiko
+275994	8	4	Work screen tab: Dejiko (active)
+275A94	8	4	Work screen tab: Usada
+275B94	8	4	Work screen tab: Usada (active)
+275C94	8	4	Work screen tab: Puchiko
+275D94	8	4	Work screen tab: Puchiko (active)
+275E94	8	4	Work screen tab: Piyoko
+275F94	8	4	Work screen tab: Piyoko (active)
+276094	8	4	Work screen tab: Rik
+276194	8	4	Work screen tab: Rik (active)
+276294	8	4	Work screen tab: Ky
+276394	8	4	Work screen tab: Ky (active)
+276494	8	4	Work screen tab: Coo
+276594	8	4	Work screen tab: Coo (active)
+160820	hex	96	shop HUD date font: weekday Mo (code 21)
+160882	hex	96	shop HUD date font: weekday Tu (code 22)
+1608E4	hex	96	shop HUD date font: weekday We (code 23)
+160946	hex	96	shop HUD date font: weekday Th (code 24)
+1609A8	hex	96	shop HUD date font: weekday Fr (code 25)
+160A0A	hex	96	shop HUD date font: weekday Sa (code 26)
+160A6C	hex	96	shop HUD date font: weekday Su (code 27)
+160B92	hex	96	shop HUD date font: "/" (code 30, was unused "0")
+0E6984	hex	128	shop HUD date layout template: month / day (weekday)
+160588	hex	40	HUD money font (g8x10) glyph 円 -> yen sign
