@@ -1,0 +1,1650 @@
+[
+ {
+  "name": "642778",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Sevens",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 32,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      32
+     ],
+     [
+      6,
+      39
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Choose card",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Confirm",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Play same-suit cards out from the 7s, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 3,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Build each suit outward from the 7. First to",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "play all their cards wins, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "No move? You may pass up to 3 times, gema.",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Run out of passes and you lose, gema...",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "6459A8",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Daifugo",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 32,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      32
+     ],
+     [
+      6,
+      42
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Choose card",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Confirm",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Play cards stronger than the last, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 3,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "First to play all their cards wins, and the",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 24,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "last one holding cards loses, gema...",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 24,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Strength order: 2\u2192K\u2192Q\u2192J\u219210\u21929\u2192...\u21923, gema.",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 24,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "No stronger card? You pass, gema.",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 24,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "648AAC",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Save Gema, Nyo!",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 31,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      31
+     ],
+     [
+      6,
+      40
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: \u2190\u2192 Move",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Jump",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Catch the monkey before time's up, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 2,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Hold \u2191 for 2 seconds to dash, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Time your dash and catch the monkey, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "If you hit a rock or tree the monkey will",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "escape, so dodge them well, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "64B798",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Cherry Blossom Catch, Nyu",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 26,
+    "outline": 59,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      26
+     ],
+     [
+      6,
+      41
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: \u2190\u2192 Move",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 10,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Jump",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 10,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Catch the falling petals before time's up,",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 2,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 80,
+    "fg": 2,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "If you touch a caterpillar or such, it's a",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 21,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "miss, so dodge them well, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 21,
+    "outline": 59,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "64DA68",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Bean Throw, Pyo!",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 28,
+    "outline": 60,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      28
+     ],
+     [
+      6,
+      41
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: \u2190\u2192 Move",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 10,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Throw bean",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 10,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Pelt the oncoming Gang grunts with beans,",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 80,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "If a Black Gema Gema Gang grunt reaches",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 21,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "you, it's game over, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 21,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Hit them with beans and drive them back,",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 21,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
+    "fg": 21,
+    "outline": 60,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "6503A4",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Poker",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 32,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      32
+     ],
+     [
+      6,
+      39
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Choose card",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Confirm",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Make a hand from your 5 cards, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 2,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Swap out unwanted cards for new ones to",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "build a hand. The strongest hand wins, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Make pairs or runs, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Ask mom or dad about the hands, gema~\u266a",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "653734",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Make Change, Nyo!",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 36,
+    "outline": 60,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      36
+     ],
+     [
+      6,
+      43
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: \u2190\u2192 Move",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 13,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "B Button: Speed up!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 13,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Hit customers with stars to collect money",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 7,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "before time's up, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 80,
+    "fg": 7,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Collect exactly the target amount, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Miss a star and it's a miss, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Too much money is no good either, gema...!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "6567A0",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Welcome, Nyo!",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 33,
+    "outline": 59,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      33
+     ],
+     [
+      6,
+      42
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Move 8-way",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 13,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "B Button: Speed up!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 13,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Lead customers to Gamers in time, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 7,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Touch a customer and they'll follow you.",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 3,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Lead them to the glowing spot, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 3,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Lead lots at once for a high score, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 3,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "But if another customer touches the line, it",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 3,
+    "outline": 59,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "breaks, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
+    "fg": 3,
+    "outline": 59,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "659FA0",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Shiritori",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 32,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      32
+     ],
+     [
+      6,
+      40
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Choose word",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Confirm word",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 8,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Let's all play shiritori, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 2,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Pick a word starting with the last letter of",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "the previous word, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "E.g. if the last word was \"Dejiko\", pick a",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "word starting with \"ko\", gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "3 mistakes allowed, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 136,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "65CD64",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Speed",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 31,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      31
+     ],
+     [
+      6,
+      40
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Choose card",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 11,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Confirm",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 11,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Two players play a card at the same time,",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 1,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "then quickly play cards that follow it, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 80,
+    "fg": 1,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Be faster than your opponent. First to play",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "all their cards wins, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Order: ...2\u21923\u21924... or ...2\u21903\u21904..., gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 23,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "65F888",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Tidy Up, Nyo!",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 32,
+    "outline": 60,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      32
+     ],
+     [
+      6,
+      39
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Move 4-way",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 8,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "B Button: Speed up!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 8,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Move the boxes in order in time, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 3,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Numbers appear on the boxes at first, so",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "push them to the goal in order, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Boxes can only be pushed, so be careful,",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "662354",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Squeaky Clean, Nyo!",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 19,
+    "outline": 58,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      19
+     ],
+     [
+      6,
+      27
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: Move 4-way",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 11,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Scrub floor",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 11,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Clean the shop's dirty spots before time's",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 3,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "up, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 80,
+    "fg": 3,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Line the mop up with a dirty spot and mash",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 36,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "the A Button to clean it, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 36,
+    "outline": 58,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Dodge the customers while you clean, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 123,
+    "fg": 36,
+    "outline": 58,
+    "outline8": true
+   }
+  ]
+ },
+ {
+  "name": "664E40",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     6,
+     2,
+     233,
+     30
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     61
+    ],
+    "index": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     64,
+     233,
+     153
+    ],
+    "index": 0
+   },
+   {
+    "op": "text",
+    "text": "Candy Collector",
+    "font": "k12",
+    "x": 10,
+    "y": 10,
+    "bold": 1,
+    "fg": 31,
+    "outline": 60,
+    "outline8": true,
+    "gradient": [
+     [
+      0,
+      31
+     ],
+     [
+      6,
+      40
+     ]
+    ]
+   },
+   {
+    "op": "text",
+    "text": "+Control Pad: \u2190\u2192 Move",
+    "font": "h6x12",
+    "x": 10,
+    "y": 38,
+    "fg": 9,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "A Button: Hold to rise",
+    "font": "h6x12",
+    "x": 10,
+    "y": 50,
+    "fg": 9,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Collect candy before time's up, gema!",
+    "font": "h6x12",
+    "x": 11,
+    "y": 67,
+    "fg": 4,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Hit a B.G.G. grunt and it's a miss, gema",
+    "font": "h6x12",
+    "x": 10,
+    "y": 84,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "Dodge and collect the target amount of",
+    "font": "h6x12",
+    "x": 10,
+    "y": 97,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   },
+   {
+    "op": "text",
+    "text": "candy, gema!",
+    "font": "h6x12",
+    "x": 10,
+    "y": 110,
+    "fg": 22,
+    "outline": 60,
+    "outline8": true
+   }
+  ]
+ }
+]

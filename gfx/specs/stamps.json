@@ -1,0 +1,563 @@
+[
+ {
+  "name": "63AC48",
+  "ops": [
+   {
+    "op": "inpaint",
+    "rect": [
+     4,
+     18,
+     59,
+     46
+    ],
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Scissors",
+    "font": "k8",
+    "cx": 32,
+    "y": 29,
+    "fg": 9,
+    "outline": 15,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "63AFF4",
+  "ops": [
+   {
+    "op": "inpaint",
+    "rect": [
+     4,
+     18,
+     59,
+     46
+    ],
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Rock",
+    "font": "k10",
+    "cx": 32,
+    "y": 28,
+    "fg": 9,
+    "outline": 15,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "63B308",
+  "ops": [
+   {
+    "op": "inpaint",
+    "rect": [
+     4,
+     18,
+     59,
+     46
+    ],
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Paper",
+    "font": "k10",
+    "cx": 32,
+    "y": 28,
+    "fg": 9,
+    "outline": 15,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "67F800",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     6,
+     7
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Bargain",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "67FAE8",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     6,
+     7
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "67FDA8",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     8,
+     3
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Dejiko Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "6800CC",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     14,
+     13
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Ky Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "6803D4",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     14,
+     13
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Coo Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "6806D8",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Puchiko Fair",
+    "font": "k8",
+    "cx": 40,
+    "y": 5,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "6809FC",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     14,
+     13
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Piyoko Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "680D18",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     14,
+     13
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Rik Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ },
+ {
+  "name": "681014",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     79,
+     12
+    ],
+    "index": 0
+   },
+   {
+    "op": "inpaint",
+    "rect": [
+     17,
+     14,
+     63,
+     27
+    ],
+    "keep": [
+     0,
+     5,
+     4
+    ]
+   },
+   {
+    "op": "text",
+    "text": "Usada Fair",
+    "font": "k10",
+    "cx": 40,
+    "y": 3,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   },
+   {
+    "op": "text",
+    "text": "On Now!",
+    "font": "k10",
+    "cx": 40,
+    "y": 16,
+    "fg": 10,
+    "outline": 9,
+    "outline8": true,
+    "spacing": 0
+   }
+  ]
+ }
+]
