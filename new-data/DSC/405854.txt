@@ -83,7 +83,7 @@ ShowTextBox "... Do you want\nto come too,\nManager?"
 WaitTextBox
 # 行こうかな
 # 行かない
-ShowSelMenu09 2 "!Let's go\nSorry, no"
+ShowSelMenu09 2 "Let's go\nSorry, no"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 5 2 36

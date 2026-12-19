@@ -30,7 +30,7 @@ ShowTextBox "... Come on,\nnobody's gonna\nfall for a\nprank like that,\nnyo...!
 WaitTextBox
 # 本当だって！
 # ばれたか…
-ShowSelMenu09 2 "!It's true!\nJust kidding."
+ShowSelMenu09 2 "It's true!\nJust kidding."
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 1 0 8

@@ -92,7 +92,7 @@ WaitTextBox
 # を生かして、今後
 # はもっとがんばっ
 # てほしいゲマ！
-ShowTextBox "If you're stuck, give it a try, gema!\nDo your best from now on, gema!"
+ShowTextBox "If you're stuck,\ngive it a try,\ngema!\nDo your best\nfrom now on,\ngema!"
 WaitTextBox
 DoorCloseTransition
 EndScript

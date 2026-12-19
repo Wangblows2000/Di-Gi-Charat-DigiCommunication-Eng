@@ -77,7 +77,7 @@ ShowTextBox "Help us out,\nManager! I wanna\nhave some fun,\nnyo!"
 WaitTextBox
 # いいよ
 # ダメ！
-ShowSelMenu09 2 "!Fine\nNo way!"
+ShowSelMenu09 2 "Fine\nNo way!"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 1 0 10

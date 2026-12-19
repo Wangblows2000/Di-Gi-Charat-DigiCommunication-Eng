@@ -74,7 +74,7 @@ Fade 0 30
 ShowChara 4 1 28
 # 『Ｐ・Ｋ・Ｏ』の
 # ３人、つまり…
-ShowTextBox "\"P・K・O\", or rather..."
+ShowTextBox "\"P.K.O\", or rather..."
 Wait 60
 # 『リク＝ハイゼン
 # ベルク』、
@@ -321,7 +321,7 @@ ShowChara 4 1 28
 # ブラックゲーマー
 # ズへようこそだぴ
 # ょ
-ShowTextBox "Pyo pyo pyo...\nWelcome to the Black Gema Gema Gang's ranks, pyo!"
+ShowTextBox "Pyo pyo pyo...\nWelcome to the\nBlack Gema Gema\nGang's ranks,\npyo!"
 WaitTextBox
 ShowChara 5 4 35
 # ピョコラ様と名刺

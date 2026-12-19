@@ -478,7 +478,7 @@ ShowTextBox "Let's look at\nthe prize, nyu."
 WaitTextBox
 ShowChara 2 2 23
 # 待ってました！
-ShowTextBox "Oooh, I've been\nwaiting for this!"
+ShowTextBox "Oooh, I've been\nwaiting for\nthis!"
 WaitTextBox
 ShowChara 1 1 9
 # ハワイっ、ハワイ
@@ -548,6 +548,6 @@ ShowChara 2 2 27
 # ワイのビーチだと
 # 思ったのに、羽合
 # 温泉だなんてー！
-ShowTextBox "I thought we'd\nbe going to the\nbeach!! Where the\nheck is Hawai,\nanyway!?"
+ShowTextBox "I thought we'd\nbe going to the\nbeach!! Where\nthe heck is\nHawai, anyway!?"
 WaitTextBox
 EndScript

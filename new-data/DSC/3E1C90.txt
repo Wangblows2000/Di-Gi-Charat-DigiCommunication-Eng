@@ -155,7 +155,7 @@ ShowChara 1 0 8
 # でじこちゃんがと
 # てもとても好きで
 # す』
-ShowTextBox "\"Hello. I'm the\nworld's #1 Dejiko\nfan. I love her\nso, so much.\""
+ShowTextBox "\"Hello. I'm the\nworld's #1\nDejiko fan. I\nlove her so, so\nmuch.\""
 WaitTextBox
 ShowChara 1 0 9
 # $2さん、ありがとにょ！

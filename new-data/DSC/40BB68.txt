@@ -44,7 +44,7 @@ ShowTextBox "Swap it, or delete it, nyu?"
 WaitTextBox
 # 入れかえ
 # 消す
-ShowSelMenu09 2 "!Swap\nDelete"
+ShowSelMenu09 2 "Swap\nDelete"
 EndScript
 
 
@@ -55,7 +55,7 @@ ShowTextBox "Really delete it, nyu?"
 WaitTextBox
 # やっぱり消さない
 # 消す！
-ShowSelMenu09 2 "!Never mind\nDelete it!"
+ShowSelMenu09 2 "Never mind\nDelete it!"
 JumpOnSelection 2 0 1 0
 Label 0
 # やっぱりのこしておくにゅ

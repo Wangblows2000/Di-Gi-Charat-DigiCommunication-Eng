@@ -249,7 +249,7 @@ ShowTextBox "Manager, should\nwe do something\nfor the autumn\nfestival?"
 WaitTextBox
 # 中秋節をやる
 # やらない
-ShowSelMenu09 2 "!Let's do it!\nLet's not"
+ShowSelMenu09 2 "Let's do it!\nLet's not"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 2 1 23

@@ -12,7 +12,7 @@ ShowChara 5 0 36
 # 最近は\x02$0関連のグッズ\x1aが流行っているそうだ
 # たくさん仕入れて
 # 大儲けするぞ！
-ShowTextBox "It sounds like\x02 items related to $0\x1a are popular right now.\nIf we stock many of those, we can make a lot of money!"
+ShowTextBox "It sounds like\x02\nitems related to\n$0\x1a are\npopular right\nnow.\nIf we stock many\nof those, we can\nmake a lot of\nmoney!"
 WaitTextBox
 HideChara
 EndScript
@@ -28,7 +28,7 @@ ShowChara 5 0 36
 # 最近は\x02$0\x1aが流行っているそうだ
 # たくさん仕入れて
 # 大儲けするぞ！
-ShowTextBox "It sounds like\x02$0\x1a are popular right now.\nIf we stock many of those, we can make a lot of money!"
+ShowTextBox "It sounds\nlike\x02$0\x1a are\npopular right\nnow.\nIf we stock many\nof those, we can\nmake a lot of\nmoney!"
 WaitTextBox
 HideChara
 EndScript
@@ -44,7 +44,7 @@ ShowChara 5 0 36
 # 最近は\x02$0\x1aが大変流行っているそうだ
 # たくさん仕入れて
 # 大儲けするぞ！
-ShowTextBox "It sounds like\x02$0\x1a are unbelievably popular right now.\nIf we stock many of those, we can make a lot of money!"
+ShowTextBox "It sounds\nlike\x02$0\x1a are\nunbelievably\npopular right\nnow.\nIf we stock many\nof those, we can\nmake a lot of\nmoney!"
 WaitTextBox
 HideChara
 EndScript

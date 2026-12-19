@@ -126,7 +126,7 @@ WaitTextBox
 # ・接客
 # ・グッズ
 # ・掃除
-ShowTextBox "・Checkout\n・Service\n・Stocker\n・Cleaner"
+ShowTextBox "- Checkout\n- Service\n- Stocker\n- Cleaner"
 WaitTextBox
 ShowChara 1 0 10
 # この４つのお仕事
@@ -447,12 +447,12 @@ ShowTextBox "Goodbye, for\nnow..."
 Wait 120
 # 　　　今のアタシから
 # 　　　未来のアタシへ
-ShowTextBox "   From today's me\n   To my future self"
+ShowTextBox "From today's me\nTo my future\nself"
 Wait 120
 # ラ・ビ・アン・ローズ
 # 　　　　　　　　こと
 # 　　　　うさだヒカル
-ShowTextBox "       -Rabi~En~Rose\n        Usada Hikaru"
+ShowTextBox "-Rabi~en~Rose\nUsada Hikaru"
 Wait 180
 Fade 1 30
 SetBG 60
@@ -470,7 +470,7 @@ ShowTextBox "Heheh... reading\nit over, this is\nkind of\nembarrassing..."
 WaitTextBox
 # 他の人には見せられな
 # いわね…
-ShowTextBox "I can't show this\nto anyone else..."
+ShowTextBox "I can't show\nthis to anyone\nelse..."
 WaitTextBox
 # さーて、お仕事に戻ら
 # なくちゃ。今日も一日

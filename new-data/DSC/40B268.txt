@@ -43,7 +43,7 @@ EndScript
 Subscript 5
 # 通信終了にゅ
 # Ａボタンを押して登録するにゅ
-ShowTextBox "Communications complete, nyu.\nPress A to finish the registration, nyu."
+ShowTextBox "Communications\ncomplete, nyu.\nPress A to\nfinish the\nregistration,\nnyu."
 EndScript
 
 
@@ -57,7 +57,7 @@ ShowTextBox "Do you want to go straight to Manager $0's business card, nyu?"
 WaitTextBox
 # すぐ見る
 # あとで
-ShowSelMenu09 2 "!Go now\nLater"
+ShowSelMenu09 2 "Go now\nLater"
 EndScript
 
 

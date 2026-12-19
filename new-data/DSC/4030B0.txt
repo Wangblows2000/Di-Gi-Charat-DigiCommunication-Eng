@@ -139,7 +139,7 @@ ShowTextBox "Please, geba!!\nGive us the\nmoney for the\nboss's birthday\npresen
 WaitTextBox
 # ＯＫする
 # ことわる
-ShowSelMenu09 2 "!OK!\nI refuse."
+ShowSelMenu09 2 "OK!\nI refuse."
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 5 1 36
@@ -359,7 +359,7 @@ ShowChara 4 1 31
 # つらときたら、不
 # 人情ぴょっ！見損
 # なったぴょっ！
-ShowTextBox "On the other\nhand, those louts\nbetter hope they\nkeep out of my\nsight! They're\nheartless, pyo!"
+ShowTextBox "On the other\nhand, those\nlouts better\nhope they keep\nout of my sight!\nThey're\nheartless, pyo!"
 WaitTextBox
 ShowChara 4 0 28
 # ぴょっ？…それは
@@ -394,7 +394,7 @@ WaitTextBox
 ShowChara 5 1 57
 # こっ、心の準備が
 # まだ…
-ShowTextBox "I'm not ready...\nMy heart cannot\nbear the shame..!"
+ShowTextBox "I'm not ready...\nMy heart cannot\nbear the\nshame..!"
 WaitTextBox
 ShowChara 6 1 44
 # ピョコラ様がいら

@@ -184,7 +184,7 @@ ShowTextBox "What do you think, Manager!?"
 WaitTextBox
 # いいんじゃない
 # このお店を守ろう
-ShowSelMenu09 2 "!That's fine!\nI'll protect this store!"
+ShowSelMenu09 2 "That's fine!\nI'll protect this store!"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 4 2 29
@@ -301,7 +301,7 @@ ShowChara 4 0 34
 # さんにも、協力し
 # てほしいぴょ！
 # よろしくぴょ！
-ShowTextBox "I want you to help too, Manager!\nWe're depending on you, pyo!"
+ShowTextBox "I want you to\nhelp too,\nManager!\nWe're depending\non you, pyo!"
 WaitTextBox
 Fade 1 30
 EndScript
@@ -336,7 +336,7 @@ ShowChara 4 0 31
 # それでいいぴょ？
 # ちょっといい加減
 # すぎるぴょーっ！
-ShowTextBox "That's your attitude?\nTake this seriously, pyo!"
+ShowTextBox "That's your\nattitude?\nTake this\nseriously, pyo!"
 WaitTextBox
 ShowChara 1 1 11
 # まったくもって、

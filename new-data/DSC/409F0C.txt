@@ -37,7 +37,7 @@ Subscript 4
 ShowChara 4 0 30
 # お金が足りないぴょ
 # 貧乏は悲しいぴょ…
-ShowTextBox "We don't have enough money, pyo...\nPoverty is cruel, pyo."
+ShowTextBox "We don't have\nenough money,\npyo...\nPoverty is\ncruel, pyo."
 EndScript
 
 
@@ -54,7 +54,7 @@ EndScript
 Subscript 6
 ShowChara 4 0 28
 # いくつ買うぴょ？
-ShowTextBox "How many do you\nwant to buy, pyo?"
+ShowTextBox "How many do you\nwant to buy,\npyo?"
 EndScript
 
 
@@ -63,7 +63,7 @@ Subscript 7
 ShowChara 4 0 28
 # $0個買うのに、
 # $1円かかるぴょ
-ShowTextBox "It costs $1 yen\nto buy $0, pyo."
+ShowTextBox "It costs $1\nyen to buy\n$0, pyo."
 EndScript
 
 
@@ -96,5 +96,5 @@ EndScript
 Subscript 11
 ShowChara 4 0 28
 # $3の$1が$2上手になるぴょ
-ShowTextBox "$3's $1 will\nbecome $2 better, pyo."
+ShowTextBox "$3's $1\nwill become\n$2 better,\npyo."
 EndScript

@@ -60,7 +60,7 @@ WaitTextBox
 # ・\x04グッズを仕入れる\x1a
 # ・\x04みんなを働かせる\x1a
 # の２つゲマ
-ShowTextBox "・\x04Put up new stock\x1a\n\n・\x04Put everyone to work\x1a"
+ShowTextBox "- \x04Put up new\nstock\x1a\n\n- \x04Put everyone\nto work\x1a"
 WaitTextBox
 # 売れるグッズを仕入れ
 # て、お客さんにたくさ

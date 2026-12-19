@@ -6,7 +6,7 @@ DSCBase $409298
 Subscript 0
 ShowChara 2 4 23
 # $2さん、ステキよね
-ShowTextBox "!!! 409298 0"
+ShowTextBox "$2 is wonderful, isn't that so?"
 Wait 60
 EndScript
 
@@ -15,7 +15,7 @@ EndScript
 Subscript 1
 ShowChara 2 4 56
 # $2っておいしくって、食べ過ぎが恐いわよね
-ShowTextBox "!!! 409298 1"
+ShowTextBox "$2 is so tasty, I'm scared of eating too much."
 Wait 60
 EndScript
 
@@ -24,7 +24,7 @@ EndScript
 Subscript 2
 ShowChara 2 4 23
 # $2って、本当はすごく安いのよね
-ShowTextBox "!!! 409298 2"
+ShowTextBox "$2 is actually really cheap, isn't it?"
 Wait 60
 EndScript
 
@@ -34,7 +34,7 @@ Subscript 3
 ShowChara 2 4 23
 # $2ってかわいいわね
 # そう思わない？
-ShowTextBox "!!! 409298 3"
+ShowTextBox "$2 is cute, isn't it?\nDon't you think so?"
 Wait 60
 EndScript
 
@@ -43,7 +43,7 @@ EndScript
 Subscript 4
 ShowChara 2 4 23
 # お部屋に$2の鉢植があると、ぐっと雰囲気がよくなるのよね
-ShowTextBox "!!! 409298 4"
+ShowTextBox "A potted $2 in your room really improves the atmosphere."
 Wait 60
 EndScript
 
@@ -52,7 +52,7 @@ EndScript
 Subscript 5
 ShowChara 2 4 25
 # $2…なつかしい名前ね…
-ShowTextBox "!!! 409298 5"
+ShowTextBox "$2... That's a name I remember fondly..."
 Wait 60
 EndScript
 
@@ -61,7 +61,7 @@ EndScript
 Subscript 6
 ShowChara 2 4 23
 # うちのお店も$2に新しいお店を出すの、どうかしら？
-ShowTextBox "!!! 409298 6"
+ShowTextBox "How about opening a new shop in $2, too?"
 Wait 60
 EndScript
 
@@ -71,7 +71,7 @@ Subscript 7
 ShowChara 2 4 23
 # $2のコツは愛情よ
 # ていねいにね
-ShowTextBox "!!! 409298 7"
+ShowTextBox "The secret to $2 is love.\nBe careful and thorough."
 Wait 60
 EndScript
 
@@ -80,7 +80,7 @@ EndScript
 Subscript 8
 ShowChara 2 4 23
 # アタシもいつか『$2』に出られるよう、がんばろうっと♪
-ShowTextBox "!!! 409298 8"
+ShowTextBox "I'll do my best so I can appear on \"$2\" someday, too!"
 Wait 60
 EndScript
 
@@ -89,7 +89,7 @@ EndScript
 Subscript 9
 ShowChara 2 4 23
 # 今月は『$2』のコミックスがよく売れたわね
-ShowTextBox "!!! 409298 9"
+ShowTextBox "The \"$2\" comics sold well this month."
 Wait 60
 EndScript
 
@@ -98,7 +98,7 @@ EndScript
 Subscript 10
 ShowChara 2 4 56
 # いつか$2の助手席に乗せてくれるステキな人、現れないかなぁ
-ShowTextBox "!!! 409298 10"
+ShowTextBox "I wonder if a wonderful person who'll let me ride in the passenger seat of a $2 will show up someday."
 Wait 60
 EndScript
 
@@ -107,7 +107,7 @@ EndScript
 Subscript 11
 ShowChara 2 4 23
 # 休みの日に公園で$2してる人、よくいるわよね
-ShowTextBox "!!! 409298 11"
+ShowTextBox "You often see people doing $2 at the park on their days off."
 Wait 60
 EndScript
 
@@ -116,7 +116,7 @@ EndScript
 Subscript 12
 ShowChara 2 4 23
 # 今度$2さんをお店に呼んで、講演会を開いてみたらどうかしら？
-ShowTextBox "!!! 409298 12"
+ShowTextBox "Why don't we invite $2 to the shop and hold a lecture?"
 Wait 60
 EndScript
 
@@ -125,7 +125,7 @@ EndScript
 Subscript 13
 ShowChara 2 4 23
 # あとでみんなで$2を食べながら、お茶にしましょう
-ShowTextBox "!!! 409298 13"
+ShowTextBox "Let's have tea later and eat $2 together."
 Wait 60
 EndScript
 
@@ -134,7 +134,7 @@ EndScript
 Subscript 14
 ShowChara 2 4 23
 # 夏の暑い日、運動した後のコップ一杯の$2、たまらないわね
-ShowTextBox "!!! 409298 14"
+ShowTextBox "On a hot summer day, a glass of $2 after exercise is irresistible."
 Wait 60
 EndScript
 
@@ -143,7 +143,7 @@ EndScript
 Subscript 15
 ShowChara 2 4 22
 # お店に$2のぬいぐるみとか置いたら売れないかしら？
-ShowTextBox "!!! 409298 15"
+ShowTextBox "Wouldn't $2 plush toys sell if we put them in the shop?"
 Wait 60
 EndScript
 
@@ -152,7 +152,7 @@ EndScript
 Subscript 16
 ShowChara 2 4 56
 # 今度、$2エキスを配合したクリームが新発売されるんですって
-ShowTextBox "!!! 409298 16"
+ShowTextBox "I hear a cream containing $2 extract is going on sale soon."
 Wait 60
 EndScript
 
@@ -161,7 +161,7 @@ EndScript
 Subscript 17
 ShowChara 2 4 23
 # $2には$2の良さがあるのよね
-ShowTextBox "!!! 409298 17"
+ShowTextBox "$2 has its own good points."
 Wait 60
 EndScript
 
@@ -170,7 +170,7 @@ EndScript
 Subscript 18
 ShowChara 2 4 23
 # $2なら昨日遊びに行ってきたばっかりよ
-ShowTextBox "!!! 409298 18"
+ShowTextBox "I just went to $2 yesterday."
 Wait 60
 EndScript
 
@@ -179,7 +179,7 @@ EndScript
 Subscript 19
 ShowChara 2 4 25
 # ここのところ$2で忙しくって肩がこっちゃう
-ShowTextBox "!!! 409298 19"
+ShowTextBox "I've been so busy with $2 lately that my shoulders are stiff."
 Wait 60
 EndScript
 
@@ -188,7 +188,7 @@ EndScript
 Subscript 20
 ShowChara 2 4 23
 # 昨日の『$2』、楽しかったわね
-ShowTextBox "!!! 409298 20"
+ShowTextBox "Yesterday's \"$2\" was fun, wasn't it?"
 Wait 60
 EndScript
 
@@ -198,7 +198,7 @@ Subscript 21
 ShowChara 2 4 56
 # 次の号の『$2』楽しみね
 # はやく読みたくない？
-ShowTextBox "!!! 409298 21"
+ShowTextBox "I'm looking forward to the next issue of \"$2\".\nDon't you want to read it soon?"
 Wait 60
 EndScript
 
@@ -208,7 +208,7 @@ Subscript 22
 ShowChara 2 4 23
 # 来週、人力$2の大会があるんですって
 # みんなで見に行きましょうか？
-ShowTextBox "!!! 409298 22"
+ShowTextBox "I hear there's a human-powered $2 contest next week.\nShall we all go watch?"
 Wait 60
 EndScript
 
@@ -217,10 +217,10 @@ EndScript
 Subscript 23
 ShowChara 2 4 23
 # うちの近所に$2のすごい得意なおじいさんが住んでるのよ
-ShowTextBox "!!! 409298 23"
+ShowTextBox "An old man who's really good at $2 lives near my house."
 Wait 60
 # 若いわよね
-ShowTextBox "!!! 409298 24"
+ShowTextBox "He's young at heart, isn't he?"
 Wait 60
 EndScript
 
@@ -230,7 +230,7 @@ Subscript 24
 ShowChara 2 4 23
 # $2さん、最近有名になっちゃったわね
 # 昔からのファンとしてはちょっと複雑な気分…
-ShowTextBox "!!! 409298 25"
+ShowTextBox "$2 has become famous lately, hasn't that happened?\nAs a longtime fan, I feel a bit mixed about it..."
 Wait 60
 EndScript
 
@@ -239,7 +239,7 @@ EndScript
 Subscript 25
 ShowChara 2 4 24
 # …お店に一週間置きっぱなしだった$2、あなたの仕業じゃないでしょうね！？
-ShowTextBox "!!! 409298 26"
+ShowTextBox "...The $2 that's been left in the shop for a week, that wasn't your doing, was it?!"
 Wait 60
 EndScript
 
@@ -248,7 +248,7 @@ EndScript
 Subscript 26
 ShowChara 2 4 23
 # そういえば$2まだ冷蔵庫に入ってたわね
-ShowTextBox "!!! 409298 27"
+ShowTextBox "Come to think of it, the $2 is still in the fridge."
 Wait 60
 EndScript
 
@@ -258,7 +258,7 @@ Subscript 27
 ShowChara 2 4 23
 # 『$2の里』って言うテーマパークがあるんですって
 # 一度行ってみたいわね
-ShowTextBox "!!! 409298 28"
+ShowTextBox "I hear there's a theme park called \"$2 Village\".\nI'd like to go once."
 Wait 60
 EndScript
 
@@ -267,7 +267,7 @@ EndScript
 Subscript 28
 ShowChara 2 4 22
 # $2の花言葉ってなんだったかしら？
-ShowTextBox "!!! 409298 29"
+ShowTextBox "What was the flower language of $2 again?"
 Wait 60
 EndScript
 
@@ -276,7 +276,7 @@ EndScript
 Subscript 29
 ShowChara 2 4 23
 # $2に東京タワーより高い電波塔が建つって噂、本当かしら？
-ShowTextBox "!!! 409298 30"
+ShowTextBox "I wonder if the rumor is true that a radio tower taller than Tokyo Tower will be built in $2?"
 Wait 60
 EndScript
 
@@ -285,7 +285,7 @@ EndScript
 Subscript 30
 ShowChara 2 4 23
 # $2は美味しい御飯屋さんがたくさんあっていいわよね
-ShowTextBox "!!! 409298 31"
+ShowTextBox "$2 has so many good places to eat, doesn't it?"
 Wait 60
 EndScript
 
@@ -294,7 +294,7 @@ EndScript
 Subscript 31
 ShowChara 2 4 23
 # さ、しりとりが終わったら、びしばし$2するわよ
-ShowTextBox "!!! 409298 32"
+ShowTextBox "Okay, once the word chain is over, we're going to $2 hard!"
 Wait 60
 EndScript
 
@@ -304,10 +304,10 @@ Subscript 32
 ShowChara 2 4 56
 # 『$2』って実は40年前に白黒で放映されてるのよ
 # 今のはリメイクなの
-ShowTextBox "!!! 409298 33"
+ShowTextBox "\"$2\" actually aired in black and white 40 years ago.\nThe current one is a remake."
 Wait 60
 # 知ってた？
-ShowTextBox "!!! 409298 34"
+ShowTextBox "Did you know?"
 Wait 60
 EndScript
 
@@ -316,7 +316,7 @@ EndScript
 Subscript 33
 ShowChara 2 4 25
 # 『$2』の新刊、自分の分とっておくの忘れちゃった…
-ShowTextBox "!!! 409298 35"
+ShowTextBox "I forgot to set aside my own copy of the new volume of \"$2\"..."
 Wait 60
 EndScript
 
@@ -325,7 +325,7 @@ EndScript
 Subscript 34
 ShowChara 2 4 23
 # 小さい頃、デパートの屋上で$2に乗ったりしたわねー
-ShowTextBox "!!! 409298 36"
+ShowTextBox "When I was little, I used to ride a $2 on a department store roof."
 Wait 60
 EndScript
 
@@ -334,6 +334,6 @@ EndScript
 Subscript 35
 ShowChara 2 4 23
 # 駅前で$2をしているパフォーマーの人、たまに見かけるわね
-ShowTextBox "!!! 409298 37"
+ShowTextBox "You sometimes see performers doing $2 in front of the station."
 Wait 60
 EndScript

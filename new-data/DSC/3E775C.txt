@@ -456,7 +456,7 @@ ShowTextBox "Even you don't know that show, nyo~"
 WaitTextBox
 # しょせん$1は三流芸人だにょ～
 # ほっとくにょ～…
-ShowTextBox "After all, $1 is just a third-rate performer, nyo~\nI'll ignore them, nyo~"
+ShowTextBox "After all,\n$1 is just a\nthird-rate\nperformer, nyo~\nI'll ignore\nthem, nyo~"
 WaitTextBox
 EndScript
 
@@ -467,7 +467,7 @@ ShowChara 1 4 8
 # $1が愛読してるマンガがあったにょ
 # なんてタイトルだ
 # ったかにょ？
-ShowTextBox "There was a manga that $1 loves reading, nyo.\nWhat was its title?"
+ShowTextBox "There was a\nmanga that\n$1 loves\nreading, nyo.\nWhat was its\ntitle?"
 WaitTextBox
 # マンガ
 ShowTextPrompt 9 "Manga"
@@ -510,7 +510,7 @@ Label 24
 ShowChara 1 0 15
 # $9が流行ってるのかにょ！？
 # グレイトにょ！！
-ShowTextBox "$9 is popular, nyo?!\nThat's great, nyo!!"
+ShowTextBox "$9 is\npopular, nyo?!\nThat's great,\nnyo!!"
 WaitTextBox
 ShowChara 1 0 10
 # でじこもブームに乗り遅れないよう$9するにょ！
@@ -561,7 +561,7 @@ WaitTextBox
 ShowChara 1 0 9
 # おなかから、$9の花が咲いたら、たいへんだにょ！
 # 店長しゃんも気をつけるにょ！
-ShowTextBox "If $9 flowers bloom in your stomach, that'd be really bad, nyo!\nYou be careful too, Manager, nyo!"
+ShowTextBox "If $9\nflowers bloom in\nyour stomach,\nthat'd be really\nbad, nyo!\nYou be careful\ntoo, Manager,\nnyo!"
 WaitTextBox
 EndScript
 Label 27

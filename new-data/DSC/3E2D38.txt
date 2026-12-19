@@ -74,7 +74,7 @@ EndScript
 Subscript 6
 ShowChara 3 4 17
 # $1といえば、$2で大安売りしてたにゅ
-ShowTextBox "They were selling\n$1 for\na big discount in\n$2,\nnyu."
+ShowTextBox "They were\nselling $1\nfor a big\ndiscount in\n$2, nyu."
 WaitTextBox
 # 思わずたくさん買ってしまったにゅ
 ShowTextBox "I bought way\ntoo much without\nthinking, nyu..."
@@ -142,7 +142,7 @@ EndScript
 Subscript 11
 ShowChara 3 4 17
 # 『$1』のグッズは、今大人気にゅ
-ShowTextBox "$1\nmerchandise is\nvery popular right\nnow, nyu."
+ShowTextBox "$1\nmerchandise is\nvery popular\nright now, nyu."
 WaitTextBox
 ShowChara 3 0 18
 # ほっといても売れるにゅ！

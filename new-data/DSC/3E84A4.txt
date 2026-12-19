@@ -60,7 +60,7 @@ ShowChara 6 0 46
 # なんだったかなー
 # う～～～～～ん…
 # 思い出せなーい！
-ShowTextBox "What waaas it\nWhat waaas it\nHmmmmm....\nI caaaaan't remember!"
+ShowTextBox "What waaas it\nWhat waaas it\nHmmmmm....\nI caaaaan't\nremember!"
 WaitTextBox
 EndScript
 

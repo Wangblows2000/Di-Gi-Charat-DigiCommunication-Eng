@@ -40,7 +40,7 @@ ShowChara 2 1 22
 # あるのよね…アタ
 # シは全然ダメなん
 # だけど…
-ShowTextBox "That's kind of\ntricky... I was\nnever able to get\nthe hang of it."
+ShowTextBox "That's kind of\ntricky... I was\nnever able to\nget the hang of\nit."
 WaitTextBox
 ShowChara 1 2 9
 # 金魚すくいなんて
@@ -103,7 +103,7 @@ ShowTextBox "I'll be busy\nwith the stall,\nso you should\nask the Manager\nto s
 WaitTextBox
 # 引き受ける
 # ことわる
-ShowSelMenu09 2 "!Let's go\nSorry, can't"
+ShowSelMenu09 2 "Let's go\nSorry, can't"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 3 2 18

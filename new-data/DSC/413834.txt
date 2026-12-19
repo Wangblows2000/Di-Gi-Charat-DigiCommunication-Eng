@@ -7,7 +7,7 @@ Subscript 0
 ShowChara 4 1 31
 # $0なんてもうやってられないぴょ！
 # 他の仕事をやりたいぴょ！
-ShowTextBox "I can't do $0 anymore, pyo!\nI wanna do something else, pyo!"
+ShowTextBox "I can't do\n$0 anymore,\npyo!\nI wanna do\nsomething else,\npyo!"
 WaitTextBox
 HideChara
 EndScript

@@ -9,7 +9,7 @@ ShowChara 7 0 48
 # $0、すごくがんばれたぜ！
 # 来週も俺にまかせ
 # とけって！
-ShowTextBox "I did super well at $0 this week!\nYou can leave next week to me, Manager!"
+ShowTextBox "I did super well\nat $0 this\nweek!\nYou can leave\nnext week to me,\nManager!"
 WaitTextBox
 EndScript
 
@@ -21,7 +21,7 @@ ShowChara 7 0 47
 # $0、ふつうだったかな
 # 来週も
 # がんばるぜ！
-ShowTextBox "I just did average at $0 this week.\nI'll do my best next week!"
+ShowTextBox "I just did\naverage at\n$0 this\nweek.\nI'll do my best\nnext week!"
 WaitTextBox
 EndScript
 
@@ -32,7 +32,7 @@ ShowChara 7 0 49
 # ちぇっ、今週は
 # $0、うまくできなかったな…
 # 来週こそはがんばるぜ！
-ShowTextBox "Tch, I didn't do well at $0 this week...\nI'll try harder next week!"
+ShowTextBox "Tch, I didn't do\nwell at $0\nthis week...\nI'll try harder\nnext week!"
 WaitTextBox
 EndScript
 
@@ -42,7 +42,7 @@ Subscript 3
 ShowChara 7 0 51
 # \x01$0\x1a、もう飽きてきたなあ
 # そろそろ\x03$1\x1aがやりたいな！
-ShowTextBox "I'm tired of doing \x01$0\x1a all the time.\nLet me do \x03$1\x1a instead!"
+ShowTextBox "I'm tired of\ndoing \x01$0\x1a all\nthe time.\nLet me do \x03$1\x1a\ninstead!"
 WaitTextBox
 EndScript
 
@@ -55,7 +55,7 @@ PlaySfx 18
 # やった！
 # $0のレベルアップだ！
 # これで\x03$1\x1aだぜー！
-ShowTextBox "I did it!\nI leveled up at $0!\nI'm level \x03$1\x1a now!"
+ShowTextBox "I did it!\nI leveled up at\n$0!\nI'm level \x03$1\x1a\nnow!"
 WaitTextBox
 EndScript
 
@@ -68,7 +68,7 @@ PlaySfx 18
 # やった！
 # $0のレベルアップだ！
 # これでー
-ShowTextBox "I did it!\nI leveled up at $0!\nI'm now..."
+ShowTextBox "I did it!\nI leveled up at\n$0!\nI'm now..."
 WaitTextBox
 Fade 1 30
 EndScript

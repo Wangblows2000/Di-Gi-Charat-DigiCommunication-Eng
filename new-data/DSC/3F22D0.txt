@@ -64,7 +64,7 @@ ShowTextBox "This is a yes\nor no question!\nDo you or do\nyou not have\ncavitie
 WaitTextBox
 # …ある
 # ない！
-ShowSelMenu09 2 "!... I do\nNo way!"
+ShowSelMenu09 2 "... I do\nNo way!"
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 1 0 10

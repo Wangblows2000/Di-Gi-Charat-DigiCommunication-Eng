@@ -46,7 +46,7 @@ ShowChara 2 0 25
 # それはまだお店にある
 # けど、もっと買う気な
 # の？
-ShowTextBox "We already have that in the shop, you know.\nYou still want to buy it?"
+ShowTextBox "We already have\nthat in the\nshop, you know.\nYou still want\nto buy it?"
 EndScript
 
 

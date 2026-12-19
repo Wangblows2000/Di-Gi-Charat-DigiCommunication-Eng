@@ -286,7 +286,7 @@ ShowChara 3 4 17
 # $2に連れていけにゅ
 # にゅ！
 # にゅ！！
-ShowTextBox "Take $2 with you, nyu!\nNyu!\nNyu!!"
+ShowTextBox "Take $2 with\nyou, nyu!\nNyu!\nNyu!!"
 Wait 60
 EndScript
 

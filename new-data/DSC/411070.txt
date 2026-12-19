@@ -117,7 +117,7 @@ Subscript 7
 ShowChara 3 0 18
 # 高いにゅ…
 # まけろにゅ！！
-ShowTextBox "Too expensive, nyu...\nMake it cheaper, nyu!!"
+ShowTextBox "Too expensive,\nnyu...\nMake it cheaper,\nnyu!!"
 WaitTextBox
 ShowChara 8 2 1
 # \x04今週だけ、どのグッズ

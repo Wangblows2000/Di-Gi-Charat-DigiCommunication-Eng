@@ -171,7 +171,7 @@ ShowTextBox "Can I count on\nyou, nyo?"
 WaitTextBox
 # まかせろ！
 # ちょっと無理…
-ShowSelMenu09 2 "!Leave it to me!\nIt's too much..."
+ShowSelMenu09 2 "Leave it to me!\nIt's too much..."
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 1 0 10
@@ -253,7 +253,7 @@ ShowTextBox "So, do you want\nto read the\nlyrics? Or are\nyou ready for\nthe co
 WaitTextBox
 # 歌詞カードを見る
 # 本番へ進む
-ShowSelMenu09 2 "!Read the lyrics\nConcert time!"
+ShowSelMenu09 2 "Read the lyrics\nConcert time!"
 JumpOnSelection 2 3 4 0
 Label 3
 SetUpCounter 0
@@ -264,7 +264,7 @@ ShowChara 14 2 63
 # 『ＰＡＲＴＹ☆Ｎ
 # ＩＧＨＴ』（パー
 # ティーナイト）
-ShowTextBox "『PARTY☆NIGHT』"
+ShowTextBox "\"PARTY☆NIGHT\""
 WaitUpCounter 750
 # 合唱：
 # ホールド・ミー・
@@ -472,7 +472,7 @@ WaitTextBox
 # 踊ろうよサンデー
 # ウキウキレイディ
 # キラキラボディ
-ShowSelMenu09 3 "!Go Dance Sunday\nHappy Lady\nBeautiful Body"
+ShowSelMenu09 3 "Go Dance Sunday\nHappy Lady\nBeautiful Body"
 JumpOnSelection 3 6 7 6 0
 Label 6
 ShowChara 8 0 1
@@ -666,7 +666,7 @@ ShowChara 3 1 21
 # ・ベイベー、踊ろ
 # うよサンデー」が
 # 正解にゅ
-ShowTextBox "It should be\n\"Hold me, baby\nGo Dance Sunday\",\nnyu."
+ShowTextBox "It should be\n\"Hold me, baby\nGo Dance\nSunday\", nyu."
 WaitTextBox
 ShowChara 1 1 12
 # め、めんぼくない

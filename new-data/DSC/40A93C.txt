@@ -83,7 +83,7 @@ ShowChara 3 0 17
 # お店が広くなるにゅ
 # 工事は来週の日曜日に
 # ゅ
-ShowTextBox "Add a new Slot to the shop, nyu.\nThe construction will finish next Sunday, nyu."
+ShowTextBox "Add a new Slot\nto the shop,\nnyu.\nThe construction\nwill finish next\nSunday, nyu."
 EndScript
 
 
@@ -169,7 +169,7 @@ ShowChara 3 0 17
 # 誰かのフェアをやって
 # お客さんをたくさん呼
 # ぶにゅ
-ShowTextBox "Hold a Special Fair of somebody.\nA lot of customers will come by to check it out, nyu."
+ShowTextBox "Hold a Special\nFair of\nsomebody.\nA lot of\ncustomers will\ncome by to check\nit out, nyu."
 EndScript
 
 

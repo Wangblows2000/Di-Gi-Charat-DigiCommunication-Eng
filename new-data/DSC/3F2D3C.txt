@@ -64,7 +64,7 @@ ShowTextBox "This is a yes\nor no question!\nDo you or do\nyou not have\ncavitie
 WaitTextBox
 # …ある
 # ない！
-ShowSelMenu09 2 "!... I do\nNo way!"
+ShowSelMenu09 2 "... I do\nNo way!"
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 1 0 10
@@ -157,16 +157,16 @@ SetBG 22
 Fade 2 30
 # やっと起きたにゅ…
 # よく聞くにゅ！
-ShowTextBox "You finally woke\nup, nyu...\nListen well, nyu!"
+ShowTextBox "You finally woke\nup, nyu...\nListen well,\nnyu!"
 WaitTextBox
 # ぷちこは天からつかわ
 # された、虫歯の大天使
 # にゅ
-ShowTextBox "I am the Cavity\nArchangel, Puchiko,\nnyu."
+ShowTextBox "I am the Cavity\nArchangel,\nPuchiko, nyu."
 WaitTextBox
 # 今から問答無用で虫歯
 # を治すにゅ
-ShowTextBox "I'm here to treat\nyour cavities,\nwhether you like\nit or not, nyu."
+ShowTextBox "I'm here to\ntreat your\ncavities,\nwhether you like\nit or not, nyu."
 WaitTextBox
 # さぁ、覚悟するにゅ！
 ShowTextBox "Prepare\nyourself, nyu!"

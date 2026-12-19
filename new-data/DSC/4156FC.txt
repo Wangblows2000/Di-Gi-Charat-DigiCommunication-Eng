@@ -569,22 +569,22 @@ WaitTextBox
 # \x04値段順\x1a：
 # 買うのに必要なお金の
 # 少ない順に並べるゲマ
-ShowTextBox "\x04Price\x1a:\nThis arranges the items from least expensive to most expensive, gema."
+ShowTextBox "\x04Price\x1a: This\narranges the\nitems from least\nexpensive to\nmost expensive,\ngema."
 WaitTextBox
 # \x04個数順\x1a：
 # 仕入れる個数の少ない
 # 順に並べるゲマ
-ShowTextBox "\x04Count\x1a:\nThis arranges items in terms of how many you buy at once, gema."
+ShowTextBox "\x04Count\x1a: This\narranges items\nin terms of how\nmany you buy at\nonce, gema."
 WaitTextBox
 # \x04もうけ順\x1a：
 # もうけ度の大きい順に
 # 並べるゲマ
-ShowTextBox "\x04Profit\x1a:\nThis arranges items by the percent profit if everything is sold, gema."
+ShowTextBox "\x04Profit\x1a: This\narranges items\nby the percent\nprofit if\neverything is\nsold, gema."
 WaitTextBox
 # \x04キャラ順\x1a：
 # みんなの名前順に並べ
 # るゲマ
-ShowTextBox "\x04Character\x1a:\nThis arranges the items by which character they're associated with, gema."
+ShowTextBox "\x04Character\x1a: This\narranges the\nitems by which\ncharacter\nthey're\nassociated with,\ngema."
 WaitTextBox
 # 選びやすい並べ方にし
 # てみるといいゲマー！
@@ -759,7 +759,7 @@ ShowTextBox "I'll tell you what everyone's Special Skills are, gema:"
 WaitTextBox
 # でじこ：\x01目からビーム！\x1a
 # \x04お店をキレイにするゲマ！\x1a
-ShowTextBox "Dejiko: \x01Eye Laser Beam!\x1a\n\x04Immediately cleans up the shop!\x1a"
+ShowTextBox "Dejiko: \x01Eye\nLaser Beam!\x1a\n\x04Immediately\ncleans up the\nshop!\x1a"
 WaitTextBox
 # これを使えば、１週間はおそうじ
 # する必要がないゲマ～♪
@@ -767,7 +767,7 @@ ShowTextBox "If you use this, you won't need to assign a Cleaner that week, gema
 WaitTextBox
 # うさだ：\x01人気あつめ\x1a
 # \x04グッズを売れやすくするゲマ！\x1a
-ShowTextBox "Usada: \x01Popular Collection\x1a\n\x04Items will sell more easily!\x1a"
+ShowTextBox "Usada: \x01Popular\nCollection\x1a \x04Items\nwill sell more\neasily!\x1a"
 WaitTextBox
 # これを使えば、１週間だけどんな
 # グッズも売れやすくなるゲマ～♪
@@ -775,7 +775,7 @@ ShowTextBox "If you use this, for one week items will sell more easily, gema ♪
 WaitTextBox
 # ぷちこ：\x01安値仕入れ\x1a
 # \x04グッズを５％安く仕入れるゲマ！\x1a
-ShowTextBox "Puchiko: \x01Wholesale Stock\x1a\n\x04Buying stock will be 5% cheaper!\x1a"
+ShowTextBox "Puchiko:\n\x01Wholesale Stock\x1a\n\x04Buying stock\nwill be 5%\ncheaper!\x1a"
 WaitTextBox
 # これを使えば、高いグッズも安く
 # 仕入れることができるゲマ～♪

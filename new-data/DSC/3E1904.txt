@@ -19,7 +19,7 @@ Subscript 2
 # アタシの名前は、ラ・
 # ビ・アン・ローズ♪う
 # さだって呼ばないで！
-ShowTextBox "I'm the super\ncute super-idol\nRabi~En~Rose!♪\nSo do NOT call\nme Usada!"
+ShowTextBox "I'm the super\ncute super-idol\nRabi~en~Rose!♪\nSo do NOT call\nme Usada!"
 EndScript
 
 

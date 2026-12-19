@@ -139,7 +139,7 @@ ShowChara 2 0 22
 PlaySfx 138
 # アタシは、ラ・ビ
 # ・アン・ローズ…
-ShowTextBox "My name is Rabi~En~Rose..."
+ShowTextBox "My name is Rabi~en~Rose..."
 WaitTextBox
 ShowChara 1 2 16
 # 気軽に「うさだ」
@@ -152,7 +152,7 @@ PlaySfx 145
 # 「うさだ」じゃな
 # くて「ラ・ビ・ア
 # ン・ローズ」よ！
-ShowTextBox "It is NOT Usada!! Rabi~En~Rose!!"
+ShowTextBox "It is NOT Usada!! Rabi~en~Rose!!"
 WaitTextBox
 ShowChara 8 1 1
 # まぁまぁ、おちつ
@@ -164,7 +164,7 @@ ShowChara 8 0 53
 # ーズは、ほんとは
 # 「うさだヒカル」
 # という名前ゲマ
-ShowTextBox "Rabi~En~Rose's real name is Usada Hikaru, gema."
+ShowTextBox "Rabi~en~Rose's real name is Usada Hikaru, gema."
 WaitTextBox
 ShowChara 8 0 2
 # だけど、うさだは
@@ -245,7 +245,7 @@ WaitTextBox
 # でじこ
 # うさだ
 # ぷちこ
-ShowSelMenu09 3 "!Dejiko\nUsada\nPuchiko"
+ShowSelMenu09 3 "Dejiko\nUsada\nPuchiko"
 Fade 1 30
 EndScript
 

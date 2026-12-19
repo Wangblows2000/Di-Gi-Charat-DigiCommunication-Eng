@@ -30,7 +30,7 @@ WaitTextBox
 ShowChara 8 1 1
 # では、結果発表さ
 # せてもらうゲマ！
-ShowTextBox "Now, it's time to\nannounce your\nfinal results,\ngema!"
+ShowTextBox "Now, it's time\nto announce your\nfinal results,\ngema!"
 WaitTextBox
 EndScript
 
@@ -111,7 +111,7 @@ WaitTextBox
 # ・接客
 # ・グッズ
 # ・掃除
-ShowTextBox "・Checkout\n・Service\n・Stocker\n・Cleaner"
+ShowTextBox "- Checkout\n- Service\n- Stocker\n- Cleaner"
 WaitTextBox
 ShowChara 1 0 10
 # この４つのお仕事

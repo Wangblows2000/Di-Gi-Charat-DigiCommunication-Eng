@@ -178,7 +178,7 @@ Subscript 6
 ShowChara 2 4 22
 # ふう～
 # 今日は$1が忙しくて、ノドが渇くわね
-ShowTextBox "Phew~\nToday I've been so busy with the $1 job, I'm thirsty."
+ShowTextBox "Phew~\nToday I've been\nso busy with the\n$1 job, I'm\nthirsty."
 WaitTextBox
 # なにか飲み物買って来ましょうか？
 ShowTextBox "Won't you go and buy something to drink?"
@@ -197,7 +197,7 @@ Label 13
 ShowChara 2 0 25
 # …そう
 # じゃあ、アタシも遠慮しとくわ
-ShowTextBox "...sure.\nWell then, I'll hold off too."
+ShowTextBox "...sure.\nWell then, I'll\nhold off too."
 WaitTextBox
 EndScript
 
@@ -413,7 +413,7 @@ ShowChara 2 0 55
 # …そうよね～
 # 知ってるはずない
 # わよね
-ShowTextBox "...I see~\nI shouldn't expect you to know."
+ShowTextBox "...I see~\nI shouldn't\nexpect you to\nknow."
 WaitTextBox
 # 知らない方が幸せ
 # だったのかも…

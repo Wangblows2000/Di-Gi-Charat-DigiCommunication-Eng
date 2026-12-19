@@ -93,7 +93,7 @@ ShowTextBox "Who wouldn't,\ngema..."
 WaitTextBox
 # いっしょに考える
 # 断る
-ShowSelMenu09 2 "!Let's think\nSorry, can't"
+ShowSelMenu09 2 "Let's think\nSorry, can't"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 2 1 23
@@ -279,7 +279,7 @@ WaitTextBox
 # みんな、ぷちこの誕生
 # 日を祝ってくれて、う
 # れしいにゅ
-ShowTextBox "Everyone, thank\nyou so much, nyu."
+ShowTextBox "Everyone, thank\nyou so much,\nnyu."
 WaitTextBox
 # 特に店長さん、プレゼ
 # ントをくれてありがと

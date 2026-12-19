@@ -243,7 +243,7 @@ EndScript
 Subscript 26
 ShowChara 4 4 31
 # $2の一気飲みはアブナイぴょ！
-ShowTextBox "!!! 408D38 26"
+ShowTextBox "Drinking $2 in one gulp is dangerous, pyo!"
 Wait 60
 EndScript
 
@@ -253,7 +253,7 @@ Subscript 27
 ShowChara 4 4 29
 # ぴよこ、$2好きぴょ
 # 意外だぴょ？
-ShowTextBox "!!! 408D38 27"
+ShowTextBox "Piyoko likes $2, pyo.\nSurprising, pyo?"
 Wait 60
 EndScript
 
@@ -262,7 +262,7 @@ EndScript
 Subscript 28
 ShowChara 4 4 29
 # $2茶はちょっと変わった味がするぴょ
-ShowTextBox "!!! 408D38 28"
+ShowTextBox "$2 tea has a slightly unusual taste, pyo."
 Wait 60
 EndScript
 
@@ -271,7 +271,7 @@ EndScript
 Subscript 29
 ShowChara 4 4 29
 # $2名産$2まんじゅう、おいしいぴょ
-ShowTextBox "!!! 408D38 29"
+ShowTextBox "$2's famous $2 buns are delicious, pyo."
 Wait 60
 EndScript
 
@@ -280,7 +280,7 @@ EndScript
 Subscript 30
 ShowChara 4 4 34
 # $2にいると、ついつい時間を忘れちゃうぴょ
-ShowTextBox "!!! 408D38 30"
+ShowTextBox "When I'm at $2, I lose track of time, pyo."
 Wait 60
 EndScript
 
@@ -290,7 +290,7 @@ Subscript 31
 ShowChara 4 4 30
 # あ、まだ$2やってなかったぴょ
 # しりとり終わったらやるぴょ
-ShowTextBox "!!! 408D38 31"
+ShowTextBox "Ah, I haven't done $2 yet, pyo.\nI'll do it after the word chain, pyo."
 Wait 60
 EndScript
 
@@ -299,7 +299,7 @@ EndScript
 Subscript 32
 ShowChara 4 4 29
 # さっき『$2』のロケ、見たぴょ
-ShowTextBox "!!! 408D38 32"
+ShowTextBox "I saw them filming \"$2\" earlier, pyo."
 Wait 60
 EndScript
 
@@ -308,7 +308,7 @@ EndScript
 Subscript 33
 ShowChara 4 4 30
 # ぴよこ『$2』を読んで、とても感動したぴょ～
-ShowTextBox "!!! 408D38 33"
+ShowTextBox "Piyoko read \"$2\" and was very moved, pyo~"
 Wait 60
 EndScript
 
@@ -317,7 +317,7 @@ EndScript
 Subscript 34
 ShowChara 4 4 31
 # $2は音がうるさいぴょ！
-ShowTextBox "!!! 408D38 34"
+ShowTextBox "$2 is so noisy, pyo!"
 Wait 60
 EndScript
 
@@ -326,6 +326,6 @@ EndScript
 Subscript 35
 ShowChara 4 4 30
 # $2…$2だけは、ぴよこ苦手ぴょ
-ShowTextBox "!!! 408D38 35"
+ShowTextBox "$2... Piyoko is bad with $2 only, pyo."
 Wait 60
 EndScript

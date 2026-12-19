@@ -37,7 +37,7 @@ Subscript 3
 ShowChara 1 0 10
 # 「$1」にょ！
 # さあ続けるにょ！
-ShowTextBox "\"$1\", nyo!\nOkay, your turn, nyo!"
+ShowTextBox "\"$1\", nyo!\nOkay, your turn,\nnyo!"
 Wait 60
 EndScript
 

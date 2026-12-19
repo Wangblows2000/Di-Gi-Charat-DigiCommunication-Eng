@@ -59,35 +59,35 @@ EndScript
 
 Subscript 8
 # 『レジ』は、お客様にグッズを売るお仕事よ
-ShowTextBox "The 『Checkout』runs the register."
+ShowTextBox "The \"Checkout\"runs the register."
 EndScript
 
 
 
 Subscript 9
 # 『接客』は、こまっているお客様を手助けするお仕事よ
-ShowTextBox "The 『Service』 helps customers navigate the shop."
+ShowTextBox "The \"Service\" helps customers navigate the shop."
 EndScript
 
 
 
 Subscript 10
 # 『グッズ整理』は、グッズをスロットに並べるお仕事よ
-ShowTextBox "The 『Stocker』 arranges goods on the shelves."
+ShowTextBox "The \"Stocker\" arranges goods on the shelves."
 EndScript
 
 
 
 Subscript 11
 # 『お掃除』は、お店の中をキレイにするお仕事よ
-ShowTextBox "The 『Cleaner』 keeps the store clean."
+ShowTextBox "The \"Cleaner\" keeps the store clean."
 EndScript
 
 
 
 Subscript 12
 # 『偵察』…偵察って何の事？
-ShowTextBox "『Recon』... What's this do?"
+ShowTextBox "\"Recon\"... What's this do?"
 EndScript
 
 

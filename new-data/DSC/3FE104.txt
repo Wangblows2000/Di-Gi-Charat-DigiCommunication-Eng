@@ -10,7 +10,7 @@ ShowChara 1 1 14
 # もしもし、ラ・ビ
 # ・アン・ローズさ
 # んや…
-ShowTextBox "Hello, Miss\nRabi~En~Rose...!"
+ShowTextBox "Hello, Miss\nRabi~en~Rose...!"
 WaitTextBox
 ShowChara 2 2 25
 # な、何よ、そんな
@@ -25,7 +25,7 @@ ShowChara 1 1 14
 # ８日が何の日か、
 # ごぞんじですかに
 # ょ？
-ShowTextBox "Do you know\nwhat February\n8th is, Miss\nRabi~En~Rose?"
+ShowTextBox "Do you know\nwhat February\n8th is, Miss\nRabi~en~Rose?"
 WaitTextBox
 ShowChara 2 2 22
 # ２月８日？
@@ -85,7 +85,7 @@ ShowTextBox "I bet the\nManager\nremembers! What\nday is February\n8th, nyo?"
 WaitTextBox
 # でじこの誕生日
 # わからない
-ShowSelMenu09 2 "!Your birthday!\nFriday?"
+ShowSelMenu09 2 "Your birthday!\nFriday?"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 1 0 10

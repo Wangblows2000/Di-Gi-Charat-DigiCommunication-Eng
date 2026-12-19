@@ -215,7 +215,7 @@ WaitTextBox
 # ふつうのきぶん、
 # \x01赤色\x1aだと
 # 元気がないゲマ
-ShowTextBox "\x03Green\x1a means they're in top shape!\n\x02Yellow\x1a means they're feeling normal,\nand \x01Red\x1a means they're running on fumes, gema."
+ShowTextBox "\x03Green\x1a means\nthey're in top\nshape!\n\x02Yellow\x1a means\nthey're feeling\nnormal, and \x01Red\x1a\nmeans they're\nrunning on\nfumes, gema."
 WaitTextBox
 # 話しかけたからと
 # いって、ヤル気が
@@ -347,7 +347,7 @@ WaitTextBox
 # いくと、\x04順番に
 # キャラを切り替え
 # ていく\x1aゲマ
-ShowTextBox "\x04R Button\x1a:\nPress this, and you can jump directly from character to character, gema."
+ShowTextBox "\x04R Button\x1a: Press\nthis, and you\ncan jump\ndirectly from\ncharacter to\ncharacter, gema."
 WaitTextBox
 # みんなのことをカ
 # ンタンに見ること
@@ -359,14 +359,14 @@ WaitTextBox
 # いると、\x04時間を早
 # く進めることがで
 # きる\x1aゲマッ
-ShowTextBox "\x04L Button\x1a:\nPress this to speed up the flow of time, gema."
+ShowTextBox "\x04L Button\x1a: Press\nthis to speed up\nthe flow of\ntime, gema."
 WaitTextBox
 # \x04スタートボタン\x1a：
 # スタートボタンを
 # 押すと、\x04次の日に
 # 進めることができ
 # る\x1aゲマ！
-ShowTextBox "\x04Start Button\x1a:\nPress this to jump directly to the next day, gema!"
+ShowTextBox "\x04Start Button\x1a:\nPress this to\njump directly to\nthe next day,\ngema!"
 WaitTextBox
 # 早く次の日にした
 # いときに使うとい

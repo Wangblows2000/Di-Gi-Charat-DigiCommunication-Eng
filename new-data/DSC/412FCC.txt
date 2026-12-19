@@ -147,7 +147,7 @@ ShowChara 3 1 17
 # 今日は晴れてるか
 # ら、洗濯物がよく
 # 乾くにゅ
-ShowTextBox "The weather's nice today...\nI bet everything on the\nclothesline is dry by now, nyu."
+ShowTextBox "The weather's\nnice today...\nI bet everything\non the\nclothesline is\ndry by now, nyu."
 WaitTextBox
 HideChara
 EndScript

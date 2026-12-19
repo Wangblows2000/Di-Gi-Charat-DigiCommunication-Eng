@@ -44,7 +44,7 @@ EndScript
 
 Subscript 6
 # 「正月」にゅ
-ShowTextBox "「New Year's Day」, nyu."
+ShowTextBox "\"New Year's Day\", nyu."
 EndScript
 
 
@@ -61,7 +61,7 @@ EndScript
 
 Subscript 8
 # 「でじこの誕生日」にゅ
-ShowTextBox "「Dejiko's Birthday」, nyu."
+ShowTextBox "\"Dejiko's Birthday\", nyu."
 EndScript
 
 
@@ -78,7 +78,7 @@ EndScript
 
 Subscript 10
 # 「うさだの誕生日」にゅ
-ShowTextBox "「Usada's Birthday」, nyu."
+ShowTextBox "\"Usada's Birthday\", nyu."
 EndScript
 
 
@@ -95,7 +95,7 @@ EndScript
 
 Subscript 12
 # 「ぷちこの誕生日」にゅ
-ShowTextBox "「Puchiko's Birthday」, nyu."
+ShowTextBox "\"Puchiko's Birthday\", nyu."
 EndScript
 
 
@@ -112,7 +112,7 @@ EndScript
 
 Subscript 14
 # 「ゲマの誕生日」にゅ
-ShowTextBox "「Gema's Birthday」, nyu."
+ShowTextBox "\"Gema's Birthday\", nyu."
 EndScript
 
 
@@ -129,7 +129,7 @@ EndScript
 
 Subscript 16
 # 「初雪」にゅ
-ShowTextBox "「First Snow」, nyu."
+ShowTextBox "\"First Snow\", nyu."
 EndScript
 
 
@@ -146,7 +146,7 @@ EndScript
 
 Subscript 18
 # 「バレンタイン・でじこ」にゅ
-ShowTextBox "「Valentine's Day ・ Dejiko」, nyu."
+ShowTextBox "\"Valentine's Day / Dejiko\", nyu."
 EndScript
 
 
@@ -163,7 +163,7 @@ EndScript
 
 Subscript 20
 # 「バレンタイン・うさだ」にゅ
-ShowTextBox "「Valentine's Day ・ Usada」, nyu."
+ShowTextBox "\"Valentine's Day / Usada\", nyu."
 EndScript
 
 
@@ -180,7 +180,7 @@ EndScript
 
 Subscript 22
 # 「バレンタイン・ぷちこ」にゅ
-ShowTextBox "「Valentine's Day ・ Puchiko」, nyu."
+ShowTextBox "\"Valentine's Day / Puchiko\", nyu."
 EndScript
 
 
@@ -197,7 +197,7 @@ EndScript
 
 Subscript 24
 # 「ひな祭り・でじこ」にゅ
-ShowTextBox "「Hinamatsuri ・ Dejiko」, nyu."
+ShowTextBox "\"Hinamatsuri / Dejiko\", nyu."
 EndScript
 
 
@@ -214,7 +214,7 @@ EndScript
 
 Subscript 26
 # 「ひな祭り・うさだ」にゅ
-ShowTextBox "「Hinamatsuri ・ Usada」, nyu."
+ShowTextBox "\"Hinamatsuri / Usada\", nyu."
 EndScript
 
 
@@ -231,7 +231,7 @@ EndScript
 
 Subscript 28
 # 「ひな祭り・ぷちこ」にゅ
-ShowTextBox "「Hinamatsuri ・ Puchiko」, nyu."
+ShowTextBox "\"Hinamatsuri / Puchiko\", nyu."
 EndScript
 
 
@@ -248,7 +248,7 @@ EndScript
 
 Subscript 30
 # 「おでかけ・でじこ」にゅ
-ShowTextBox "「Farewell ・ Dejiko」, nyu."
+ShowTextBox "\"Farewell / Dejiko\", nyu."
 EndScript
 
 
@@ -265,7 +265,7 @@ EndScript
 
 Subscript 32
 # 「おでかけ・うさだ」にゅ
-ShowTextBox "「Farewell ・ Usada」, nyu."
+ShowTextBox "\"Farewell / Usada\", nyu."
 EndScript
 
 
@@ -282,7 +282,7 @@ EndScript
 
 Subscript 34
 # 「おでかけ・ぷちこ」にゅ
-ShowTextBox "「Farewell ・ Puchiko」, nyu."
+ShowTextBox "\"Farewell / Puchiko\", nyu."
 EndScript
 
 
@@ -299,7 +299,7 @@ EndScript
 
 Subscript 36
 # 「節分」にゅ
-ShowTextBox "「Last Day of Winter」, nyu."
+ShowTextBox "\"Last Day of Winter\", nyu."
 EndScript
 
 
@@ -316,7 +316,7 @@ EndScript
 
 Subscript 38
 # 「お花見」にゅ
-ShowTextBox "「Cherry Blossoms」, nyu."
+ShowTextBox "\"Cherry Blossoms\", nyu."
 EndScript
 
 
@@ -333,7 +333,7 @@ EndScript
 
 Subscript 40
 # 「発明の日(うさだ)」にゅ
-ShowTextBox "「Inventor's Day (Usada)」, nyu."
+ShowTextBox "\"Inventor's Day (Usada)\", nyu."
 EndScript
 
 
@@ -350,7 +350,7 @@ EndScript
 
 Subscript 42
 # 「子供の日(ぷちこ)」にゅ
-ShowTextBox "「Children's Day (Puchiko)」, nyu."
+ShowTextBox "\"Children's Day (Puchiko)\", nyu."
 EndScript
 
 
@@ -367,7 +367,7 @@ EndScript
 
 Subscript 44
 # 「虫歯デー・でじこ」にゅ
-ShowTextBox "「Dental Day ・ Dejiko」, nyu."
+ShowTextBox "\"Dental Day / Dejiko\", nyu."
 EndScript
 
 
@@ -384,7 +384,7 @@ EndScript
 
 Subscript 46
 # 「虫歯デー・うさだ」にゅ
-ShowTextBox "「Dental Day ・ Usada」, nyu."
+ShowTextBox "\"Dental Day / Usada\", nyu."
 EndScript
 
 
@@ -401,7 +401,7 @@ EndScript
 
 Subscript 48
 # 「虫歯デー・ぷちこ」にゅ
-ShowTextBox "「Dental Day ・ Puchiko」, nyu."
+ShowTextBox "\"Dental Day / Puchiko\", nyu."
 EndScript
 
 
@@ -418,7 +418,7 @@ EndScript
 
 Subscript 50
 # 「ゴールデンウィーク・でじこ」にゅ
-ShowTextBox "「Golden Week ・ Dejiko」, nyu."
+ShowTextBox "\"Golden Week / Dejiko\", nyu."
 EndScript
 
 
@@ -435,7 +435,7 @@ EndScript
 
 Subscript 52
 # 「ゴールデンウィーク・うさだ」にゅ
-ShowTextBox "「Golden Week ・ Usada」, nyu."
+ShowTextBox "\"Golden Week / Usada\", nyu."
 EndScript
 
 
@@ -452,7 +452,7 @@ EndScript
 
 Subscript 54
 # 「ゴールデンウィーク・ぷちこ」にゅ
-ShowTextBox "「Golden Week ・ Puchiko」, nyu."
+ShowTextBox "\"Golden Week / Puchiko\", nyu."
 EndScript
 
 
@@ -469,7 +469,7 @@ EndScript
 
 Subscript 56
 # 「七夕」にゅ
-ShowTextBox "「Tanabata」, nyu."
+ShowTextBox "\"Tanabata\", nyu."
 EndScript
 
 
@@ -486,7 +486,7 @@ EndScript
 
 Subscript 58
 # 「海水浴」にゅ
-ShowTextBox "「Ocean Trip」, nyu."
+ShowTextBox "\"Ocean Trip\", nyu."
 EndScript
 
 
@@ -503,7 +503,7 @@ EndScript
 
 Subscript 60
 # 「動物・でじこ」にゅ
-ShowTextBox "「Be Kind to Animals ・ Dejiko」, nyu."
+ShowTextBox "\"Be Kind to Animals / Dejiko\", nyu."
 EndScript
 
 
@@ -520,7 +520,7 @@ EndScript
 
 Subscript 62
 # 「動物・うさだ」にゅ
-ShowTextBox "「Be Kind to Animals ・ Usada」, nyu."
+ShowTextBox "\"Be Kind to Animals / Usada\", nyu."
 EndScript
 
 
@@ -537,7 +537,7 @@ EndScript
 
 Subscript 64
 # 「動物・ぷちこ」にゅ
-ShowTextBox "「Be Kind to Animals ・ Puchiko」, nyu."
+ShowTextBox "\"Be Kind to Animals / Puchiko\", nyu."
 EndScript
 
 
@@ -554,7 +554,7 @@ EndScript
 
 Subscript 66
 # 「決算・でじこ」にゅ
-ShowTextBox "「Final Report ・ Dejiko」, nyu."
+ShowTextBox "\"Final Report / Dejiko\", nyu."
 EndScript
 
 
@@ -571,7 +571,7 @@ EndScript
 
 Subscript 68
 # 「決算・うさだ」にゅ
-ShowTextBox "「Final Report ・ Usada」, nyu."
+ShowTextBox "\"Final Report / Usada\", nyu."
 EndScript
 
 
@@ -588,7 +588,7 @@ EndScript
 
 Subscript 70
 # 「決算・ぷちこ」にゅ
-ShowTextBox "「Final Report ・ Puchiko」, nyu."
+ShowTextBox "\"Final Report / Puchiko\", nyu."
 EndScript
 
 
@@ -605,7 +605,7 @@ EndScript
 
 Subscript 72
 # 「夏祭り・でじこ」にゅ
-ShowTextBox "「Summer Festival ・ Dejiko」, nyu."
+ShowTextBox "\"Summer Festival / Dejiko\", nyu."
 EndScript
 
 
@@ -622,7 +622,7 @@ EndScript
 
 Subscript 74
 # 「夏祭り・うさだ」にゅ
-ShowTextBox "「Summer Festival ・ Usada」, nyu."
+ShowTextBox "\"Summer Festival / Usada\", nyu."
 EndScript
 
 
@@ -639,7 +639,7 @@ EndScript
 
 Subscript 76
 # 「夏祭り・ぷちこ」にゅ
-ShowTextBox "「Summer Festival ・ Puchiko」, nyu."
+ShowTextBox "\"Summer Festival / Puchiko\", nyu."
 EndScript
 
 
@@ -656,7 +656,7 @@ EndScript
 
 Subscript 78
 # 「秋節・でじこ」にゅ
-ShowTextBox "「Harvest Festival ・ Dejiko」, nyu."
+ShowTextBox "\"Harvest Festival / Dejiko\", nyu."
 EndScript
 
 
@@ -673,7 +673,7 @@ EndScript
 
 Subscript 80
 # 「秋節・うさだ」にゅ
-ShowTextBox "「Harvest Festival ・ Usada」, nyu."
+ShowTextBox "\"Harvest Festival / Usada\", nyu."
 EndScript
 
 
@@ -690,7 +690,7 @@ EndScript
 
 Subscript 82
 # 「秋節・ぷちこ」にゅ
-ShowTextBox "「Harvest Festival ・ Puchiko」, nyu."
+ShowTextBox "\"Harvest Festival / Puchiko\", nyu."
 EndScript
 
 
@@ -707,7 +707,7 @@ EndScript
 
 Subscript 84
 # 「体育の日・でじこ」にゅ
-ShowTextBox "「Field Day ・ Dejiko」, nyu."
+ShowTextBox "\"Field Day / Dejiko\", nyu."
 EndScript
 
 
@@ -724,7 +724,7 @@ EndScript
 
 Subscript 86
 # 「体育の日・うさだ」にゅ
-ShowTextBox "「Field Day ・ Usada」, nyu."
+ShowTextBox "\"Field Day / Usada\", nyu."
 EndScript
 
 
@@ -741,7 +741,7 @@ EndScript
 
 Subscript 88
 # 「体育の日・ぷちこ」にゅ
-ShowTextBox "「Field Day ・ Puchiko」, nyu."
+ShowTextBox "\"Field Day / Puchiko\", nyu."
 EndScript
 
 
@@ -758,7 +758,7 @@ EndScript
 
 Subscript 90
 # 「ハロウィン」にゅ
-ShowTextBox "「Halloween」, nyu."
+ShowTextBox "\"Halloween\", nyu."
 EndScript
 
 
@@ -775,7 +775,7 @@ EndScript
 
 Subscript 92
 # 「なでなで・でじこ」にゅ
-ShowTextBox "「Headpat ・ Dejiko」, nyu."
+ShowTextBox "\"Headpat / Dejiko\", nyu."
 EndScript
 
 
@@ -792,7 +792,7 @@ EndScript
 
 Subscript 94
 # 「なでなで・うさだ」にゅ
-ShowTextBox "「Headpat ・ Usada」, nyu."
+ShowTextBox "\"Headpat / Usada\", nyu."
 EndScript
 
 
@@ -809,7 +809,7 @@ EndScript
 
 Subscript 96
 # 「なでなで・ぷちこ」にゅ
-ShowTextBox "「Headpat ・ Puchiko」, nyu."
+ShowTextBox "\"Headpat / Puchiko\", nyu."
 EndScript
 
 
@@ -826,7 +826,7 @@ EndScript
 
 Subscript 98
 # 「温泉」にゅ
-ShowTextBox "「Hot Springs」, nyu."
+ShowTextBox "\"Hot Springs\", nyu."
 EndScript
 
 
@@ -843,7 +843,7 @@ EndScript
 
 Subscript 100
 # 「サンタ・でじこ」にゅ
-ShowTextBox "「Santa ・ Dejiko」, nyu."
+ShowTextBox "\"Santa / Dejiko\", nyu."
 EndScript
 
 
@@ -860,7 +860,7 @@ EndScript
 
 Subscript 102
 # 「サンタ・うさだ」にゅ
-ShowTextBox "「Santa ・ Usada」, nyu."
+ShowTextBox "\"Santa / Usada\", nyu."
 EndScript
 
 
@@ -877,7 +877,7 @@ EndScript
 
 Subscript 104
 # 「サンタ・ぷちこ」にゅ
-ShowTextBox "「Santa ・ Puchiko」, nyu."
+ShowTextBox "\"Santa / Puchiko\", nyu."
 EndScript
 
 
@@ -894,7 +894,7 @@ EndScript
 
 Subscript 106
 # 「イブ・でじこ」にゅ
-ShowTextBox "「New Year's Eve ・ Dejiko」, nyu."
+ShowTextBox "\"New Year's Eve / Dejiko\", nyu."
 EndScript
 
 
@@ -911,7 +911,7 @@ EndScript
 
 Subscript 108
 # 「イブ・うさだ」にゅ
-ShowTextBox "「New Year's Eve ・ Usada」, nyu."
+ShowTextBox "\"New Year's Eve / Usada\", nyu."
 EndScript
 
 
@@ -928,7 +928,7 @@ EndScript
 
 Subscript 110
 # 「イブ・ぷちこ」にゅ
-ShowTextBox "「New Year's Eve ・ Puchiko」, nyu."
+ShowTextBox "\"New Year's Eve / Puchiko\", nyu."
 EndScript
 
 
@@ -945,7 +945,7 @@ EndScript
 
 Subscript 112
 # 「パーティナイト」にゅ
-ShowTextBox "「Party Night」, nyu."
+ShowTextBox "\"Party Night\", nyu."
 EndScript
 
 
@@ -962,7 +962,7 @@ EndScript
 
 Subscript 114
 # 「店長さんの誕生日」にゅ
-ShowTextBox "「Manager's Birthday」, nyu."
+ShowTextBox "\"Manager's Birthday\", nyu."
 EndScript
 
 
@@ -979,7 +979,7 @@ EndScript
 
 Subscript 116
 # 「レジマスター・でじこ」にゅ
-ShowTextBox "「Register Master ・ Dejiko」, nyu."
+ShowTextBox "\"Register Master / Dejiko\", nyu."
 EndScript
 
 
@@ -996,7 +996,7 @@ EndScript
 
 Subscript 118
 # 「グッズマスター・でじこ」にゅ
-ShowTextBox "「Stocking Master ・ Dejiko」, nyu."
+ShowTextBox "\"Stocking Master / Dejiko\", nyu."
 EndScript
 
 
@@ -1013,7 +1013,7 @@ EndScript
 
 Subscript 120
 # 「掃除マスター・でじこ」にゅ
-ShowTextBox "「Cleaning Master ・ Dejiko」, nyu."
+ShowTextBox "\"Cleaning Master / Dejiko\", nyu."
 EndScript
 
 
@@ -1030,7 +1030,7 @@ EndScript
 
 Subscript 122
 # 「目からビーム」にゅ
-ShowTextBox "「Eye Beam」, nyu."
+ShowTextBox "\"Eye Beam\", nyu."
 EndScript
 
 
@@ -1047,7 +1047,7 @@ EndScript
 
 Subscript 124
 # 「レジマスター・うさだ」にゅ
-ShowTextBox "「Register Master ・ Usada」, nyu."
+ShowTextBox "\"Register Master / Usada\", nyu."
 EndScript
 
 
@@ -1064,7 +1064,7 @@ EndScript
 
 Subscript 126
 # 「グッズマスター・うさだ」にゅ
-ShowTextBox "「Stocking Master ・ Usada」, nyu."
+ShowTextBox "\"Stocking Master / Usada\", nyu."
 EndScript
 
 
@@ -1081,7 +1081,7 @@ EndScript
 
 Subscript 128
 # 「掃除マスター・うさだ」にゅ
-ShowTextBox "「Cleaning Master ・ Usada」, nyu."
+ShowTextBox "\"Cleaning Master / Usada\", nyu."
 EndScript
 
 
@@ -1098,7 +1098,7 @@ EndScript
 
 Subscript 130
 # 「レジマスター・ぷちこ」にゅ
-ShowTextBox "「Register Master ・ Puchiko」, nyu."
+ShowTextBox "\"Register Master / Puchiko\", nyu."
 EndScript
 
 
@@ -1115,7 +1115,7 @@ EndScript
 
 Subscript 132
 # 「グッズマスター・ぷちこ」にゅ
-ShowTextBox "「Stocking Master ・ Puchiko」, nyu."
+ShowTextBox "\"Stocking Master / Puchiko\", nyu."
 EndScript
 
 
@@ -1132,7 +1132,7 @@ EndScript
 
 Subscript 134
 # 「掃除マスター・ぷちこ」にゅ
-ShowTextBox "「Cleaning Master ・ Puchiko」, nyu."
+ShowTextBox "\"Cleaning Master / Puchiko\", nyu."
 EndScript
 
 
@@ -1149,7 +1149,7 @@ EndScript
 
 Subscript 136
 # 「エンディング・でじこ」にゅ
-ShowTextBox "「Ending ・ Dejiko」, nyu."
+ShowTextBox "\"Ending / Dejiko\", nyu."
 EndScript
 
 
@@ -1166,7 +1166,7 @@ EndScript
 
 Subscript 138
 # 「エンディング・うさだ」にゅ
-ShowTextBox "「Ending ・ Usada」, nyu."
+ShowTextBox "\"Ending / Usada\", nyu."
 EndScript
 
 
@@ -1183,7 +1183,7 @@ EndScript
 
 Subscript 140
 # 「エンディング・ぷちこ」にゅ
-ShowTextBox "「Ending ・ Puchiko」, nyu."
+ShowTextBox "\"Ending / Puchiko\", nyu."
 EndScript
 
 
@@ -1200,7 +1200,7 @@ EndScript
 
 Subscript 142
 # 「エンディング・ぴよこ」にゅ
-ShowTextBox "「Ending ・ Piyoko」, nyu."
+ShowTextBox "\"Ending / Piyoko\", nyu."
 EndScript
 
 
@@ -1217,7 +1217,7 @@ EndScript
 
 Subscript 144
 # 「ぴよこの誕生日」にゅ
-ShowTextBox "「Piyoko's Birthday」, nyu."
+ShowTextBox "\"Piyoko's Birthday\", nyu."
 EndScript
 
 
@@ -1234,7 +1234,7 @@ EndScript
 
 Subscript 146
 # 「ぴよこ登場！」にゅ
-ShowTextBox "「Piyoko Arrives!」, nyu."
+ShowTextBox "\"Piyoko Arrives!\", nyu."
 EndScript
 
 
@@ -1251,7 +1251,7 @@ EndScript
 
 Subscript 148
 # 「なでなで・ぴよこ」にゅ
-ShowTextBox "「Headpat ・ Piyoko」, nyu."
+ShowTextBox "\"Headpat / Piyoko\", nyu."
 EndScript
 
 
@@ -1268,7 +1268,7 @@ EndScript
 
 Subscript 150
 # 「イブ・ぴよこ」にゅ
-ShowTextBox "「New Year's Eve ・ Piyoko」, nyu."
+ShowTextBox "\"New Year's Eve / Piyoko\", nyu."
 EndScript
 
 
@@ -1285,7 +1285,7 @@ EndScript
 
 Subscript 152
 # 「口からバズーカ」にゅ
-ShowTextBox "「Mouth Bazooka」, nyu."
+ShowTextBox "\"Mouth Bazooka\", nyu."
 EndScript
 
 
@@ -1302,7 +1302,7 @@ EndScript
 
 Subscript 154
 # 「ぴよことでじこ」にゅ
-ShowTextBox "「Piyoko and Dejiko」, nyu."
+ShowTextBox "\"Piyoko and Dejiko\", nyu."
 EndScript
 
 
@@ -1319,7 +1319,7 @@ EndScript
 
 Subscript 156
 # 「海水浴・ぴよこ」にゅ
-ShowTextBox "「Ocean Trip ・ Piyoko」, nyu."
+ShowTextBox "\"Ocean Trip / Piyoko\", nyu."
 EndScript
 
 
@@ -1336,7 +1336,7 @@ EndScript
 
 Subscript 158
 # 「エンディング２でじこ」にゅ
-ShowTextBox "「Ending 2 ・ Dejiko」, nyu."
+ShowTextBox "\"Ending 2 / Dejiko\", nyu."
 EndScript
 
 
@@ -1353,7 +1353,7 @@ EndScript
 
 Subscript 160
 # 「エンディング２うさだ」にゅ
-ShowTextBox "「Ending 2 ・ Usada」, nyu."
+ShowTextBox "\"Ending 2 / Usada\", nyu."
 EndScript
 
 
@@ -1370,7 +1370,7 @@ EndScript
 
 Subscript 162
 # 「エンディング２ぷちこ」にゅ
-ShowTextBox "「Ending 2 ・ Puchiko」, nyu."
+ShowTextBox "\"Ending 2 / Puchiko\", nyu."
 EndScript
 
 
@@ -1387,7 +1387,7 @@ EndScript
 
 Subscript 164
 # 「エンディング２ぴよこ」にゅ
-ShowTextBox "「Ending 2 ・ Piyoko」, nyu."
+ShowTextBox "\"Ending 2 / Piyoko\", nyu."
 EndScript
 
 
@@ -1404,7 +1404,7 @@ EndScript
 
 Subscript 166
 # 「エンディング２ぴよこ２」にゅ
-ShowTextBox "「Ending 2 ・ Piyoko 2」, nyu."
+ShowTextBox "\"Ending 2 / Piyoko 2\", nyu."
 EndScript
 
 
@@ -1421,7 +1421,7 @@ EndScript
 
 Subscript 168
 # 「BG団ピクニック」にゅ
-ShowTextBox "「Black Gema Gang Picnic」, nyu."
+ShowTextBox "\"Black Gema Gang Picnic\", nyu."
 EndScript
 
 
@@ -1438,7 +1438,7 @@ EndScript
 
 Subscript 170
 # 「BG団ゴールデンウィーク」にゅ
-ShowTextBox "「Black Gema Gang Golden Week」, nyu."
+ShowTextBox "\"Black Gema Gang Golden Week\", nyu."
 EndScript
 
 
@@ -1455,7 +1455,7 @@ EndScript
 
 Subscript 172
 # 「BG団遊園地」にゅ
-ShowTextBox "「Black Gema Gang Theme Park」, nyu."
+ShowTextBox "\"Black Gema Gang Theme Park\", nyu."
 EndScript
 
 
@@ -1472,7 +1472,7 @@ EndScript
 
 Subscript 174
 # 「BG団虫歯の日」にゅ
-ShowTextBox "「Black Gema Gang Dental Day」, nyu."
+ShowTextBox "\"Black Gema Gang Dental Day\", nyu."
 EndScript
 
 
@@ -1489,7 +1489,7 @@ EndScript
 
 Subscript 176
 # 「BG団花火」にゅ
-ShowTextBox "「Black Gema Gang Fireworks」, nyu."
+ShowTextBox "\"Black Gema Gang Fireworks\", nyu."
 EndScript
 
 
@@ -1506,7 +1506,7 @@ EndScript
 
 Subscript 178
 # 「BG団中秋節」にゅ
-ShowTextBox "「Black Gema Gang Harvest Festival」, nyu."
+ShowTextBox "\"Black Gema Gang Harvest Festival\", nyu."
 EndScript
 
 
@@ -1523,7 +1523,7 @@ EndScript
 
 Subscript 180
 # 「BG団動物」にゅ
-ShowTextBox "「Black Gema Gang Be Kind to Animals」, nyu."
+ShowTextBox "\"Black Gema Gang Be Kind to Animals\", nyu."
 EndScript
 
 
@@ -1540,7 +1540,7 @@ EndScript
 
 Subscript 182
 # 「BG団体育の日」にゅ
-ShowTextBox "「Black Gema Gang Field Day」, nyu."
+ShowTextBox "\"Black Gema Gang Field Day\", nyu."
 EndScript
 
 
@@ -1557,7 +1557,7 @@ EndScript
 
 Subscript 184
 # 「BG団ハロウィン」にゅ
-ShowTextBox "「Black Gema Gang Halloween」, nyu."
+ShowTextBox "\"Black Gema Gang Halloween\", nyu."
 EndScript
 
 
@@ -1574,7 +1574,7 @@ EndScript
 
 Subscript 186
 # 「BG団寒い」にゅ
-ShowTextBox "「Black Gema Gang Chilly」, nyu."
+ShowTextBox "\"Black Gema Gang Chilly\", nyu."
 EndScript
 
 
@@ -1591,7 +1591,7 @@ EndScript
 
 Subscript 188
 # 「BG団初雪」にゅ
-ShowTextBox "「Black Gema Gang First Snow」, nyu."
+ShowTextBox "\"Black Gema Gang First Snow\", nyu."
 EndScript
 
 
@@ -1608,7 +1608,7 @@ EndScript
 
 Subscript 190
 # 「BG団サン」にゅ
-ShowTextBox "「Black Gema Gang Santa」, nyu."
+ShowTextBox "\"Black Gema Gang Santa\", nyu."
 EndScript
 
 
@@ -1625,7 +1625,7 @@ EndScript
 
 Subscript 192
 # 「BG団パーティナイト」にゅ
-ShowTextBox "「Black Gema Gang Party Night」, nyu."
+ShowTextBox "\"Black Gema Gang Party Night\", nyu."
 EndScript
 
 
@@ -1642,7 +1642,7 @@ EndScript
 
 Subscript 194
 # 「BG団大晦日」にゅ
-ShowTextBox "「Black Gema Gang New Year's Eve」, nyu."
+ShowTextBox "\"Black Gema Gang New Year's Eve\", nyu."
 EndScript
 
 
@@ -1659,7 +1659,7 @@ EndScript
 
 Subscript 196
 # 「BG団正月」にゅ
-ShowTextBox "「Black Gema Gang New Year's Day」, nyu."
+ShowTextBox "\"Black Gema Gang New Year's Day\", nyu."
 EndScript
 
 
@@ -1676,7 +1676,7 @@ EndScript
 
 Subscript 198
 # 「BG団節分」にゅ
-ShowTextBox "「Black Gema Gang Last Day of Winter」, nyu."
+ShowTextBox "\"Black Gema Gang Last Day of Winter\", nyu."
 EndScript
 
 
@@ -1693,7 +1693,7 @@ EndScript
 
 Subscript 200
 # 「BG団バレンタイン」にゅ
-ShowTextBox "「Black Gema Gang Valentine's Day」, nyu."
+ShowTextBox "\"Black Gema Gang Valentine's Day\", nyu."
 EndScript
 
 
@@ -1710,7 +1710,7 @@ EndScript
 
 Subscript 202
 # 「BG団甘酒」にゅ
-ShowTextBox "「Black Gema Gang New Year's Eve」, nyu."
+ShowTextBox "\"Black Gema Gang New Year's Eve\", nyu."
 EndScript
 
 
@@ -1727,7 +1727,7 @@ EndScript
 
 Subscript 204
 # 「BG団ホワイトデー」にゅ
-ShowTextBox "「Black Gema Gang White Day」, nyu."
+ShowTextBox "\"Black Gema Gang White Day\", nyu."
 EndScript
 
 
@@ -1744,7 +1744,7 @@ EndScript
 
 Subscript 206
 # 「BG団決算」にゅ
-ShowTextBox "「Black Gema Gang Final Report」, nyu."
+ShowTextBox "\"Black Gema Gang Final Report\", nyu."
 EndScript
 
 
@@ -1761,7 +1761,7 @@ EndScript
 
 Subscript 208
 # 「マスターPKO」にゅ
-ShowTextBox "「Master PKO」, nyu."
+ShowTextBox "\"Master PKO\", nyu."
 EndScript
 
 
@@ -1778,7 +1778,7 @@ EndScript
 
 Subscript 210
 # 「レジマスター・ぴよこ」にゅ
-ShowTextBox "「Register Master ・ Piyoko」, nyu."
+ShowTextBox "\"Register Master / Piyoko\", nyu."
 EndScript
 
 
@@ -1795,7 +1795,7 @@ EndScript
 
 Subscript 212
 # 「グッズマスター・ぴよこ」にゅ
-ShowTextBox "「Stocking Master ・ Piyoko」, nyu."
+ShowTextBox "\"Stocking Master / Piyoko\", nyu."
 EndScript
 
 
@@ -1812,7 +1812,7 @@ EndScript
 
 Subscript 214
 # 「掃除マスター・ぴよこ」にゅ
-ShowTextBox "「Cleaning Master ・ Piyoko」, nyu."
+ShowTextBox "\"Cleaning Master / Piyoko\", nyu."
 EndScript
 
 
@@ -1829,7 +1829,7 @@ EndScript
 
 Subscript 216
 # 「接客マスター・ぴよこ」にゅ
-ShowTextBox "「Service Master ・ Piyoko」, nyu."
+ShowTextBox "\"Service Master / Piyoko\", nyu."
 EndScript
 
 
@@ -1846,7 +1846,7 @@ EndScript
 
 Subscript 218
 # 「接客マスター・でじこ」にゅ
-ShowTextBox "「Service Master ・ Dejiko」, nyu."
+ShowTextBox "\"Service Master / Dejiko\", nyu."
 EndScript
 
 
@@ -1863,7 +1863,7 @@ EndScript
 
 Subscript 220
 # 「接客マスター・うさだ」にゅ
-ShowTextBox "「Service Master ・ Usada」, nyu."
+ShowTextBox "\"Service Master / Usada\", nyu."
 EndScript
 
 
@@ -1880,7 +1880,7 @@ EndScript
 
 Subscript 222
 # 「接客マスター・ぷちこ」にゅ
-ShowTextBox "「Service Master ・ Puchiko」, nyu."
+ShowTextBox "\"Service Master / Puchiko\", nyu."
 EndScript
 
 
@@ -1897,7 +1897,7 @@ EndScript
 
 Subscript 224
 # 「110」にゅ
-ShowTextBox "「110」, nyu."
+ShowTextBox "\"110\", nyu."
 EndScript
 
 
@@ -1914,7 +1914,7 @@ EndScript
 
 Subscript 226
 # 「ゲーマーズ店内背景」にゅ
-ShowTextBox "「Gamers Store Interior」, nyu."
+ShowTextBox "\"Gamers Store Interior\", nyu."
 EndScript
 
 
@@ -1931,7 +1931,7 @@ EndScript
 
 Subscript 228
 # 「ブラックゲーマーズ店内背景」にゅ
-ShowTextBox "「Black Gema Gang Store Interior」, nyu."
+ShowTextBox "\"Black Gema Gang Store Interior\", nyu."
 EndScript
 
 
@@ -1948,7 +1948,7 @@ EndScript
 
 Subscript 230
 # 「秋葉原路上」にゅ
-ShowTextBox "「Akihabara Street」, nyu."
+ShowTextBox "\"Akihabara Street\", nyu."
 EndScript
 
 
@@ -1965,7 +1965,7 @@ EndScript
 
 Subscript 232
 # 「秋葉原路上・夜」にゅ
-ShowTextBox "「Akihabara Street ・ Night」, nyu."
+ShowTextBox "\"Akihabara Street / Night\", nyu."
 EndScript
 
 
@@ -1982,7 +1982,7 @@ EndScript
 
 Subscript 234
 # 「秋葉原路上の降雪バージョン」にゅ
-ShowTextBox "「Akihabara Street ・ Snowy」, nyu."
+ShowTextBox "\"Akihabara Street / Snowy\", nyu."
 EndScript
 
 
@@ -1999,7 +1999,7 @@ EndScript
 
 Subscript 236
 # 「宿屋の室内」にゅ
-ShowTextBox "「Inn-terior」, nyu."
+ShowTextBox "\"Inn-terior\", nyu."
 EndScript
 
 
@@ -2016,7 +2016,7 @@ EndScript
 
 Subscript 238
 # 「春の野原」にゅ
-ShowTextBox "「Spring Fields」, nyu."
+ShowTextBox "\"Spring Fields\", nyu."
 EndScript
 
 
@@ -2033,7 +2033,7 @@ EndScript
 
 Subscript 240
 # 「海の背景」にゅ
-ShowTextBox "「Ocean View」, nyu."
+ShowTextBox "\"Ocean View\", nyu."
 EndScript
 
 
@@ -2050,7 +2050,7 @@ EndScript
 
 Subscript 242
 # 「正月の背景」にゅ
-ShowTextBox "「New Year's Scenery」, nyu."
+ShowTextBox "\"New Year's Scenery\", nyu."
 EndScript
 
 

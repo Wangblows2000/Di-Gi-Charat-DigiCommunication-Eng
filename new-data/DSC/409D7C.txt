@@ -29,7 +29,7 @@ Subscript 3
 ShowChara 3 0 17
 # 全部で、
 # $0円で売れるにゅ
-ShowTextBox "We make $0 yen\nif we sell all of\nthose, nyu."
+ShowTextBox "We make $0\nyen if we sell\nall of those,\nnyu."
 EndScript
 
 
@@ -39,7 +39,7 @@ ShowChara 3 0 21
 # お金が無いにゅ…
 # がんばって、お金をも
 # っとかせぐにゅ
-ShowTextBox "We don't have enough money, nyu...\nWe'll have to save up for this, nyu."
+ShowTextBox "We don't have\nenough money,\nnyu...\nWe'll have to\nsave up for\nthis, nyu."
 EndScript
 
 
@@ -56,7 +56,7 @@ EndScript
 Subscript 6
 ShowChara 3 0 17
 # いくつ買うにゅ？
-ShowTextBox "How many do you\nwant to buy, nyu?"
+ShowTextBox "How many do you\nwant to buy,\nnyu?"
 EndScript
 
 
@@ -65,7 +65,7 @@ Subscript 7
 ShowChara 3 0 17
 # $0個買うのに、
 # $1円ひつようにゅ
-ShowTextBox "It costs $1 yen\nto buy $0, nyu."
+ShowTextBox "It costs $1\nyen to buy\n$0, nyu."
 EndScript
 
 
@@ -98,5 +98,5 @@ EndScript
 Subscript 11
 ShowChara 3 0 17
 # $3の$1が$2上手になるにゅ
-ShowTextBox "$3's $1 will\nbecome $2 better, nyu."
+ShowTextBox "$3's $1\nwill become\n$2 better,\nnyu."
 EndScript

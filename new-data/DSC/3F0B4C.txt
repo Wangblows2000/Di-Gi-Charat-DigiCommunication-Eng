@@ -116,7 +116,7 @@ ShowTextBox "Gaaaah!\nI've got\nnothing, nyo!"
 WaitTextBox
 # 休憩したら…
 # いや、根性だ…
-ShowSelMenu09 2 "!Take a break\nStick with it"
+ShowSelMenu09 2 "Take a break\nStick with it"
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 1 0 9

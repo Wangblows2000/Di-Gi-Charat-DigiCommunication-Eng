@@ -69,7 +69,7 @@ ShowTextBox "Besides, don't\nwe need someone\nto plan how to\nattract more\ncust
 WaitTextBox
 # もうひと工夫する
 # しなくてよい
-ShowSelMenu09 2 "!Good idea\nNo need for that"
+ShowSelMenu09 2 "Good idea\nNo need for that"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 4 0 29

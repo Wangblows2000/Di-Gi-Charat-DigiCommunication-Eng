@@ -56,7 +56,7 @@ ShowTextBox "What do you\nthink, Manager?"
 WaitTextBox
 # やるべきだ！
 # やめた方が…
-ShowSelMenu09 2 "!Do it!\nMaybe not..."
+ShowSelMenu09 2 "Do it!\nMaybe not..."
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 2 0 22

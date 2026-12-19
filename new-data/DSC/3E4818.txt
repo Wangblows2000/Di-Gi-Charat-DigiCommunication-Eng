@@ -195,7 +195,7 @@ ShowTextBox "Hey, Manager.\nDid you know?"
 WaitTextBox
 ShowChara 1 0 9
 # 最近、$1は$2でおでかけするのが、お気に入りだにょ
-ShowTextBox "$1\nhas been getting\naround in a\n$2\nlately, nyo.\nIt's kinda weird."
+ShowTextBox "$1 has been\ngetting around\nin a $2\nlately, nyo.\nIt's kinda\nweird."
 WaitTextBox
 EndScript
 

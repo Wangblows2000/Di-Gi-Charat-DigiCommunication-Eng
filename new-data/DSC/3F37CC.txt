@@ -69,7 +69,7 @@ WaitTextBox
 ShowChara 1 0 0
 # じゃ、でじこたちはひ
 # と泳ぎしてくるにょ～
-ShowTextBox "Anyway, we're\ngoing to go swim,\nnyo~"
+ShowTextBox "Anyway, we're\ngoing to go\nswim, nyo~"
 WaitTextBox
 # にょにょ、心配しなく
 # ても、あとで出してあ

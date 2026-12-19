@@ -31,7 +31,7 @@ ShowTextBox "Do you want to keep the old Manager's save data, gema?"
 WaitTextBox
 # 残す
 # 消してしまう！
-ShowSelMenu09 2 "!Keep it\nDelete it!"
+ShowSelMenu09 2 "Keep it\nDelete it!"
 EndScript
 
 
@@ -43,7 +43,7 @@ ShowTextBox "Y-You really want to delete all those memories, gema!?"
 WaitTextBox
 # やっぱり残す
 # 消す！！
-ShowSelMenu09 2 "!Actually, keep it\nDelete it!!!"
+ShowSelMenu09 2 "Actually, keep it\nDelete it!!!"
 EndScript
 
 

@@ -14,7 +14,7 @@ ShowTextBox "Event No. 317\nHalloween 1,\npyo."
 WaitTextBox
 # はい
 # いいえ
-ShowSelMenu09 2 "!Yes\nNo"
+ShowSelMenu09 2 "Yes\nNo"
 JumpOnSelection 2 0 1 0
 Label 0
 # フラグを立てました

@@ -69,7 +69,7 @@ ShowTextBox "So let's do the\nset of Puchiko\nwith the\nanimals, gema!"
 WaitTextBox
 # それにする
 # いまいち…
-ShowSelMenu09 2 "!That works\nI dunno..."
+ShowSelMenu09 2 "That works\nI dunno..."
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 8 0 54

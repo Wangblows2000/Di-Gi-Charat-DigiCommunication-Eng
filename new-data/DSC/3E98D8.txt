@@ -365,7 +365,7 @@ EndScript
 Label 17
 # まあ知らないものは、しかたないぴょ！
 # …でも！
-ShowTextBox "Well, if you don't know, then whatever, pyo!\nBUT!"
+ShowTextBox "Well, if you\ndon't know, then\nwhatever, pyo!\nBUT!"
 WaitTextBox
 ShowChara 4 0 31
 # $2でも知ってる事だぴょ！
@@ -381,7 +381,7 @@ Subscript 9
 ShowChara 4 4 30
 # ふわ～…
 # 昨日おそくまで『$1』を読んでたから、眠いぴょ～
-ShowTextBox "Yaawn~...\nYesterday I read \"$1\" so late, I'm tired, pyo~"
+ShowTextBox "Yaawn~...\nYesterday I read\n\"$1\" so\nlate, I'm tired,\npyo~"
 WaitTextBox
 # 店長さんも徹夜で
 # 何かしたことある

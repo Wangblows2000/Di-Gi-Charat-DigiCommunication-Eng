@@ -15,7 +15,7 @@ ShowTextBox "This'll be like starting over from a fresh cartridge, gema!"
 WaitTextBox
 # やっぱり消さない
 # 消す！
-ShowSelMenu09 2 "!Don't delete anything\nDelete them!\n"
+ShowSelMenu09 2 "Don't delete anything\nDelete them!\n"
 EndScript
 
 
@@ -27,7 +27,7 @@ ShowTextBox "A-Are you REALLY sure you want to delete, gema!?"
 WaitTextBox
 # やっぱり消さない
 # けす！！
-ShowSelMenu09 2 "!Actually, don't\nDelete them!!"
+ShowSelMenu09 2 "Actually, don't\nDelete them!!"
 EndScript
 
 

@@ -209,7 +209,7 @@ ShowTextBox "Anyway, Manager,\nhow do you\nthink I should\nhelp Usada, nyo?"
 WaitTextBox
 # 誕生日プレゼント
 # 宿題を手伝う
-ShowSelMenu09 2 "!Birthday present\nHomework help"
+ShowSelMenu09 2 "Birthday present\nHomework help"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 1 0 9

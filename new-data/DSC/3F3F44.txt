@@ -109,7 +109,7 @@ ShowTextBox "Here's where\nthe Manager\ngets to show\noff, nyo!"
 WaitTextBox
 # 買ってあげる！
 # ちょっとムリ…
-ShowSelMenu09 2 "!I'll buy them!\nToo expensive."
+ShowSelMenu09 2 "I'll buy them!\nToo expensive."
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 2 2 22

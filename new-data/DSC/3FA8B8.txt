@@ -248,7 +248,7 @@ WaitTextBox
 # （だって、アタシはラ
 # ・ビ・アン・ローズな
 # んですものっ…！）
-ShowTextBox "(I'm\nRabi~En~Rose!\nThis is nothing\nfor me...!)"
+ShowTextBox "(I'm\nRabi~en~Rose!\nThis is nothing\nfor me...!)"
 WaitTextBox
 # 明日からクリスマスセ
 # ール、クリスマスセー

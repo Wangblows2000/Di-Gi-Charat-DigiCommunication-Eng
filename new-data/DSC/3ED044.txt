@@ -6,10 +6,10 @@ DSCBase $3ED044
 Subscript 0
 ShowChara 2 4 22
 # ねえ、いつまで$1の話してるのよ
-ShowTextBox "!!! 3ED044 0"
+ShowTextBox "Hey, how long are you going to keep talking about $1?"
 WaitTextBox
 # そんなことより、さっさと$2を終らせましょう
-ShowTextBox "!!! 3ED044 1"
+ShowTextBox "More importantly, let's hurry up and finish the $2."
 WaitTextBox
 EndScript
 
@@ -18,11 +18,11 @@ EndScript
 Subscript 1
 ShowChara 2 4 22
 # あら、$1なら$2動物園に行けば、いつでも見られるわよ？
-ShowTextBox "!!! 3ED044 2"
+ShowTextBox "Oh, you can always see $1 if you go to the $2 zoo, you know?"
 WaitTextBox
 ShowChara 2 0 23
 # 今度行きましょうよ♪
-ShowTextBox "!!! 3ED044 3"
+ShowTextBox "Let's go sometime!"
 WaitTextBox
 EndScript
 
@@ -31,11 +31,11 @@ EndScript
 Subscript 2
 ShowChara 2 4 24
 # ちょっと！
-ShowTextBox "!!! 3ED044 4"
+ShowTextBox "Hey!"
 WaitTextBox
 # お店に$1連れてきたの誰よっ！
 # 店内はペット厳禁よっ！
-ShowTextBox "!!! 3ED044 5"
+ShowTextBox "Who brought $1 into the shop?!\nNo pets allowed in the store!"
 WaitTextBox
 EndScript
 
@@ -44,7 +44,7 @@ EndScript
 Subscript 3
 ShowChara 2 4 22
 # はいはい、$1が終わったらみんなで、$2を食べましょうね
-ShowTextBox "!!! 3ED044 6"
+ShowTextBox "Yes, yes. Once we finish $1, let's all eat $2 together."
 WaitTextBox
 EndScript
 
@@ -53,7 +53,7 @@ EndScript
 Subscript 4
 ShowChara 2 4 25
 # ああ…$1様、この職場に秩序が訪ずれる日は来るのでしょうか…
-ShowTextBox "!!! 3ED044 7"
+ShowTextBox "Ah... $1, will the day ever come when order visits this workplace..."
 WaitTextBox
 EndScript
 
@@ -62,11 +62,11 @@ EndScript
 Subscript 5
 ShowChara 2 4 25
 # …$1の名前を聞くとなんだか切なくなるわね
-ShowTextBox "!!! 3ED044 8"
+ShowTextBox "...Hearing the name $1 makes me feel kind of wistful."
 WaitTextBox
 ShowChara 2 0 22
 # でもこんな時こそがんばらなくっちゃね！
-ShowTextBox "!!! 3ED044 9"
+ShowTextBox "But it's at times like this that we have to do our best!"
 WaitTextBox
 EndScript
 
@@ -75,7 +75,7 @@ EndScript
 Subscript 6
 ShowChara 2 4 25
 # …アタシも１度でいいから、$1に乗ってみたいわ
-ShowTextBox "!!! 3ED044 10"
+ShowTextBox "...I'd like to ride in a $1 just once, too."
 WaitTextBox
 EndScript
 
@@ -85,11 +85,11 @@ Subscript 7
 ShowChara 2 4 22
 # $1かぁ…
 # 女の子のあこがれなのよね～
-ShowTextBox "!!! 3ED044 11"
+ShowTextBox "$1, huh...\nEvery girl dreams of that."
 WaitTextBox
 ShowChara 2 0 23
 # アタシも$1の花束とか、もらえれるといいな～
-ShowTextBox "!!! 3ED044 12"
+ShowTextBox "I'd like to get a bouquet of $1 someday, too."
 WaitTextBox
 EndScript
 
@@ -99,11 +99,11 @@ Subscript 8
 ShowChara 2 4 27
 # あ～～～ッ！
 # アタシ『$1』のスタッフに昔スカウトされたことあったのよ～！！
-ShowTextBox "!!! 3ED044 13"
+ShowTextBox "Ah~~~!\nI was scouted by the staff of \"$1\" once, you know~!!"
 WaitTextBox
 ShowChara 2 0 22
 # …でも、今の仕事の方が楽しいけど…ね♪
-ShowTextBox "!!! 3ED044 14"
+ShowTextBox "...But I like my current job better, though..."
 WaitTextBox
 EndScript
 
@@ -113,11 +113,11 @@ Subscript 9
 ShowChara 2 4 22
 # $1かぁ…
 # あれってドキドキするのよね～
-ShowTextBox "!!! 3ED044 15"
+ShowTextBox "$1, huh...\nThat gets my heart racing."
 WaitTextBox
 ShowChara 2 0 55
 # 大勢ですると、もう手がつけられないし～
-ShowTextBox "!!! 3ED044 16"
+ShowTextBox "But when a big crowd does it, it gets completely out of hand."
 WaitTextBox
 EndScript
 
@@ -126,10 +126,10 @@ EndScript
 Subscript 10
 ShowChara 2 4 23
 # 夕暮れの$1ってロマンチックよね～
-ShowTextBox "!!! 3ED044 17"
+ShowTextBox "$1 at dusk is so romantic."
 WaitTextBox
 # 女の子としてあこがれちゃう
-ShowTextBox "!!! 3ED044 18"
+ShowTextBox "Girls can't help but long for it."
 WaitTextBox
 EndScript
 
@@ -141,11 +141,11 @@ ShowChara 2 4 23
 # ぱがおごってくれ
 # たの
 # …$1
-ShowTextBox "!!! 3ED044 19"
+ShowTextBox "Just a while ago, someone treated me to... $1"
 WaitTextBox
 ShowChara 2 0 22
 # これも人徳よね
-ShowTextBox "!!! 3ED044 20"
+ShowTextBox "That's the mark of a good person."
 WaitTextBox
 EndScript
 
@@ -154,11 +154,11 @@ EndScript
 Subscript 12
 ShowChara 2 4 23
 # 『$1』がアニメ化するって話聞いたわ
-ShowTextBox "!!! 3ED044 21"
+ShowTextBox "I heard \"$1\" is getting an anime."
 WaitTextBox
 ShowChara 2 0 25
 # グッズ売れるかしら…？
-ShowTextBox "!!! 3ED044 22"
+ShowTextBox "I wonder if the merchandise will sell...?"
 WaitTextBox
 EndScript
 
@@ -167,20 +167,20 @@ EndScript
 Subscript 13
 ShowChara 2 4 27
 # $1って言えば、絶対に赤がいいわよね
-ShowTextBox "!!! 3ED044 23"
+ShowTextBox "If you say $1, it has to be red."
 WaitTextBox
 ShowChara 1 4 16
 # うさだは$1がお気に入りだにょ～
 # でも色までこだわらなくてもいいにょ～
-ShowTextBox "!!! 3ED044 24"
+ShowTextBox "Usada likes $1, nyo~\nBut it doesn't have to be a certain color, nyo~"
 WaitTextBox
 ShowChara 2 4 24
 # い～や！
 # 絶対に赤ったら赤！！
-ShowTextBox "!!! 3ED044 25"
+ShowTextBox "No way!\nI said red, and red it is!!"
 WaitTextBox
 # 赤以外認めな～い！！
-ShowTextBox "!!! 3ED044 26"
+ShowTextBox "I won't accept anything but red!!"
 WaitTextBox
 EndScript
 
@@ -190,11 +190,11 @@ Subscript 14
 ShowChara 2 4 55
 # ふう～
 # $1のしすぎで疲れちゃった
-ShowTextBox "!!! 3ED044 27"
+ShowTextBox "Phew~\nI'm tired from all the $1."
 WaitTextBox
 ShowChara 2 0 22
 # 美容のために$2風呂に入って、今日は早く休もうっと！
-ShowTextBox "!!! 3ED044 28"
+ShowTextBox "I'll take a $2 bath for my beauty and get to bed early today!"
 WaitTextBox
 EndScript
 
@@ -203,12 +203,12 @@ EndScript
 Subscript 15
 ShowChara 2 4 22
 # $1でプロポーズされると幸せになるそうよ
-ShowTextBox "!!! 3ED044 29"
+ShowTextBox "They say you'll be happy if you're proposed to with $1."
 WaitTextBox
 ShowChara 2 0 25
 # ……………………
 # $2って、幸せなのかしら？
-ShowTextBox "!!! 3ED044 30"
+ShowTextBox "...............\nI wonder if $2 is really happy?"
 WaitTextBox
 EndScript
 
@@ -217,19 +217,19 @@ EndScript
 Subscript 16
 ShowChara 2 4 22
 # 今日ね、学校で$1のおみやげをもらったの
-ShowTextBox "!!! 3ED044 31"
+ShowTextBox "Today at school, I got a souvenir from $1."
 WaitTextBox
 ShowChara 2 0 23
 # $2のポプリ♪
-ShowTextBox "!!! 3ED044 32"
+ShowTextBox "$2 potpourri!"
 WaitTextBox
 # ねっ♪
 # いい匂いするでしょ？
-ShowTextBox "!!! 3ED044 33"
+ShowTextBox "See?\nDoesn't it smell nice?"
 WaitTextBox
 ShowChara 9 4 7
 # ……………
-ShowTextBox "!!! 3ED044 34"
+ShowTextBox "..............."
 WaitTextBox
 EndScript
 
@@ -239,11 +239,11 @@ Subscript 17
 ShowChara 2 4 22
 # この前放送された
 # 『$1』の影響で、$2がブームなんだって
-ShowTextBox "!!! 3ED044 35"
+ShowTextBox "They say $2 is all the rage because of \"$1\" that aired recently."
 WaitTextBox
 ShowChara 2 0 55
 # なんかやだな～
-ShowTextBox "!!! 3ED044 36"
+ShowTextBox "I don't like that somehow."
 WaitTextBox
 EndScript
 
@@ -252,10 +252,10 @@ EndScript
 Subscript 18
 ShowChara 2 4 23
 # 今度お店に$1の花を置きましょうか
-ShowTextBox "!!! 3ED044 37"
+ShowTextBox "Shall we put some $1 flowers in the shop next time?"
 WaitTextBox
 ShowChara 2 0 22
 # いい香りがして、お店の雰囲気もよくなると思うの
-ShowTextBox "!!! 3ED044 38"
+ShowTextBox "I think they'd smell nice and improve the shop's atmosphere, too."
 WaitTextBox
 EndScript

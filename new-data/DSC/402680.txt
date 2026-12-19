@@ -26,7 +26,7 @@ ShowTextBox "Earth customs\nare kind of\nscary sometimes,\npyo."
 WaitTextBox
 # 黙って見てる
 # それは間違ってる
-ShowSelMenu09 2 "!That's right\nNot exactly..."
+ShowSelMenu09 2 "That's right\nNot exactly..."
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 4 0 28

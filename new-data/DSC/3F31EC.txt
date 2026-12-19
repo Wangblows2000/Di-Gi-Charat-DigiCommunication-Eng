@@ -60,7 +60,7 @@ ShowTextBox "Umm... Manager,\ndo you know\nwhat Dejiko's\ntalking about?"
 WaitTextBox
 # それはクリスマス
 # じつはその通り…
-ShowSelMenu09 2 "!That's Christmas\nThat seems right"
+ShowSelMenu09 2 "That's Christmas\nThat seems right"
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 1 1 8
@@ -137,7 +137,7 @@ ShowChara 8 1 2
 # ける女優になる＞
 # って書いてたゲマ
 # …
-ShowTextBox "\"I want to be a\nstar actress that\nconquers the\ngalaxy\", gema..."
+ShowTextBox "\"I want to be a\nstar actress\nthat conquers\nthe galaxy\",\ngema..."
 WaitTextBox
 ShowChara 2 2 55
 # いくらサンタさん

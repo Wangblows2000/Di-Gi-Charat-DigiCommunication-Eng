@@ -18,7 +18,7 @@ ShowChara 1 0 8
 # \x04$0\x1a円、
 # 今週の売上は
 # \x04$1\x1a円にょ！
-ShowTextBox "Last weeks' proceeds were \x04$0\x1a yen.\nThis week, proceeds were \x04$1\x1a yen, nyo!"
+ShowTextBox "Last weeks'\nproceeds were\n\x04$0\x1a yen.\nThis week,\nproceeds were\n\x04$1\x1a yen, nyo!"
 WaitTextBox
 EndScript
 
@@ -41,7 +41,7 @@ Subscript 3
 ShowChara 1 0 8
 # 今週の人気グッズ
 # は\x03$0\x1a、不人気グッズは\x01$1\x1aにょ
-ShowTextBox "The most popular item this was \x03$0\x1a.\nThe least popular item was \x01$1\x1a, nyo."
+ShowTextBox "The most popular\nitem this was\n\x03$0\x1a.\nThe least\npopular item was\n\x01$1\x1a, nyo."
 WaitTextBox
 EndScript
 
@@ -52,7 +52,7 @@ ShowChara 1 0 8
 # ひょうばんは$0
 # きれいさは$1
 # になったにょ
-ShowTextBox "The store's Popularity is $0,\nand the store's Cleanliness is $1, nyo."
+ShowTextBox "The store's\nPopularity is\n$0, and the\nstore's\nCleanliness is\n$1, nyo."
 WaitTextBox
 EndScript
 
@@ -63,7 +63,7 @@ ShowChara 1 0 8
 # 今週はお客さんが
 # \x04$0人\x1a来たにょ
 # 売上は\x04$1円\x1aで、お金は\x04$2円\x1aになったにょ
-ShowTextBox "This week, \x04$0 Customers\x1a came to the store.\nAfter making \x04$1 yen\x1a in proceeds, we've got \x04$2 yen\x1a in total, nyo."
+ShowTextBox "This week,\n\x04$0 Customers\x1a\ncame to the\nstore.\nAfter making\n\x04$1 yen\x1a in\nproceeds, we've\ngot \x04$2 yen\x1a\nin total, nyo."
 WaitTextBox
 EndScript
 

@@ -62,7 +62,7 @@ Fade 0 30
 ShowChara 4 0 0
 # イベントNo.337の
 # 「ホワイトデー2謎ゲマ」ぴょ
-ShowTextBox "Event No. 337\nWhite Day 2-Nazo Gema,\npyo."
+ShowTextBox "Event No. 337\nWhite Day 2-Nazo\nGema, pyo."
 WaitTextBox
 Fade 1 30
 EndScript

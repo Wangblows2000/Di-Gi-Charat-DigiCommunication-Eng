@@ -59,35 +59,35 @@ EndScript
 
 Subscript 8
 # 『レジ』…レジをうつにゅ
-ShowTextBox "The 『Checkout』runs the register, nyu."
+ShowTextBox "The \"Checkout\"runs the register, nyu."
 EndScript
 
 
 
 Subscript 9
 # 『接客』…お客さんをあんないするにゅ
-ShowTextBox "The 『Service』 helps customers navigate the shop, nyu."
+ShowTextBox "The \"Service\" helps customers navigate the shop, nyu."
 EndScript
 
 
 
 Subscript 10
 # 『グッズ整理』…グッズをキレイに並べるにゅ
-ShowTextBox "The 『Stocker』 arranges goods on the shelves, nyu."
+ShowTextBox "The \"Stocker\" arranges goods on the shelves, nyu."
 EndScript
 
 
 
 Subscript 11
 # 『お掃除』…お店の中をキレイにするにゅ
-ShowTextBox "The 『Cleaner』 keeps the store clean, nyu."
+ShowTextBox "The \"Cleaner\" keeps the store clean, nyu."
 EndScript
 
 
 
 Subscript 12
 # 『偵察』…なんにゅ？
-ShowTextBox "『Recon』... I don't know what that is, nyu."
+ShowTextBox "\"Recon\"... I don't know what that is, nyu."
 EndScript
 
 

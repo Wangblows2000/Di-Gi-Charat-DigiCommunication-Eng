@@ -146,7 +146,7 @@ WaitTextBox
 # ・接客
 # ・グッズ
 # ・掃除
-ShowTextBox "・Checkout\n・Service\n・Stocker\n・Cleaner"
+ShowTextBox "- Checkout\n- Service\n- Stocker\n- Cleaner"
 WaitTextBox
 ShowChara 8 0 53
 # この４つのお仕事

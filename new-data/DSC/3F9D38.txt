@@ -207,7 +207,7 @@ SetBG 116
 Fade 2 30
 ShowChara 1 1 10
 # 正義は勝つにょ！
-ShowTextBox "Justice prevails,\nnyo!"
+ShowTextBox "Justice\nprevails, nyo!"
 WaitTextBox
 ShowChara 8 1 53
 # で、でじこ～、き
@@ -222,7 +222,7 @@ ShowChara 1 1 9
 # ジ・キャラット星
 # の王女、当然の行
 # 動にょ
-ShowTextBox "As the princess\nof Planet\nDiGi Charat, it's\nmy duty to\nprotect my\nsubjects, nyo!"
+ShowTextBox "As the princess\nof Planet DiGi\nCharat, it's my\nduty to protect\nmy subjects,\nnyo!"
 WaitTextBox
 ShowChara 8 1 53
 # ゲマは…ゲマはう

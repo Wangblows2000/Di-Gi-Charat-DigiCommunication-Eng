@@ -7,7 +7,7 @@ Subscript 0
 ShowChara 5 1 37
 # 近頃$0ばかりで、私の能力が生かされていない気がする
 # もっと他の仕事はないのか？
-ShowTextBox "I feel like my abilities are being wasted, doing nothing but \x01$0\x1a.\nIsn't there something else for me to do?"
+ShowTextBox "I feel like my\nabilities are\nbeing wasted,\ndoing nothing\nbut \x01$0\x1a.\nIsn't there\nsomething else\nfor me to do?"
 WaitTextBox
 HideChara
 EndScript
@@ -74,7 +74,7 @@ ShowChara 5 1 35
 # はっ、いかんいか
 # ん、何を考えてい
 # るのだ、私は！
-ShowTextBox "I'm wasted on this...\n... No, no. What am I thinking?\nI need to work harder..."
+ShowTextBox "I'm wasted on\nthis...\n... No, no. What\nam I thinking?\nI need to work\nharder..."
 WaitTextBox
 PlaySfx 163
 HideChara

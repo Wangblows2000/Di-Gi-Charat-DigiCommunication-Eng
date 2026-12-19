@@ -7,7 +7,7 @@ Subscript 0
 ShowChara 7 1 51
 # $0、もう飽きてきたなあ
 # そろそろ違う仕事がやりたいな！
-ShowTextBox "I'm tired of doing $0.\nLet me do something else, already!"
+ShowTextBox "I'm tired of\ndoing $0.\nLet me do\nsomething else,\nalready!"
 WaitTextBox
 HideChara
 EndScript

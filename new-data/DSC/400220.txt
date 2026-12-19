@@ -152,7 +152,7 @@ ShowTextBox "(Don't be so\nselfish,\nCoo...)"
 WaitTextBox
 # ゆるす
 # だめ！
-ShowSelMenu09 2 "!Sure!\nNo way!"
+ShowSelMenu09 2 "Sure!\nNo way!"
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 7 1 49

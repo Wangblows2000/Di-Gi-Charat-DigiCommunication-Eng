@@ -7,7 +7,7 @@ Subscript 0
 ShowChara 6 1 45
 # 今週も$0というのはいささか問題かと…
 # 違う仕事でがんばらせていただきたいです！
-ShowTextBox "I'm having problems with \x01$0\x1a this week...\nI would be able to display my full abilities in a different job!"
+ShowTextBox "I'm having\nproblems with\n\x01$0\x1a this\nweek...\nI would be able\nto display my\nfull abilities\nin a different\njob!"
 WaitTextBox
 HideChara
 EndScript
@@ -47,7 +47,7 @@ ShowChara 6 1 41
 # んなにたくさん…
 # 店長、自分はもっ
 # とがんばります！
-ShowTextBox "Seeing my face all over the shop feels kind of strange...\nBut I don't dislike it! Manager, I'll do my best!"
+ShowTextBox "Seeing my face\nall over the\nshop feels kind\nof strange...\nBut I don't\ndislike it!\nManager, I'll do\nmy best!"
 WaitTextBox
 HideChara
 EndScript
@@ -60,7 +60,7 @@ ShowChara 6 1 40
 # ません…
 # 自分はそんなに目
 # 立ちませんか？
-ShowTextBox "I'm sorry for not standing out...\n... Is it really that bad? Am I invisible?"
+ShowTextBox "I'm sorry for\nnot standing\nout...\n... Is it really\nthat bad? Am I\ninvisible?"
 WaitTextBox
 PlaySfx 171
 HideChara

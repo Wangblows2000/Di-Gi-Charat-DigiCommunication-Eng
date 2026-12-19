@@ -138,7 +138,7 @@ WaitTextBox
 # 打ち上げ花火
 # 線香花火
 # ねずみ花火
-ShowSelMenu09 3 "!Shoot-up type\nSparklers\nPinwheel"
+ShowSelMenu09 3 "Shoot-up type\nSparklers\nPinwheel"
 Fade 1 30
 SetBG 113
 Fade 0 30

@@ -56,7 +56,7 @@ ShowTextBox "When you see\nan animal,\nyou're even\nworse, Rik!"
 WaitTextBox
 # カイ、がんばれ！
 # やりすぎかも…
-ShowSelMenu09 2 "!Go ahead, Ky!\nTone it down..."
+ShowSelMenu09 2 "Go ahead, Ky!\nTone it down..."
 JumpOnSelection 2 0 1 0
 Label 1
 ShowChara 6 2 43

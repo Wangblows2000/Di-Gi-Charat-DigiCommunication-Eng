@@ -182,7 +182,7 @@ ShowTextBox "The legal age\nis 20 in Japan,\nyou know!\nI think..."
 WaitTextBox
 # ２０歳未満だ
 # じつは２０歳以上
-ShowSelMenu09 2 "!I'm too young\nI'm old enough"
+ShowSelMenu09 2 "I'm too young\nI'm old enough"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 5 2 37
@@ -251,7 +251,7 @@ WaitTextBox
 # はい
 # その通り
 # 同意する
-ShowSelMenu09 3 "!Yep\nExactly\nOf course"
+ShowSelMenu09 3 "Yep\nExactly\nOf course"
 ShowChara 5 0 0
 # うんうん、全くその通
 # りだ…ところで店長、
@@ -261,7 +261,7 @@ WaitTextBox
 # はい
 # その通り
 # 同意する
-ShowSelMenu09 3 "!Yep\nExactly\nOf course"
+ShowSelMenu09 3 "Yep\nExactly\nOf course"
 ShowChara 5 0 0
 # 店長がそういうならし
 # かたない…
@@ -275,7 +275,7 @@ WaitTextBox
 # はい
 # その通り
 # 同意する
-ShowSelMenu09 3 "!Yep\nExactly\nOf course"
+ShowSelMenu09 3 "Yep\nExactly\nOf course"
 ShowChara 5 0 0
 # うむ、その通りだ！店
 # 長、私も動物さんたち

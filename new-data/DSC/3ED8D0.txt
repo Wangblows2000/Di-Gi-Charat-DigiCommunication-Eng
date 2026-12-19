@@ -30,6 +30,6 @@ ShowChara 4 0 28
 # 口からバズーカ！
 # …を出したくなっ
 # たぴょ
-ShowTextBox "Mouth Bazooka!\n... is what you'll be getting soon, pyo!"
+ShowTextBox "Mouth Bazooka!\n... is what\nyou'll be\ngetting soon,\npyo!"
 WaitTextBox
 EndScript

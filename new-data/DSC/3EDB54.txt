@@ -31,7 +31,7 @@ WaitTextBox
 ShowChara 8 1 1
 # では、結果発表さ
 # せてもらうゲマ！
-ShowTextBox "Now, it's time to\nannounce your\nfinal results,\ngema!"
+ShowTextBox "Now, it's time\nto announce your\nfinal results,\ngema!"
 WaitTextBox
 EndScript
 
@@ -62,14 +62,14 @@ ShowChara 1 0 9
 # まぁ、ここは素直
 # に言われた通りに
 # するにょ
-ShowTextBox "You'll see! It'll\nonly take a\nsecond, gema!"
+ShowTextBox "You'll see!\nIt'll only take\na second, gema!"
 WaitTextBox
 Fade 1 30
 SetBG 124
 Fade 0 1
 ShowChara 1 2 63
 # 目を閉じたにょ～
-ShowTextBox "Okay, I'm closing\nmy eyes, nyo..."
+ShowTextBox "Okay, I'm\nclosing my eyes,\nnyo..."
 WaitTextBox
 # …………
 ShowTextBox "..."
@@ -127,13 +127,13 @@ WaitTextBox
 # ・接客
 # ・グッズ
 # ・掃除
-ShowTextBox "・Checkout\n・Service\n・Stocker\n・Cleaner"
+ShowTextBox "- Checkout\n- Service\n- Stocker\n- Cleaner"
 WaitTextBox
 # この４つのお仕事
 # をきわめた者に与
 # えられるという、
 # 伝説の称号よ！
-ShowTextBox "To the person\nwho has mastered\nthese 4 roles, we\nbestow this\nlegendary title!"
+ShowTextBox "To the person\nwho has mastered\nthese 4 roles,\nwe bestow this\nlegendary title!"
 WaitTextBox
 ShowChara 1 2 10
 # にょにょ～、なん
@@ -447,7 +447,7 @@ Wait 120
 # また、ヒマが出来たら
 # お便りするにょ　それ
 # じゃにょ！　　でじこ
-ShowTextBox "Oh, if you ever have time, feel free to come visit!\n-Dejiko"
+ShowTextBox "Oh, if you ever\nhave time, feel\nfree to come\nvisit!\n-Dejiko"
 Wait 180
 Fade 1 30
 Wait 60

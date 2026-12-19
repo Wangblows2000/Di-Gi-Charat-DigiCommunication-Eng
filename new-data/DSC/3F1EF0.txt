@@ -106,7 +106,7 @@ ShowTextBox "...\nCould we, nyu?"
 WaitTextBox
 # わかった
 # いそがしい
-ShowSelMenu09 2 "!Sure\nSorry, too busy"
+ShowSelMenu09 2 "Sure\nSorry, too busy"
 JumpOnSelection 2 0 1 0
 Label 1
 # にゅ…

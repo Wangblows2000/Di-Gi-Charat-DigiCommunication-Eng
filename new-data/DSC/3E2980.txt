@@ -117,7 +117,7 @@ Subscript 7
 ShowChara 7 4 58
 # うっ…！！
 # そういえば俺『$1』見るの忘れてた！
-ShowTextBox "Ah!!\nI forgot to watch\n$1!"
+ShowTextBox "Ah!!\nI forgot to\nwatch $1!"
 WaitTextBox
 ShowChara 7 0 49
 # $2の珍しい$3を特集してたんだよな

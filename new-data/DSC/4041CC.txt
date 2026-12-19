@@ -128,7 +128,7 @@ WaitTextBox
 ShowChara 1 1 11
 # にょにょーっ、卑
 # 怯なりーっ！
-ShowTextBox "Hey! That's a\ncoward's move, nyo!"
+ShowTextBox "Hey! That's a\ncoward's move,\nnyo!"
 WaitTextBox
 ShowChara 2 1 23
 # ああっ、なんて激
@@ -139,12 +139,12 @@ WaitTextBox
 # でじこが見る見る
 # うちに雪だるまに
 # なっていくわ！
-ShowTextBox "Dejiko's going\nto be a snowwoman\nbefore this lets\nup!"
+ShowTextBox "Dejiko's going\nto be a\nsnowwoman before\nthis lets up!"
 WaitTextBox
 ShowChara 3 1 21
 # でじこの死は無駄
 # にしないにゅ…
-ShowTextBox "We can't let\nDejiko's death be\nin vain, nyu."
+ShowTextBox "We can't let\nDejiko's death\nbe in vain, nyu."
 WaitTextBox
 ShowChara 1 1 11
 # でじこは死んでな
@@ -181,12 +181,12 @@ ShowTextBox "You little..."
 WaitTextBox
 # こんなくつじょくは、
 # 生まれて初めてにょ～
-ShowTextBox "I've never been\nso insulted in my\nentire life, nyo!"
+ShowTextBox "I've never been\nso insulted in\nmy entire life,\nnyo!"
 WaitTextBox
 ShowChara 4 0 0
 # じつにい～い気分ぴょ
 # ～っ！
-ShowTextBox "And it feels so\ngood to see, pyo!"
+ShowTextBox "And it feels so\ngood to see,\npyo!"
 WaitTextBox
 # さて、でじこお姉ちゃ
 # ん
@@ -198,6 +198,6 @@ ShowTextBox "I'll leave it at\nthat for today!"
 WaitTextBox
 # ぴょぴょ、それが勝者
 # の余裕ぴょ～っ！
-ShowTextBox "Try not to\nembarass yourself\nso badly next\ntime, pyo!"
+ShowTextBox "Try not to\nembarass\nyourself so\nbadly next time,\npyo!"
 WaitTextBox
 EndScript

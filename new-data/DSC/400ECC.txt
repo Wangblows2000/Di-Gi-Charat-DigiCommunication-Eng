@@ -73,7 +73,7 @@ ShowTextBox "These are\ntickets to the\namusement park,\npyo!"
 WaitTextBox
 # みんなで行こう！
 # ぴよこと二人で
-ShowSelMenu09 2 "!Let's all go!\nJust you and me!"
+ShowSelMenu09 2 "Let's all go!\nJust you and me!"
 JumpOnSelection 2 0 1 0
 Label 0
 ShowChara 4 0 29

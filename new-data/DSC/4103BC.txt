@@ -9,7 +9,7 @@ ShowChara 5 0 36
 # $0、うまくいきました
 # 来週も私に
 # おまかせあれ
-ShowTextBox "$0 went well this week.\nI'll ensure next week's results are even better."
+ShowTextBox "$0 went well\nthis week.\nI'll ensure next\nweek's results\nare even better."
 WaitTextBox
 EndScript
 
@@ -21,7 +21,7 @@ ShowChara 5 0 35
 # $0、ふつうでした
 # 来週も
 # がんばるとします
-ShowTextBox "My $0 performance was only average this week.\nI'll put in more effort next week."
+ShowTextBox "My $0\nperformance was\nonly average\nthis week.\nI'll put in more\neffort next\nweek."
 WaitTextBox
 EndScript
 
@@ -33,7 +33,7 @@ ShowChara 5 0 37
 # $0、うまくいきませんでした
 # 来週こそは
 # がんばらねば…
-ShowTextBox "Hmph, I did poorly at $0 this week.\nI assure you that next week will be a different matter."
+ShowTextBox "Hmph, I did\npoorly at $0\nthis week.\nI assure you\nthat next week\nwill be a\ndifferent\nmatter."
 WaitTextBox
 EndScript
 
@@ -43,7 +43,7 @@ Subscript 3
 ShowChara 5 0 37
 # 近頃\x01$0\x1aばかりで、私の能力が生かされていない気がします
 # 次は\x01$1\x1aなどはどうでしょうか
-ShowTextBox "I feel like my abilities have been wasted, doing nothing but \x01$0\x1a.\nHow about assigning me to \x01$1\x1a instead, Manager?"
+ShowTextBox "I feel like my\nabilities have\nbeen wasted,\ndoing nothing\nbut \x01$0\x1a.\nHow about\nassigning me to\n\x01$1\x1a instead,\nManager?"
 WaitTextBox
 EndScript
 
@@ -56,7 +56,7 @@ PlaySfx 18
 # ふっ…
 # $0のレベルアップです
 # これで\x03$1\x1aです
-ShowTextBox "Hmm...\nIt seems I've leveled up at $0.\nI am now level \x03$1\x1a."
+ShowTextBox "Hmm...\nIt seems I've\nleveled up at\n$0.\nI am now level\n\x03$1\x1a."
 WaitTextBox
 EndScript
 
@@ -69,7 +69,7 @@ PlaySfx 18
 # ふっ…
 # $0のレベルアップです
 # これで…
-ShowTextBox "Hmm...\nIt seems I've leveled up at $0.\nI am now..."
+ShowTextBox "Hmm...\nIt seems I've\nleveled up at\n$0.\nI am now..."
 WaitTextBox
 Fade 1 30
 EndScript

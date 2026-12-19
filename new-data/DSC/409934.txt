@@ -6,7 +6,7 @@ DSCBase $409934
 Subscript 0
 ShowChara 2 4 26
 # 負けないわよ！
-ShowTextBox "!!! 409934 0"
+ShowTextBox "I won't lose!"
 Wait 60
 EndScript
 
@@ -16,7 +16,7 @@ Subscript 1
 ShowChara 2 4 22
 # ちょっとだけ待っ
 # てちょうだいね…
-ShowTextBox "!!! 409934 1"
+ShowTextBox "Please wait just a moment..."
 Wait 1
 EndScript
 
@@ -25,7 +25,7 @@ EndScript
 Subscript 2
 ShowChara 2 0 22
 # 「$1」かぁ…「$1」と言えば…
-ShowTextBox "!!! 409934 2"
+ShowTextBox "\"$1\", huh... Speaking of \"$1\"..."
 Wait 1
 EndScript
 
@@ -36,7 +36,7 @@ ShowChara 2 0 26
 # 「$1」よ！
 # さあ、この後に続
 # けられるかしら？
-ShowTextBox "!!! 409934 3"
+ShowTextBox "\"$1\"!\nNow, can you continue from there?"
 Wait 60
 EndScript
 
@@ -47,7 +47,7 @@ ShowChara 2 0 25
 # だめ…
 # わからないわ
 # パスさせて！
-ShowTextBox "!!! 409934 4"
+ShowTextBox "No good...\nI don't know.\nI pass!"
 Wait 60
 EndScript
 
@@ -60,7 +60,7 @@ ShowChara 2 0 24
 # ないの！
 # どうしてくれるの
 # よ！
-ShowTextBox "!!! 409934 5"
+ShowTextBox "Ugh, it ended in \"n\"!\nWhat are you going to do about it?!"
 Wait 60
 EndScript
 
@@ -73,7 +73,7 @@ ShowChara 2 0 27
 # きーっ！
 # もう悔しいったら
 # ありゃしない！
-ShowTextBox "!!! 409934 6"
+ShowTextBox "I give up, I give up!\nGrr!\nI'm so frustrated I can't stand it!"
 Wait 60
 EndScript
 
@@ -86,7 +86,7 @@ ShowChara 2 4 26
 # ・ローズ様にかか
 # れば赤子の手をひ
 # ねるようなものね
-ShowTextBox "!!! 409934 7"
+ShowTextBox "Ohohohohoho!\nFor Rabi~en~Rose, this is child's play!"
 Wait 60
 EndScript
 
@@ -97,7 +97,7 @@ ShowChara 2 4 27
 # きーっ！
 # 次は絶対負けない
 # んだからねーっ！
-ShowTextBox "!!! 409934 8"
+ShowTextBox "Grr!\nI definitely won't lose next time!"
 Wait 60
 EndScript
 
@@ -108,7 +108,7 @@ ShowChara 2 4 22
 # じゃあとりあえず
 # じゃんけんで順番
 # を決めましょうか
-ShowTextBox "!!! 409934 9"
+ShowTextBox "First, let's decide the order with rock-paper-scissors."
 Wait 60
 EndScript
 
@@ -118,7 +118,7 @@ Subscript 10
 ShowChara 2 4 23
 # じゃ～ん
 # け～ん
-ShowTextBox "!!! 409934 10"
+ShowTextBox "Rock...\nPaper..."
 Wait 30
 HideChara
 EndScript
@@ -128,7 +128,7 @@ EndScript
 Subscript 11
 ShowChara 2 4 26
 # $1よ！
-ShowTextBox "!!! 409934 11"
+ShowTextBox "$1!"
 Wait 30
 EndScript
 
@@ -138,7 +138,7 @@ Subscript 12
 ShowChara 2 4 26
 # ざっとこんなもの
 # ね！
-ShowTextBox "!!! 409934 12"
+ShowTextBox "That's how it's done!"
 Wait 30
 EndScript
 
@@ -147,7 +147,7 @@ EndScript
 Subscript 13
 ShowChara 2 4 27
 # あ～ん、悔しい！
-ShowTextBox "!!! 409934 13"
+ShowTextBox "Aww, how frustrating!"
 Wait 30
 EndScript
 
@@ -158,7 +158,7 @@ ShowChara 2 4 22
 # あいこだからもう
 # 一回じゃんけんで
 # 勝負ね
-ShowTextBox "!!! 409934 14"
+ShowTextBox "It's a tie, so let's play rock-paper-scissors again."
 Wait 30
 EndScript
 
@@ -167,7 +167,7 @@ EndScript
 Subscript 15
 ShowChara 2 0 22
 # アタシは$1番目ね
-ShowTextBox "!!! 409934 15"
+ShowTextBox "I'm number $1."
 Wait 60
 EndScript
 
@@ -176,6 +176,6 @@ EndScript
 Subscript 16
 ShowChara 2 0 22
 # 「$1」か「$3」ね…うーん…
-ShowTextBox "!!! 409934 16"
+ShowTextBox "\"$1\" or \"$3\"... Hmm..."
 Wait 1
 EndScript
